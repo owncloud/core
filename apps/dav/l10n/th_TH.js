@@ -1,13 +1,13 @@
 OC.L10N.register(
     "dav",
     {
-    "Contact birthdays" : "วันเกิดของผู้ติดต่อ",
-    "User unknown" : "ผู้ใช้ไม่ทราบชื่อ",
-    "User disabled" : "ปิดการใช้งานผู้ใช้แล้ว",
+    "Contact birthdays" : "วันเกิดของรายชื่อผู้ติดต่อ",
+    "User unknown" : "ไม่พบบัญชีผู้ใช้",
+    "User disabled" : "บัญชีผู้ใช้ถูกปิดใช้งาน",
     "Personal" : "ส่วนตัว",
-    "Contacts" : "ข้อมูลผู้ติดต่อ",
+    "Contacts" : "รายชื่อผู้ติดต่อ",
     "Technical details" : "รายละเอียดทางเทคนิค",
-    "Remote Address: %s" : "ที่อยู่รีโมท: %s",
-    "Request ID: %s" : "คำขอ ID: %s"
+    "Remote Address: %s" : "ที่อยู่ IP ต้นทาง: %s",
+    "Request ID: %s" : "รหัสคำขอ (Request ID): %s"
 },
 "nplurals=1; plural=0;");
