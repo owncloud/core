@@ -1,0 +1,17 @@
+Change: Update PHP dependencies
+
+The following have been updated:
+
+ * guzzlehttp/guzzle (7.16.1 to 7.17.2)
+
+ * guzzlehttp/promises (2.6.0 => 2.6.2)
+
+ * guzzlehttp/psr7 (2.13.3 to 2.13.7)
+
+ * phpseclib/phpseclib (3.0.58 to 3.0.59)
+
+ * rhukster/dom-sanitizer (1.0.20 to 1.0.21)
+
+ * symfony/routing (v5.4.56 to v5.4.57)
+
+https://github.com/owncloud/core/pull/42003
