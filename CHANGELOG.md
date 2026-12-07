@@ -62,15 +62,17 @@ ownCloud admins and users.
 
    * firebase/php-jwt (v7.2.1 to v7.2.2)
 
-   * google/apiclient-services (v0.465.0 to v0.467.0)
+   * google/apiclient (v2.20.1 to v2.20.2)
 
-   * google/auth (v1.55.2 to v1.55.3)
+   * google/apiclient-services (v0.465.0 to v0.468.0)
 
-   * guzzlehttp/guzzle (7.16.1 to 7.17.0)
+   * google/auth (v1.55.2 to v1.55.4)
+
+   * guzzlehttp/guzzle (7.16.1 to 7.17.2)
 
    * guzzlehttp/promises (2.6.0 to 2.6.2)
 
-   * guzzlehttp/psr7 (2.13.2 to 2.13.6)
+   * guzzlehttp/psr7 (2.13.2 to 2.13.7)
 
    * laminas/laminas-filter (2.42.0 to 2.43.0)
 
@@ -90,23 +92,34 @@ ownCloud admins and users.
 
    * phpseclib/phpseclib (3.0.57 to 3.0.59)
 
-   * symfony/console (v7.4.22 to v7.4.23)
+   * rhukster/dom-sanitizer (1.0.20 to 1.0.21)
+
+   * symfony/console (v7.4.22 to v7.4.24)
 
    * symfony/deprecation-contracts (v3.7.1 to v3.8.1)
 
    * symfony/event-dispatcher-contracts (v3.7.1 to v3.8.1)
 
-   * symfony/routing (v7.4.22 to v7.4.23)
+   * symfony/mailer (v7.4.22 to v7.4.24)
+
+   * symfony/mime (v7.4.22 to v7.4.24)
+
+   * symfony/process (v7.4.22 to v7.4.24)
+
+   * symfony/routing (v7.4.22 to v7.4.24)
 
    * symfony/service-contracts (v3.7.3 to v3.8.1)
 
-   * symfony/translation (v7.4.22 to v7.4.23)
+   * symfony/string (v7.4.22 => v7.4.25)
+
+   * symfony/translation (v7.4.22 to v7.4.24)
 
    * symfony/translation-contracts (v3.7.1 to v3.8.1)
 
    https://github.com/owncloud/core/pull/41968
    https://github.com/owncloud/core/pull/41972
    https://github.com/owncloud/core/pull/41977
+   https://github.com/owncloud/core/pull/42000
 
 # Changelog for ownCloud Core [10.16.8] (2026-11-20)
 
