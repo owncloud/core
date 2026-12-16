@@ -2,7 +2,7 @@ OC.L10N.register(
     "federatedfilesharing",
     {
     "Federated sharing" : "Federated Delning",
-    "Add to" : "Lägg till till",
+    "Add to" : "Lägg till i",
     "Loading..." : "Laddar ...",
     "Change server..." : "Byt server...",
     "Invalid Federated Cloud ID" : "Ogiltig Federerad Cloud-ID",
