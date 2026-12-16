@@ -1,4 +1,18 @@
 {
+    "config" : {
+        "audit": {
+            "ignore": {
+                "PKSA-4m8w-st5d-6d84": "CarbonInterval::fromString() takes quadratic time in the number of parts.",
+                "PKSA-csyb-yc4p-mnbs": "Arbitrary file include via unvalidated input passed to Carbon::setLocale",
+                "PKSA-f7y1-63y2-26n7": "isoFormat() and translatedFormat() take quadratic time in the length of the format string",
+                "PKSA-f9j7-4qg7-xnh7": "AbstractAggregateConnection::write() Re-Parses Its Buffer",
+                "PKSA-b567-hr8h-6y87": "Quadratic-time regex in MONITOR event parsing"
+            }
+        },
+        "platform": {
+            "php": "7.4"
+        }
+    },
     "require": {
         "behat/behat": "^3.13",
         "behat/gherkin": "^4.9",
