@@ -2,27 +2,27 @@ Change: Update PHP dependencies
 
 The following have been updated:
 
- * composer/semver (3.5.2 to 3.6.0)
+ * composer/semver (3.5.2 to 3.6.2)
 
  * doctrine/dbal (3.10.6 to 3.10.7)
 
  * doctrine/deprecations (1.1.6 to 1.2.0)
 
- * firebase/php-jwt (v7.2.1 to v7.2.2)
+ * firebase/php-jwt (v7.2.1 to v7.3.1)
 
- * google/apiclient (v2.20.1 to v2.20.2)
+ * google/apiclient (v2.20.1 to v2.20.3)
 
- * google/apiclient-services (v0.465.0 to v0.468.0)
+ * google/apiclient-services (v0.465.0 to v0.470.0)
 
- * google/auth (v1.55.2 to v1.55.4)
+ * google/auth (v1.55.2 to v1.56.1)
 
- * guzzlehttp/guzzle (7.16.1 to 7.17.2)
+ * guzzlehttp/guzzle (7.16.1 to 7.19.0)
 
  * guzzlehttp/promises (2.6.0 to 2.6.2)
 
- * guzzlehttp/psr7 (2.13.2 to 2.13.7)
+ * guzzlehttp/psr7 (2.13.2 to 2.13.8)
 
- * laminas/laminas-filter (2.42.0 to 2.43.0)
+ * laminas/laminas-filter (2.42.0 to 2.43.1)
 
  * laminas/laminas-inputfilter (2.35.0 to 2.36.0)
 
@@ -32,7 +32,7 @@ The following have been updated:
 
  * laravel/serializable-closure (v2.1.0 to v2.2.0)
 
- * monolog/monolog (3.12.1 to 3.13.0)
+ * monolog/monolog (3.12.1 to 3.14.0)
 
  * owncloud/tarstreamer (v2.1.0 to v2.1.1)
 
@@ -42,25 +42,25 @@ The following have been updated:
 
  * rhukster/dom-sanitizer (1.0.20 to 1.0.21)
 
- * symfony/console (v7.4.22 to v7.4.24)
+ * symfony/console (v7.4.22 to v7.4.26)
 
  * symfony/deprecation-contracts (v3.7.1 to v3.8.1)
 
  * symfony/event-dispatcher-contracts (v3.7.1 to v3.8.1)
 
- * symfony/mailer (v7.4.22 to v7.4.24)
+ * symfony/mailer (v7.4.22 to v7.4.26)
 
- * symfony/mime (v7.4.22 to v7.4.24)
+ * symfony/mime (v7.4.22 to v7.4.26)
 
- * symfony/process (v7.4.22 to v7.4.24)
+ * symfony/process (v7.4.22 to v7.4.26)
 
- * symfony/routing (v7.4.22 to v7.4.24)
+ * symfony/routing (v7.4.22 to v7.4.26)
 
  * symfony/service-contracts (v3.7.3 to v3.8.1)
 
- * symfony/string (v7.4.22 => v7.4.25)
+ * symfony/string (v7.4.22 => v7.4.26)
 
- * symfony/translation (v7.4.22 to v7.4.24)
+ * symfony/translation (v7.4.22 to v7.4.26)
 
  * symfony/translation-contracts (v3.7.1 to v3.8.1)
 
@@ -68,3 +68,4 @@ https://github.com/owncloud/core/pull/41968
 https://github.com/owncloud/core/pull/41972
 https://github.com/owncloud/core/pull/41977
 https://github.com/owncloud/core/pull/42000
+https://github.com/owncloud/core/pull/42008
