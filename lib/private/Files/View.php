@@ -1794,7 +1794,7 @@ class View {
 	 */
 	public function getETag($path) {
 		/**
-		 * @var Storage\Storage $storage
+		 * @var Storage $storage
 		 * @var string $internalPath
 		 */
 		list($storage, $internalPath) = $this->resolvePath($path);
