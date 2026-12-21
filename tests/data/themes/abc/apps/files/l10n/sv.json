@@ -17,7 +17,7 @@
     "You don’t have permission to upload or create files here" : "Du har ej tillåtelse att ladda upp eller skapa filer här",
     "Target folder \"{dir}\" does not exist any more" : "Destinationsmappen \"{dir}\" finns inte längre",
     "Target folder does not exist any more" : "Målmappen finns inte längre",
-    "The file {file} is currently locked, please try again later" : "Filen {file} är för närvarande låst, försök igen senare",
+    "The file {file} is currently locked, please try again later" : "Filen {file} är för närvarande låst. Försök igen senare.",
     "Not enough free space" : "Inte tillräckligt med ledigt utrymme",
     "Failed to upload the file \"{fileName}\": {error}" : "Det gick inte att ladda upp filen \"{fileName}\": {error}",
     "Uploading..." : "Laddar upp...",
