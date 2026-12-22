@@ -13,7 +13,7 @@ OC.L10N.register(
     "restored" : "återställd",
     "No deleted files" : "Inga borttagna filer",
     "You will be able to recover deleted files from here" : "Du kommer kunna återfå raderade filer härifrån",
-    "No entries found in this folder" : "nga Filer hittades i denna mapp",
+    "No entries found in this folder" : "Inga poster hittades i den här mappen",
     "Select all" : "Välj allt",
     "Name" : "Namn",
     "Deleted" : "Raderad"
