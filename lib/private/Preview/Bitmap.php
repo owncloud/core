@@ -129,6 +129,7 @@ abstract class Bitmap implements IProvider2 {
 		# setIteratorIndex(0) will make previews to be generated from the first page
 		$bp->setIteratorIndex(0);
 
+		$this->beforeResize($bp);
 		$bp = $this->resize($bp, $maxX, $maxY);
 
 		# setFormat() above pins the wand's *output* format as well as the input coder,
@@ -158,6 +159,12 @@ abstract class Bitmap implements IProvider2 {
 	 * provider's own getMimeType() regex - that rejects every trashbin preview.
 	 */
 	abstract protected function getImagickFormat(string $mimeType): string;
+
+	/**
+	 * For providers that need to change the decoded picture
+	 */
+	protected function beforeResize(Imagick $bp): void {
+	}
 
 	/**
 	 * Bitmap providers must never hand text-based content (SVG, XML, or any other

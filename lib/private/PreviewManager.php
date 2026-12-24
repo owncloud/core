@@ -236,6 +236,7 @@ class PreviewManager implements IPreview {
 	 *  - OC\Preview\WEBP
 	 *  - OC\Preview\GIF
 	 *  - OC\Preview\BMP
+	 *  - OC\Preview\Raw
 	 *  - OC\Preview\XBitmap
 	 *  - OC\Preview\MarkDown
 	 *  - OC\Preview\MP3
@@ -270,6 +271,7 @@ class PreviewManager implements IPreview {
 			'OC\Preview\GIF',
 			'OC\Preview\BMP',
 			'OC\Preview\Heic',
+			'OC\Preview\Raw',
 			'OC\Preview\XBitmap',
 			'OC\Preview\SGI',
 		];
@@ -338,6 +340,7 @@ class PreviewManager implements IPreview {
 				'HEIF'	=> ['mimetype' => '/image\/heif/', 'class' => '\OC\Preview\Heic'],
 				'HEIC'	=> ['mimetype' => '/image\/heic/', 'class' => '\OC\Preview\Heic'],
 				'SGI'	=> ['mimetype' => '/image\/sgi/', 'class' => '\OC\Preview\SGI'],
+				'DNG'	=> ['mimetype' => '/image\/x-dcraw/', 'class' => '\OC\Preview\Raw'],
 			];
 
 			foreach ($imagickProviders as $queryFormat => $provider) {
