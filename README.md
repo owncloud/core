@@ -72,7 +72,7 @@ Please submit translations via Transifex -- do not open pull requests for transl
 
 Report vulnerabilities at **<https://security.owncloud.com>** -- see [SECURITY.md](SECURITY.md).
 
-Bug bounty: [YesWeHack ownCloud Program](https://yeswehack.com/programs/owncloud-bug-bounty-program)
+Bug bounty: YesWeHack ownCloud Program
 
 ## License
 
