@@ -79,6 +79,7 @@ jobs:
           php-version: ${{ matrix.php }}
           extensions: curl, gd, json, xml, zip, imagick${{ case(startsWith(matrix.database,'oracle:'), ', oci8', '') }}
           ini-values: "memory_limit=2048M"
+          coverage: none
         env:
           # A failed extension is only a warning to setup-php, so without this the
           # job carries on and dies later in Install Server with a misleading
