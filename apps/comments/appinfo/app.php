@@ -23,7 +23,7 @@
 $eventDispatcher = \OC::$server->getEventDispatcher();
 $eventDispatcher->addListener(
 	'OCA\Files::loadAdditionalScripts',
-	function () {
+	function (): void {
 		\OCP\Util::addScript('comments', 'app');
 		\OCP\Util::addScript('comments', 'commentmodel');
 		\OCP\Util::addScript('comments', 'commentcollection');
@@ -43,7 +43,7 @@ $activityManager->registerExtension(function () {
 	return $extension;
 });
 
-$managerListener = function (\OCP\Comments\CommentsEvent $event) {
+$managerListener = function (\OCP\Comments\CommentsEvent $event): void {
 	$application = new \OCP\AppFramework\App('comments');
 	/** @var \OCA\Comments\Activity\Listener $listener */
 	$listener = $application->getContainer()->query('OCA\Comments\Activity\Listener');
@@ -52,7 +52,7 @@ $managerListener = function (\OCP\Comments\CommentsEvent $event) {
 
 $eventDispatcher->addListener(\OCP\Comments\CommentsEvent::EVENT_ADD, $managerListener);
 
-$eventDispatcher->addListener(\OCP\Comments\CommentsEntityEvent::EVENT_ENTITY, function (\OCP\Comments\CommentsEntityEvent $event) {
+$eventDispatcher->addListener(\OCP\Comments\CommentsEntityEvent::EVENT_ENTITY, function (\OCP\Comments\CommentsEntityEvent $event): void {
 	$event->addEntityCollection('files', function ($name) {
 		$nodes = \OC::$server->getUserFolder()->getById((int)$name, true);
 		return !empty($nodes);

@@ -65,7 +65,7 @@ class RSAStoreTest extends \Test\TestCase {
 		$this->credentialsManager->expects($this->once())
 			->method('store')
 			->with($userId, $this->anything(), $this->anything())
-			->will($this->returnCallback(function ($uid, $key, $value) use (&$credentialsHolder) {
+			->will($this->returnCallback(function ($uid, $key, $value) use (&$credentialsHolder): void {
 				if (!isset($credentialsHolder[$uid])) {
 					$credentialsHolder[$uid] = [];
 				}

@@ -257,7 +257,7 @@ class Share20OcsControllerTest extends TestCase {
 		$this->shareManager
 			->expects($this->exactly(2))
 			->method('getShareById')
-			->willReturnCallback(function ($id) {
+			->willReturnCallback(function ($id): void {
 				if ($id === 'ocinternal:42' || $id === 'ocFederatedSharing:42') {
 					throw new ShareNotFound();
 				}

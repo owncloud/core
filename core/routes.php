@@ -103,7 +103,7 @@ $this->create('core_ajax_update', '/core/ajax/update.php')
 	->actionInclude('core/ajax/update.php');
 
 // File routes
-$this->create('files.viewcontroller.showFile', '/f/{fileId}')->action(static function ($urlParams) {
+$this->create('files.viewcontroller.showFile', '/f/{fileId}')->action(static function ($urlParams): void {
 	$webBaseUrl = \OC::$server->getConfig()->getSystemValue('web.baseUrl', null);
 	if (!$webBaseUrl) {
 		// Check the old phoenix.baseUrl system key to provide compatibility across the name change
@@ -120,7 +120,7 @@ $this->create('files.viewcontroller.showFile', '/f/{fileId}')->action(static fun
 });
 
 // Sharing routes
-$this->create('files_sharing.sharecontroller.showShare', '/s/{token}')->action(static function ($urlParams) {
+$this->create('files_sharing.sharecontroller.showShare', '/s/{token}')->action(static function ($urlParams): void {
 	$webBaseUrl = \OC::$server->getConfig()->getSystemValue('web.baseUrl', null);
 	if (!$webBaseUrl) {
 		// Check the old phoenix.baseUrl system key to provide compatibility across the name change
@@ -135,21 +135,21 @@ $this->create('files_sharing.sharecontroller.showShare', '/s/{token}')->action(s
 	$app = new \OCA\Files_Sharing\AppInfo\Application($urlParams);
 	$app->dispatch('ShareController', 'showShare');
 });
-$this->create('files_sharing.sharecontroller.authenticate', '/s/{token}/authenticate')->post()->action(function ($urlParams) {
+$this->create('files_sharing.sharecontroller.authenticate', '/s/{token}/authenticate')->post()->action(function ($urlParams): void {
 	$app = new \OCA\Files_Sharing\AppInfo\Application($urlParams);
 	$app->dispatch('ShareController', 'authenticate');
 });
-$this->create('files_sharing.sharecontroller.showAuthenticate', '/s/{token}/authenticate')->get()->action(function ($urlParams) {
+$this->create('files_sharing.sharecontroller.showAuthenticate', '/s/{token}/authenticate')->get()->action(function ($urlParams): void {
 	$app = new \OCA\Files_Sharing\AppInfo\Application($urlParams);
 	$app->dispatch('ShareController', 'showAuthenticate');
 });
-$this->create('files_sharing.sharecontroller.downloadShare', '/s/{token}/download')->get()->action(function ($urlParams) {
+$this->create('files_sharing.sharecontroller.downloadShare', '/s/{token}/download')->get()->action(function ($urlParams): void {
 	$app = new \OCA\Files_Sharing\AppInfo\Application($urlParams);
 	$app->dispatch('ShareController', 'downloadShare');
 });
 
 // used for heartbeat
-$this->create('heartbeat', '/heartbeat')->action(function () {
+$this->create('heartbeat', '/heartbeat')->action(function (): void {
 	$expire = \OC::$server->getRequest()->getParam('t');
 	\OC::$server->getSessionCryptoWrapper()->refreshCookie(\OC::$server->getConfig(), $expire);
 });

@@ -148,7 +148,7 @@ class Route extends SymfonyRoute implements IRoute {
 	 * @return void
 	 */
 	public function actionInclude($file) {
-		$this->action(function ($param) use ($file) {
+		$this->action(function ($param) use ($file): void {
 			unset($param["_route"]);
 			$_GET = \array_merge($_GET, $param);
 			unset($param);

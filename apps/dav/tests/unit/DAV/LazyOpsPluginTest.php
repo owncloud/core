@@ -96,7 +96,7 @@ class LazyOpsPluginTest extends TestCase {
 		$this->urlGenerator->expects(self::once())->method('linkTo')->willReturn('/remote.php');
 
 		$this->jobStatusMapper->expects(self::once())
-			->method('insert')->willReturnCallback(function (JobStatus $entity) {
+			->method('insert')->willReturnCallback(function (JobStatus $entity): void {
 				self::assertEquals('alice', $entity->getUserId());
 				self::assertEquals('{"status":"init"}', $entity->getStatusInfo());
 			});
@@ -121,12 +121,12 @@ class LazyOpsPluginTest extends TestCase {
 		);
 
 		$this->jobStatusMapper->expects(self::once())
-			->method('insert')->willReturnCallback(function (JobStatus $entity) {
+			->method('insert')->willReturnCallback(function (JobStatus $entity): void {
 				self::assertEquals('alice', $entity->getUserId());
 				self::assertEquals('{"status":"started"}', $entity->getStatusInfo());
 			});
 		$this->jobStatusMapper->expects(self::once())
-			->method('update')->willReturnCallback(function (JobStatus $entity) {
+			->method('update')->willReturnCallback(function (JobStatus $entity): void {
 				self::assertEquals('alice', $entity->getUserId());
 				self::assertEquals('{"status":"finished","fileId":"oc1234","ETag":"\"abcdef\""}', $entity->getStatusInfo());
 			});
@@ -146,12 +146,12 @@ class LazyOpsPluginTest extends TestCase {
 		$response= $this->createMock(ResponseInterface::class);
 
 		$this->jobStatusMapper->expects(self::once())
-			->method('insert')->willReturnCallback(function (JobStatus $entity) {
+			->method('insert')->willReturnCallback(function (JobStatus $entity): void {
 				self::assertEquals('alice', $entity->getUserId());
 				self::assertEquals('{"status":"started"}', $entity->getStatusInfo());
 			});
 		$this->jobStatusMapper->expects(self::once())
-			->method('update')->willReturnCallback(function (JobStatus $entity) {
+			->method('update')->willReturnCallback(function (JobStatus $entity): void {
 				self::assertEquals('alice', $entity->getUserId());
 				self::assertEquals('{"status":"error","errorCode":404,"errorMessage":""}', $entity->getStatusInfo());
 			});

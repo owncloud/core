@@ -104,7 +104,7 @@ class ExternalShareControllerTest extends \Test\TestCase {
 			->willReturn('1');
 
 		$called = [];
-		\OC::$server->getEventDispatcher()->addListener('remoteshare.accepted', function ($event) use (&$called) {
+		\OC::$server->getEventDispatcher()->addListener('remoteshare.accepted', function ($event) use (&$called): void {
 			$called[] = 'remoteshare.accepted';
 			\array_push($called, $event);
 		});
@@ -133,7 +133,7 @@ class ExternalShareControllerTest extends \Test\TestCase {
 			);
 
 		$called = [];
-		\OC::$server->getEventDispatcher()->addListener('remoteshare.declined', function ($event) use (&$called) {
+		\OC::$server->getEventDispatcher()->addListener('remoteshare.declined', function ($event) use (&$called): void {
 			$called[] = 'remoteshare.declined';
 			\array_push($called, $event);
 		});

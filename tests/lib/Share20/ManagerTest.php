@@ -285,7 +285,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledBeforeEvent = [];
 		$this->eventDispatcher->addListener(
 			'share.beforeDelete',
-			function (GenericEvent $event) use (&$calledBeforeEvent) {
+			function (GenericEvent $event) use (&$calledBeforeEvent): void {
 				$calledBeforeEvent[] = 'share.beforeDelete';
 				$calledBeforeEvent[] = $event;
 			}
@@ -293,7 +293,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledAfterEvent = [];
 		$this->eventDispatcher->addListener(
 			'share.afterDelete',
-			function (GenericEvent $event) use (&$calledAfterEvent) {
+			function (GenericEvent $event) use (&$calledAfterEvent): void {
 				$calledAfterEvent[] = 'share.afterDelete';
 				$calledAfterEvent[] = $event;
 			}
@@ -390,7 +390,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledBeforeEvent = [];
 		$this->eventDispatcher->addListener(
 			'share.beforeDelete',
-			function (GenericEvent $event) use (&$calledBeforeEvent) {
+			function (GenericEvent $event) use (&$calledBeforeEvent): void {
 				$calledBeforeEvent[] = 'share.beforeDelete';
 				$calledBeforeEvent[] = $event;
 			}
@@ -398,7 +398,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledAfterEvent = [];
 		$this->eventDispatcher->addListener(
 			'share.afterDelete',
-			function (GenericEvent $event) use (&$calledAfterEvent) {
+			function (GenericEvent $event) use (&$calledAfterEvent): void {
 				$calledAfterEvent[] = 'share.afterDelete';
 				$calledAfterEvent[] = $event;
 			}
@@ -542,7 +542,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledBeforeEvent = [];
 		$this->eventDispatcher->addListener(
 			'share.beforeDelete',
-			function (GenericEvent $event) use (&$calledBeforeEvent) {
+			function (GenericEvent $event) use (&$calledBeforeEvent): void {
 				$calledBeforeEvent[] = 'share.beforeDelete';
 				$calledBeforeEvent[] = $event;
 			}
@@ -550,7 +550,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledAfterEvent = [];
 		$this->eventDispatcher->addListener(
 			'share.afterDelete',
-			function (GenericEvent $event) use (&$calledAfterEvent) {
+			function (GenericEvent $event) use (&$calledAfterEvent): void {
 				$calledAfterEvent[] = 'share.afterDelete';
 				$calledAfterEvent[] = $event;
 			}
@@ -850,7 +850,7 @@ class ManagerTest extends \Test\TestCase {
 		$event = null;
 		$this->eventDispatcher->addListener(
 			'OCP\Share::validatePassword',
-			function (GenericEvent $receivedEvent) use (&$event) {
+			function (GenericEvent $receivedEvent) use (&$event): void {
 				$event = $receivedEvent;
 			}
 		);
@@ -1283,7 +1283,7 @@ class ManagerTest extends \Test\TestCase {
 
 		$hookListner = $this->getMockBuilder('Dummy')->setMethods(['listener'])->getMock();
 		\OCP\Util::connectHook('\OC\Share', 'verifyExpirationDate', $hookListner, 'listener');
-		$hookListner->expects($this->once())->method('listener')->will($this->returnCallback(function ($data) {
+		$hookListner->expects($this->once())->method('listener')->will($this->returnCallback(function ($data): void {
 			$data['expirationDate']->sub(new \DateInterval('P2D'));
 		}));
 
@@ -1311,7 +1311,7 @@ class ManagerTest extends \Test\TestCase {
 
 		$hookListner = $this->getMockBuilder('Dummy')->setMethods(['listener'])->getMock();
 		\OCP\Util::connectHook('\OC\Share', 'verifyExpirationDate', $hookListner, 'listener');
-		$hookListner->expects($this->once())->method('listener')->will($this->returnCallback(function ($data) {
+		$hookListner->expects($this->once())->method('listener')->will($this->returnCallback(function ($data): void {
 			$data['accepted'] = false;
 			$data['message'] = 'Invalid date!';
 		}));
@@ -2100,7 +2100,7 @@ class ManagerTest extends \Test\TestCase {
 		\OCP\Util::connectHook('\OC\Share', 'verifyPassword', $hookListner, 'listener');
 		$hookListner->expects($this->any())
 			->method('listener')
-			->will($this->returnCallback(function (array $array) {
+			->will($this->returnCallback(function (array $array): void {
 				$array['accepted'] = true;
 				$array['message'] = 'password accepted';
 			}));
@@ -2406,7 +2406,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledBeforeShareCreate = [];
 		$this->eventDispatcher->addListener(
 			'share.beforeCreate',
-			function (GenericEvent $event) use (&$calledBeforeShareCreate) {
+			function (GenericEvent $event) use (&$calledBeforeShareCreate): void {
 				$calledBeforeShareCreate[] = 'share.beforeCreate';
 				$calledBeforeShareCreate[] = $event;
 			}
@@ -2414,7 +2414,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledAfterShareCreate = [];
 		$this->eventDispatcher->addListener(
 			'share.afterCreate',
-			function (GenericEvent $event) use (&$calledAfterShareCreate) {
+			function (GenericEvent $event) use (&$calledAfterShareCreate): void {
 				$calledAfterShareCreate[] = 'share.afterCreate';
 				$calledAfterShareCreate[] = $event;
 			}
@@ -2488,7 +2488,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledBeforeShareCreate = [];
 		$this->eventDispatcher->addListener(
 			'share.beforeCreate',
-			function (GenericEvent $event) use (&$calledBeforeShareCreate) {
+			function (GenericEvent $event) use (&$calledBeforeShareCreate): void {
 				$calledBeforeShareCreate[] = 'share.beforeCreate';
 				$calledBeforeShareCreate[] = $event;
 			}
@@ -2496,7 +2496,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledAfterShareCreate = [];
 		$this->eventDispatcher->addListener(
 			'share.afterCreate',
-			function (GenericEvent $event) use (&$calledAfterShareCreate) {
+			function (GenericEvent $event) use (&$calledAfterShareCreate): void {
 				$calledAfterShareCreate[] = 'share.afterCreate';
 				$calledAfterShareCreate[] = $event;
 			}
@@ -2570,7 +2570,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledBeforeShareCreate = [];
 		$this->eventDispatcher->addListener(
 			'share.beforeCreate',
-			function (GenericEvent $event) use (&$calledBeforeShareCreate) {
+			function (GenericEvent $event) use (&$calledBeforeShareCreate): void {
 				$calledBeforeShareCreate[] = 'share.beforeCreate';
 				$calledBeforeShareCreate[] = $event;
 			}
@@ -2578,7 +2578,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledAfterShareCreate = [];
 		$this->eventDispatcher->addListener(
 			'share.afterCreate',
-			function (GenericEvent $event) use (&$calledAfterShareCreate) {
+			function (GenericEvent $event) use (&$calledAfterShareCreate): void {
 				$calledAfterShareCreate[] = 'share.afterCreate';
 				$calledAfterShareCreate[] = $event;
 			}
@@ -2760,7 +2760,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledBeforeShareCreate = [];
 		$this->eventDispatcher->addListener(
 			'share.beforeCreate',
-			function (GenericEvent $event) use (&$calledBeforeShareCreate) {
+			function (GenericEvent $event) use (&$calledBeforeShareCreate): void {
 				$calledBeforeShareCreate[] = 'share.beforeCreate';
 				$calledBeforeShareCreate[] = $event;
 			}
@@ -2768,7 +2768,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledAfterShareCreate = [];
 		$this->eventDispatcher->addListener(
 			'share.afterCreate',
-			function (GenericEvent $event) use (&$calledAfterShareCreate) {
+			function (GenericEvent $event) use (&$calledAfterShareCreate): void {
 				$calledAfterShareCreate[] = 'share.afterCreate';
 				$calledAfterShareCreate[] = $event;
 			}
@@ -2858,7 +2858,7 @@ class ManagerTest extends \Test\TestCase {
 		\OCP\Util::connectHook('OCP\Share', 'pre_shared', $hookListner, 'pre');
 		$hookListner->expects($this->once())
 			->method('pre')
-			->will($this->returnCallback(function (array $data) {
+			->will($this->returnCallback(function (array $data): void {
 				$data['run'] = false;
 				$data['error'] = 'I won\'t let you share!';
 			}));
@@ -2941,7 +2941,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledBeforeShareCreate = [];
 		$this->eventDispatcher->addListener(
 			'share.beforeCreate',
-			function (GenericEvent $event) use (&$calledBeforeShareCreate) {
+			function (GenericEvent $event) use (&$calledBeforeShareCreate): void {
 				$calledBeforeShareCreate[] = 'share.beforeCreate';
 				$calledBeforeShareCreate[] = $event;
 			}
@@ -2949,7 +2949,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledAfterShareCreate = [];
 		$this->eventDispatcher->addListener(
 			'share.afterCreate',
-			function (GenericEvent $event) use (&$calledAfterShareCreate) {
+			function (GenericEvent $event) use (&$calledAfterShareCreate): void {
 				$calledAfterShareCreate[] = 'share.afterCreate';
 				$calledAfterShareCreate[] = $event;
 			}
@@ -3145,7 +3145,7 @@ class ManagerTest extends \Test\TestCase {
 		 * Simulate the deleteShare call.
 		 */
 		$manager->method('deleteShare')
-			->will($this->returnCallback(function ($share) use (&$shares2) {
+			->will($this->returnCallback(function ($share) use (&$shares2): void {
 				for ($i = 0; $i < \count($shares2); $i++) {
 					if ($shares2[$i]->getId() === $share->getId()) {
 						\array_splice($shares2, $i, 1);
@@ -3401,7 +3401,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledBeforeEvent = [];
 		$this->eventDispatcher->addListener(
 			'share.beforepasswordcheck',
-			function (GenericEvent $event) use (&$calledBeforeEvent) {
+			function (GenericEvent $event) use (&$calledBeforeEvent): void {
 				$calledBeforeEvent[] = 'share.beforepasswordcheck';
 				$calledBeforeEvent[] = $event;
 			}
@@ -3409,7 +3409,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledFailEvent = [];
 		$this->eventDispatcher->addListener(
 			'share.failedpasswordcheck',
-			function (GenericEvent $event) use (&$calledFailEvent) {
+			function (GenericEvent $event) use (&$calledFailEvent): void {
 				$calledFailEvent[] = 'share.failedpasswordcheck';
 				$calledFailEvent[] = $event;
 			}
@@ -3429,7 +3429,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledBeforeEvent = [];
 		$this->eventDispatcher->addListener(
 			'share.beforepasswordcheck',
-			function (GenericEvent $event) use (&$calledBeforeEvent) {
+			function (GenericEvent $event) use (&$calledBeforeEvent): void {
 				$calledBeforeEvent[] = 'share.beforepasswordcheck';
 				$calledBeforeEvent[] = $event;
 			}
@@ -3437,7 +3437,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledAfterEvent = [];
 		$this->eventDispatcher->addListener(
 			'share.afterpasswordcheck',
-			function (GenericEvent $event) use (&$calledAfterEvent) {
+			function (GenericEvent $event) use (&$calledAfterEvent): void {
 				$calledAfterEvent[] = 'share.afterpasswordcheck';
 				$calledAfterEvent[] = $event;
 			}
@@ -3624,7 +3624,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledAfterUpdate = [];
 		$this->eventDispatcher->addListener(
 			'share.afterupdate',
-			function (GenericEvent $event) use (&$calledAfterUpdate) {
+			function (GenericEvent $event) use (&$calledAfterUpdate): void {
 				$calledAfterUpdate[] = 'share.afterupdate';
 				$calledAfterUpdate[] = $event;
 			}
@@ -3762,7 +3762,7 @@ class ManagerTest extends \Test\TestCase {
 		$calledAfterUpdate = [];
 		$this->eventDispatcher->addListener(
 			'share.afterupdate',
-			function (GenericEvent $event) use (&$calledAfterUpdate) {
+			function (GenericEvent $event) use (&$calledAfterUpdate): void {
 				$calledAfterUpdate[] = 'share.afterupdate';
 				$calledAfterUpdate[] = $event;
 			}

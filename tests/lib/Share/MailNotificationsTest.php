@@ -246,7 +246,7 @@ class MailNotificationsTest extends TestCase {
 			->willReturn($this->createMockShare('MyFile', 3600));
 
 		$calledEvent = [];
-		$this->eventDispatcher->addListener('share.sendmail', function (GenericEvent $event) use (&$calledEvent) {
+		$this->eventDispatcher->addListener('share.sendmail', function (GenericEvent $event) use (&$calledEvent): void {
 			$calledEvent[] = 'share.sendmail';
 			$calledEvent[] = $event;
 		});

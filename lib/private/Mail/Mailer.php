@@ -101,7 +101,7 @@ class Mailer implements IMailer {
 			$failedRecipients = [];
 
 			$recipients = array_merge($message->getTo(), $message->getCc(), $message->getBcc());
-			array_walk($recipients, static function ($value, $key) use (&$failedRecipients) {
+			array_walk($recipients, static function ($value, $key) use (&$failedRecipients): void {
 				if (is_numeric($key)) {
 					$failedRecipients[] = $value;
 				} else {

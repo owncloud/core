@@ -109,7 +109,7 @@ class Manager extends PublicEmitter implements IUserManager {
 		$this->listen(
 			'\OC\User',
 			'postDelete',
-			function ($user) use (&$cachedUsers) {
+			function ($user) use (&$cachedUsers): void {
 				/** @var \OC\User\User $user */
 				unset($cachedUsers[$user->getUID()]);
 			}

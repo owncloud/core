@@ -137,7 +137,7 @@ class ServerFactory {
 
 		$config = $this->config;
 
-		$server->on('beforeMethod:PROPFIND', function (Request $request) use ($config) {
+		$server->on('beforeMethod:PROPFIND', function (Request $request) use ($config): void {
 			$depthHeader = strtolower($request->getHeader('depth') ?? '');
 
 			if ($depthHeader === 'infinity' && !$config->getSystemValue('dav.propfind.depth_infinity', false)) {
@@ -146,7 +146,7 @@ class ServerFactory {
 		}, 0);
 
 		// wait with registering these until auth is handled and the filesystem is setup
-		$server->on('beforeMethod:*', function () use ($server, $objectTree, $viewCallBack) {
+		$server->on('beforeMethod:*', function () use ($server, $objectTree, $viewCallBack): void {
 			// ensure the skeleton is copied
 			// Try to obtain User Folder
 			$userFolder = \OC::$server->getUserFolder();

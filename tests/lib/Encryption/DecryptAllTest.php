@@ -263,7 +263,7 @@ class DecryptAllTest extends TestCase {
 		self::invokePrivate($instance, 'input', [$this->inputInterface]);
 		self::invokePrivate($instance, 'output', [$this->outputInterface]);
 
-		$function = function (IUser $user) {
+		$function = function (IUser $user): void {
 			$users[] = $user->getUID();
 		};
 
@@ -302,7 +302,7 @@ class DecryptAllTest extends TestCase {
 				->willReturn(2);
 			$this->userManager->expects($this->once())
 				->method('callForSeenUsers')
-				->will($this->returnCallback(function () use ($instance, $progress) {
+				->will($this->returnCallback(function () use ($instance, $progress): void {
 					self::invokePrivate($instance, 'decryptUsersFiles', ['user1', $progress, '']);
 					self::invokePrivate($instance, 'decryptUsersFiles', ['user2', $progress, '']);
 				}));
@@ -706,7 +706,7 @@ class DecryptAllTest extends TestCase {
 		$this->view->expects($this->once())
 			->method('copy')
 			->with($path, $path . '.decrypted.42.part')
-			->willReturnCallback(function () {
+			->willReturnCallback(function (): void {
 				throw new DecryptionFailedException();
 			});
 

@@ -46,7 +46,7 @@ class ManagerTest extends TestCase {
 			->disableOriginalConstructor()
 			->getMock();
 		$this->eventDispatcher->method('addListener')
-			->will($this->returnCallback(function ($eventName, $callable, $priority) use (&$eventMap) {
+			->will($this->returnCallback(function ($eventName, $callable, $priority) use (&$eventMap): void {
 				if (!isset($eventMap[$eventName])) {
 					$eventMap[$eventName] = [];
 				}
@@ -113,7 +113,7 @@ class ManagerTest extends TestCase {
 		$callbackCalledCount = 0;
 		$this->eventDispatcher->addListener(
 			RegisterConsumerEvent::NAME,
-			function (RegisterConsumerEvent $event) use ($app, &$callbackCalledCount) {
+			function (RegisterConsumerEvent $event) use ($app, &$callbackCalledCount): void {
 				$callbackCalledCount++;
 				$event->registerNotificationConsumer($app);
 			}
@@ -245,7 +245,7 @@ class ManagerTest extends TestCase {
 		$callbackCalledCount = 0;
 		$this->eventDispatcher->addListener(
 			RegisterNotifierEvent::NAME,
-			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount) {
+			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount): void {
 				$callbackCalledCount++;
 				$event->registerNotifier($notifier, 'testid1', 'test app name');
 			}
@@ -271,7 +271,7 @@ class ManagerTest extends TestCase {
 		$callbackCalledCount = 0;
 		$this->eventDispatcher->addListener(
 			RegisterNotifierEvent::NAME,
-			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount) {
+			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount): void {
 				$callbackCalledCount++;
 				$event->registerNotifier($notifier, 'testid1', 'test app name');
 			}
@@ -295,7 +295,7 @@ class ManagerTest extends TestCase {
 		$callbackCalledCount = 0;
 		$this->eventDispatcher->addListener(
 			RegisterNotifierEvent::NAME,
-			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount) {
+			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount): void {
 				$callbackCalledCount++;
 				$event->registerNotifier($notifier, 'testid1', 'test app name');
 			}
@@ -334,7 +334,7 @@ class ManagerTest extends TestCase {
 
 		$this->eventDispatcher->addListener(
 			RegisterNotifierEvent::NAME,
-			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount) {
+			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount): void {
 				$callbackCalledCount++;
 				$event->registerNotifier($notifier, 'testid1', 'test app name');
 			}
@@ -342,7 +342,7 @@ class ManagerTest extends TestCase {
 
 		$this->eventDispatcher->addListener(
 			RegisterNotifierEvent::NAME,
-			function (RegisterNotifierEvent $event) use ($notifier2, &$callbackCalledCount2) {
+			function (RegisterNotifierEvent $event) use ($notifier2, &$callbackCalledCount2): void {
 				$callbackCalledCount2++;
 				$event->registerNotifier($notifier2, 'testid1', 'test app name');
 			}
@@ -373,7 +373,7 @@ class ManagerTest extends TestCase {
 
 		$this->eventDispatcher->addListener(
 			RegisterNotifierEvent::NAME,
-			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount) {
+			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount): void {
 				$callbackCalledCount++;
 				$event->registerNotifier($notifier, 'testid1', 'test app name');
 			}
@@ -402,7 +402,7 @@ class ManagerTest extends TestCase {
 
 		$this->eventDispatcher->addListener(
 			RegisterNotifierEvent::NAME,
-			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount) {
+			function (RegisterNotifierEvent $event) use ($notifier, &$callbackCalledCount): void {
 				$callbackCalledCount++;
 				$event->registerNotifier($notifier, 'testid1', 'test app name');
 			}
@@ -410,7 +410,7 @@ class ManagerTest extends TestCase {
 
 		$this->eventDispatcher->addListener(
 			RegisterNotifierEvent::NAME,
-			function (RegisterNotifierEvent $event) use ($notifier2, &$callbackCalledCount2, &$swallowedException) {
+			function (RegisterNotifierEvent $event) use ($notifier2, &$callbackCalledCount2, &$swallowedException): void {
 				$callbackCalledCount2++;
 				try {
 					$event->registerNotifier($notifier2, 'testid1', 'test app name');

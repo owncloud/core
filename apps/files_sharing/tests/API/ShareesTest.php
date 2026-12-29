@@ -1930,7 +1930,7 @@ class ShareesTest extends TestCase {
 		$sharees->expects(($mockedUserResult === null) ? $this->never() : $this->once())
 			->method('getUsers')
 			->with($searchTerm)
-			->willReturnCallback(function () use ($sharees, $mockedUserResult) {
+			->willReturnCallback(function () use ($sharees, $mockedUserResult): void {
 				$result = self::invokePrivate($sharees, 'result');
 				$result['users'] = $mockedUserResult;
 				self::invokePrivate($sharees, 'result', [$result]);
@@ -1938,7 +1938,7 @@ class ShareesTest extends TestCase {
 		$sharees->expects(($mockedGroupsResult === null) ? $this->never() : $this->once())
 			->method('getGroups')
 			->with($searchTerm)
-			->willReturnCallback(function () use ($sharees, $mockedGroupsResult) {
+			->willReturnCallback(function () use ($sharees, $mockedGroupsResult): void {
 				$result = self::invokePrivate($sharees, 'result');
 				$result['groups'] = $mockedGroupsResult;
 				self::invokePrivate($sharees, 'result', [$result]);
@@ -1946,7 +1946,7 @@ class ShareesTest extends TestCase {
 		$sharees->expects(($mockedRemotesResult === null) ? $this->never() : $this->once())
 			->method('getRemote')
 			->with($searchTerm)
-			->willReturnCallback(function () use ($sharees, $mockedRemotesResult) {
+			->willReturnCallback(function () use ($sharees, $mockedRemotesResult): void {
 				$result = self::invokePrivate($sharees, 'result');
 				$result['remotes'] = $mockedRemotesResult;
 				self::invokePrivate($sharees, 'result', [$result]);

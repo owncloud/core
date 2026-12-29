@@ -225,7 +225,7 @@ class AccountMapperTest extends TestCase {
 		];
 
 		$accounts = [];
-		$this->mapper->callForAllUsers(function (Account $account) use (&$accounts) {
+		$this->mapper->callForAllUsers(function (Account $account) use (&$accounts): void {
 			$accounts[] = $account->getUserId();
 		}, 'TestFind', false);
 		\sort($accounts);
@@ -237,13 +237,13 @@ class AccountMapperTest extends TestCase {
 	 */
 	public function testCallForUsersLimit() {
 		$i = 1;
-		$this->mapper->callForUsers(function (Account $account) use (&$i) {
+		$this->mapper->callForUsers(function (Account $account) use (&$i): void {
 			$this->assertEquals("TestFind".$i, $account->getUserId());
 			$i++;
 		}, 'TestFind', false, 2, 0);
 		$this->assertEquals(3, $i);
 
-		$this->mapper->callForUsers(function (Account $account) use (&$i) {
+		$this->mapper->callForUsers(function (Account $account) use (&$i): void {
 			$this->assertEquals("TestFind".$i, $account->getUserId());
 			$i++;
 		}, 'TestFind', false, 2, 2);

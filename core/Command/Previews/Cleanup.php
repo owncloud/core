@@ -65,7 +65,7 @@ class Cleanup extends Base {
 		}
 
 		$pc = new PreviewCleanup($this->connection);
-		$count = $pc->process($all, $chunk_size, static function ($userId, $name, $action) use ($output) {
+		$count = $pc->process($all, $chunk_size, static function ($userId, $name, $action) use ($output): void {
 			if ($output->getVerbosity() >= OutputInterface::VERBOSITY_VERY_VERBOSE) {
 				$output->writeln("$name - $userId: $action");
 			}

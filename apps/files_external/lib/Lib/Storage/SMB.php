@@ -479,7 +479,7 @@ class SMB extends StorageAdapter {
 				case 'w':
 				case 'wb':
 					$source = $this->share->write($fullPath);
-					$result = CallBackWrapper::wrap($source, null, null, function () use ($fullPath) {
+					$result = CallBackWrapper::wrap($source, null, null, function () use ($fullPath): void {
 						unset($this->statCache[$fullPath]);
 					});
 					break;
@@ -512,7 +512,7 @@ class SMB extends StorageAdapter {
 					}
 					$source = \fopen($tmpFile, $mode);
 					$share = $this->share;
-					$result = CallbackWrapper::wrap($source, null, null, function () use ($tmpFile, $fullPath, $share) {
+					$result = CallbackWrapper::wrap($source, null, null, function () use ($tmpFile, $fullPath, $share): void {
 						unset($this->statCache[$fullPath]);
 						$share->put($tmpFile, $fullPath);
 						\unlink($tmpFile);

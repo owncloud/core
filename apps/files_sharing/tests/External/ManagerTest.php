@@ -139,7 +139,7 @@ class ManagerTest extends TestCase {
 		$this->assertNotMount('{{TemporaryMountPointName#' . $shareData1['name'] . '}}-1');
 
 		$called = [];
-		\OC::$server->getEventDispatcher()->addListener('remoteshare.accepted', function ($event) use (&$called) {
+		\OC::$server->getEventDispatcher()->addListener('remoteshare.accepted', function ($event) use (&$called): void {
 			$called[] = 'remoteshare.accepted';
 			\array_push($called, $event);
 		});
@@ -424,7 +424,7 @@ class ManagerTest extends TestCase {
 			->willReturn($iqueryBuilder);
 
 		$called = [];
-		\OC::$server->getEventDispatcher()->addListener('\OCA\Files_Sharing::unshareEvent', function ($event) use (&$called) {
+		\OC::$server->getEventDispatcher()->addListener('\OCA\Files_Sharing::unshareEvent', function ($event) use (&$called): void {
 			$called[] = '\OCA\Files_Sharing::unshareEvent';
 			\array_push($called, $event);
 		});

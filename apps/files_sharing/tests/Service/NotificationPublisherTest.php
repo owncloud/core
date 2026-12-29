@@ -232,7 +232,7 @@ class NotificationPublisherTest extends TestCase {
 
 			$addedActions = [];
 			$notification->method('addAction')
-				->will($this->returnCallback(function ($action) use (&$addedActions) {
+				->will($this->returnCallback(function ($action) use (&$addedActions): void {
 					$addedActions[] = $action;
 				}));
 		}
@@ -288,7 +288,7 @@ class NotificationPublisherTest extends TestCase {
 
 		$addedActions = [];
 		$notification->method('addAction')
-			->will($this->returnCallback(function ($action) use (&$addedActions) {
+			->will($this->returnCallback(function ($action) use (&$addedActions): void {
 				$addedActions[] = $action;
 			}));
 

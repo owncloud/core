@@ -81,14 +81,14 @@ class ConfigTest extends TestCase {
 		$calledAfterSetValue = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'config.beforesetvalue',
-			function (GenericEvent $event) use (&$calledBeforeSetValue) {
+			function (GenericEvent $event) use (&$calledBeforeSetValue): void {
 				$calledBeforeSetValue[] = 'config.beforesetvalue';
 				$calledBeforeSetValue[] = $event;
 			}
 		);
 		\OC::$server->getEventDispatcher()->addListener(
 			'config.aftersetvalue',
-			function (GenericEvent $event) use (&$calledAfterSetValue) {
+			function (GenericEvent $event) use (&$calledAfterSetValue): void {
 				$calledAfterSetValue[] = 'config.aftersetvalue';
 				$calledAfterSetValue[] = $event;
 			}
@@ -132,7 +132,7 @@ class ConfigTest extends TestCase {
 		$calledBeforeUpdate = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'config.beforesetvalue',
-			function (GenericEvent $event) use (&$calledBeforeUpdate) {
+			function (GenericEvent $event) use (&$calledBeforeUpdate): void {
 				$calledBeforeUpdate[] = 'config.beforesetvalue';
 				$calledBeforeUpdate[] = $event;
 			}
@@ -140,7 +140,7 @@ class ConfigTest extends TestCase {
 		$calledAfterUpdate = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'config.aftersetvalue',
-			function (GenericEvent $event) use (&$calledAfterUpdate) {
+			function (GenericEvent $event) use (&$calledAfterUpdate): void {
 				$calledAfterUpdate[] = 'config.aftersetvalue';
 				$calledAfterUpdate[] = $event;
 			}
@@ -177,7 +177,7 @@ class ConfigTest extends TestCase {
 		$calledBeforeDelete = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'config.beforedeletevalue',
-			function (GenericEvent $event) use (&$calledBeforeDelete) {
+			function (GenericEvent $event) use (&$calledBeforeDelete): void {
 				$calledBeforeDelete[] = 'config.beforedeletevalue';
 				$calledBeforeDelete[] = $event;
 			}
@@ -185,7 +185,7 @@ class ConfigTest extends TestCase {
 		$calledAfterDelete = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'config.afterdeletevalue',
-			function (GenericEvent $event) use (&$calledAfterDelete) {
+			function (GenericEvent $event) use (&$calledAfterDelete): void {
 				$calledAfterDelete[] = 'config.afterdeletevalue';
 				$calledAfterDelete[] = $event;
 			}
@@ -213,14 +213,14 @@ class ConfigTest extends TestCase {
 		$calledAfterDeleteValue = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'config.beforedeletevalue',
-			function (GenericEvent $event) use (&$calledBeforeDeleteValue) {
+			function (GenericEvent $event) use (&$calledBeforeDeleteValue): void {
 				$calledBeforeDeleteValue[] = 'config.beforedeletevalue';
 				$calledBeforeDeleteValue[] = $event;
 			}
 		);
 		\OC::$server->getEventDispatcher()->addListener(
 			'config.afterdeletevalue',
-			function (GenericEvent $event) use (&$calledAfterDeleteValue) {
+			function (GenericEvent $event) use (&$calledAfterDeleteValue): void {
 				$calledAfterDeleteValue[] = 'config.afterdeletevalue';
 				$calledAfterDeleteValue[] = $event;
 			}

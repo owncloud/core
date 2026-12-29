@@ -775,7 +775,7 @@ class WebUIGeneralContext extends RawMinkContext implements Context {
 	 */
 	public function disablePreviewBeforeScenario():void {
 		$this->featureContext->runFunctionOnEveryServer(
-			function ($server) {
+			function ($server): void {
 				if (!isset($this->oldPreviewSetting[$server])) {
 					$oldPreviewSetting = SetupHelper::getSystemConfigValue(
 						'enable_previews',
@@ -807,7 +807,7 @@ class WebUIGeneralContext extends RawMinkContext implements Context {
 	 */
 	public function enablePreviewBeforeScenario():void {
 		$this->featureContext->runFunctionOnEveryServer(
-			function ($server) {
+			function ($server): void {
 				if (!isset($this->oldPreviewSetting[$server])) {
 					$oldPreviewSetting = SetupHelper::getSystemConfigValue(
 						'enable_previews',
@@ -852,7 +852,7 @@ class WebUIGeneralContext extends RawMinkContext implements Context {
 		);
 
 		$this->featureContext->runFunctionOnEveryServer(
-			function ($server) {
+			function ($server): void {
 				if (isset($this->oldPreviewSetting[$server])
 					&& $this->oldPreviewSetting[$server] === ""
 				) {

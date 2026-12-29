@@ -19,7 +19,7 @@ class JobTest extends \Test\TestCase {
 	public function testRemoveAfterException() {
 		$jobList = new DummyJobList();
 		$e = new \Exception();
-		$job = new TestJob($this, function () use ($e) {
+		$job = new TestJob($this, function () use ($e): void {
 			throw $e;
 		});
 		$jobList->add($job);

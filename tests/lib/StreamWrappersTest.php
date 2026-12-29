@@ -69,7 +69,7 @@ class StreamWrappersTest extends \Test\TestCase {
 		$tmpFile = \OC::$server->getTempManager()->getTemporaryFile('.txt');
 		$file = 'close://' . $tmpFile;
 		$actual = false;
-		$callback = function ($path) use (&$actual) {
+		$callback = function ($path) use (&$actual): void {
 			$actual = $path;
 		};
 		\OC\Files\Stream\Close::registerCallback($tmpFile, $callback);

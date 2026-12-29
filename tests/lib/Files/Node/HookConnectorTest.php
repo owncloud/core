@@ -61,49 +61,49 @@ class HookConnectorTest extends TestCase {
 
 	public function viewToNodeProvider() {
 		return [
-			[function () {
+			[function (): void {
 				Filesystem::file_put_contents('test.txt', 'asd');
 			}, 'preWrite'],
-			[function () {
+			[function (): void {
 				Filesystem::file_put_contents('test.txt', 'asd');
 			}, 'postWrite'],
-			[function () {
+			[function (): void {
 				Filesystem::file_put_contents('test.txt', 'asd');
 			}, 'preCreate'],
-			[function () {
+			[function (): void {
 				Filesystem::file_put_contents('test.txt', 'asd');
 			}, 'postCreate'],
-			[function () {
+			[function (): void {
 				Filesystem::mkdir('test.txt');
 			}, 'preCreate'],
-			[function () {
+			[function (): void {
 				Filesystem::mkdir('test.txt');
 			}, 'postCreate'],
-			[function () {
+			[function (): void {
 				Filesystem::touch('test.txt');
 			}, 'preTouch'],
-			[function () {
+			[function (): void {
 				Filesystem::touch('test.txt');
 			}, 'postTouch'],
-			[function () {
+			[function (): void {
 				Filesystem::touch('test.txt');
 			}, 'preCreate'],
-			[function () {
+			[function (): void {
 				Filesystem::touch('test.txt');
 			}, 'postCreate'],
-			[function () {
+			[function (): void {
 				Filesystem::file_put_contents('test.txt', 'asd');
 				Filesystem::unlink('test.txt');
 			}, 'preDelete'],
-			[function () {
+			[function (): void {
 				Filesystem::file_put_contents('test.txt', 'asd');
 				Filesystem::unlink('test.txt');
 			}, 'postDelete'],
-			[function () {
+			[function (): void {
 				Filesystem::mkdir('test.txt');
 				Filesystem::rmdir('test.txt');
 			}, 'preDelete'],
-			[function () {
+			[function (): void {
 				Filesystem::mkdir('test.txt');
 				Filesystem::rmdir('test.txt');
 			}, 'postDelete'],
@@ -122,7 +122,7 @@ class HookConnectorTest extends TestCase {
 		/** @var Node $hookNode */
 		$hookNode = null;
 
-		$this->root->listen('\OC\Files', $expectedHook, function ($node) use (&$hookNode, &$hookCalled) {
+		$this->root->listen('\OC\Files', $expectedHook, function ($node) use (&$hookNode, &$hookCalled): void {
 			$hookCalled = true;
 			$hookNode = $node;
 		});
@@ -135,19 +135,19 @@ class HookConnectorTest extends TestCase {
 
 	public function viewToNodeProviderCopyRename() {
 		return [
-			[function () {
+			[function (): void {
 				Filesystem::file_put_contents('source', 'asd');
 				Filesystem::rename('source', 'target');
 			}, 'preRename'],
-			[function () {
+			[function (): void {
 				Filesystem::file_put_contents('source', 'asd');
 				Filesystem::rename('source', 'target');
 			}, 'postRename'],
-			[function () {
+			[function (): void {
 				Filesystem::file_put_contents('source', 'asd');
 				Filesystem::copy('source', 'target');
 			}, 'preCopy'],
-			[function () {
+			[function (): void {
 				Filesystem::file_put_contents('source', 'asd');
 				Filesystem::copy('source', 'target');
 			}, 'postCopy'],
@@ -168,7 +168,7 @@ class HookConnectorTest extends TestCase {
 		/** @var Node $hookTargetNode */
 		$hookTargetNode = null;
 
-		$this->root->listen('\OC\Files', $expectedHook, function ($sourceNode, $targetNode) use (&$hookCalled, &$hookSourceNode, &$hookTargetNode) {
+		$this->root->listen('\OC\Files', $expectedHook, function ($sourceNode, $targetNode) use (&$hookCalled, &$hookSourceNode, &$hookTargetNode): void {
 			$hookCalled = true;
 			$hookSourceNode = $sourceNode;
 			$hookTargetNode = $targetNode;
@@ -188,7 +188,7 @@ class HookConnectorTest extends TestCase {
 		/** @var Node $hookNode */
 		$hookNode = null;
 
-		$this->root->listen('\OC\Files', 'postDelete', function ($node) use (&$hookNode, &$hookCalled) {
+		$this->root->listen('\OC\Files', 'postDelete', function ($node) use (&$hookNode, &$hookCalled): void {
 			$hookCalled = true;
 			$hookNode = $node;
 		});

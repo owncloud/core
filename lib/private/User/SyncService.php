@@ -86,7 +86,7 @@ class SyncService {
 		$removed = [];
 		$reappeared = [];
 		$backendClass = \get_class($backend);
-		$this->mapper->callForUsers(function (Account $a) use (&$removed, &$reappeared, $backend, $backendClass, $callback) {
+		$this->mapper->callForUsers(function (Account $a) use (&$removed, &$reappeared, $backend, $backendClass, $callback): void {
 			// Check if the backend matches handles this user
 			$this->checkIfAccountReappeared($a, $removed, $reappeared, $backend, $backendClass);
 			$callback($a);

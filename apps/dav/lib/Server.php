@@ -239,7 +239,7 @@ class Server {
 
 		$this->server->addPlugin(new PreviewPlugin(OC::$server->getTimeFactory(), OC::$server->getPreviewManager()));
 
-		$this->server->on('beforeMethod:PROPFIND', function (Request $request) use ($config) {
+		$this->server->on('beforeMethod:PROPFIND', function (Request $request) use ($config): void {
 			$depthHeader = strtolower((string) $request->getHeader('depth'));
 
 			if ($depthHeader === 'infinity' && !$config->getSystemValue('dav.propfind.depth_infinity', false)) {
@@ -248,7 +248,7 @@ class Server {
 		}, 0);
 
 		// wait with registering these until auth is handled and the filesystem is setup
-		$this->server->on('beforeMethod:*', function () use ($root) {
+		$this->server->on('beforeMethod:*', function () use ($root): void {
 			// custom properties plugin must be the last one
 			$userSession = OC::$server->getUserSession();
 			$user = $userSession->getUser();

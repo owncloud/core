@@ -110,7 +110,7 @@ $server = $serverFactory->createServer($baseuri, $requestUri, $authBackend, func
 
 	\OC::$server->getEventDispatcher()->addListener(
 		'public.user.resolve',
-		function ($event) use ($share) {
+		function ($event) use ($share): void {
 			$event->setArgument('user', $share->getSharedWith());
 		}
 	);

@@ -4095,7 +4095,7 @@ class FeatureContext extends BehatVariablesContext {
 		$user = $this->getCurrentUser();
 		$this->setCurrentUser($this->getAdminUsername());
 		$this->runFunctionOnEveryServer(
-			function ($server) {
+			function ($server): void {
 				$this->restoreParameters($server);
 			}
 		);

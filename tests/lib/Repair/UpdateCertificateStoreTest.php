@@ -98,7 +98,7 @@ class UpdateCertificateStoreTest extends TestCase {
 	public function testRunRemovesPartialSystemBundle() {
 		$this->view->mkdir(\dirname($this->systemBundle));
 		$certificateManager = $this->createMock(\OC\Security\CertificateManager::class);
-		$certificateManager->method('createCertificateBundle')->willReturnCallback(function () {
+		$certificateManager->method('createCertificateBundle')->willReturnCallback(function (): void {
 			$this->view->file_put_contents($this->systemBundle, 'partial');
 			throw new \Exception('disk full');
 		});

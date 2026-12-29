@@ -150,7 +150,7 @@ class AppConfigTest extends TestCase {
 	}
 
 	public function testGetApps(): void {
-		$this->assertQueryCountMatches(1, function () {
+		$this->assertQueryCountMatches(1, function (): void {
 			$config = new \OC\AppConfig(\OC::$server->getDatabaseConnection());
 
 			$this->assertEquals([
@@ -214,14 +214,14 @@ class AppConfigTest extends TestCase {
 		$calledAfterSetValue = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'appconfig.beforesetvalue',
-			function (GenericEvent $event) use (&$calledBeforeSetValue) {
+			function (GenericEvent $event) use (&$calledBeforeSetValue): void {
 				$calledBeforeSetValue[] = 'appconfig.beforesetvalue';
 				$calledBeforeSetValue[] = $event;
 			}
 		);
 		\OC::$server->getEventDispatcher()->addListener(
 			'appconfig.aftersetvalue',
-			function (GenericEvent $event) use (&$calledAfterSetValue) {
+			function (GenericEvent $event) use (&$calledAfterSetValue): void {
 				$calledAfterSetValue[] = 'appconfig.aftersetvalue';
 				$calledAfterSetValue[] = $event;
 			}
@@ -307,14 +307,14 @@ class AppConfigTest extends TestCase {
 		$calledAfterSetValue = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'appconfig.beforesetvalue',
-			function (GenericEvent $event) use (&$calledBeforeSetValue) {
+			function (GenericEvent $event) use (&$calledBeforeSetValue): void {
 				$calledBeforeSetValue[] = 'appconfig.beforesetvalue';
 				$calledBeforeSetValue[] = $event;
 			}
 		);
 		\OC::$server->getEventDispatcher()->addListener(
 			'appconfig.aftersetvalue',
-			function (GenericEvent $event) use (&$calledAfterSetValue) {
+			function (GenericEvent $event) use (&$calledAfterSetValue): void {
 				$calledAfterSetValue[] = 'appconfig.aftersetvalue';
 				$calledAfterSetValue[] = $event;
 			}
@@ -354,14 +354,14 @@ class AppConfigTest extends TestCase {
 		$calledAfterDeleteValue = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'appconfig.beforedeletevalue',
-			function (GenericEvent $event) use (&$calledBeforeDeleteValue) {
+			function (GenericEvent $event) use (&$calledBeforeDeleteValue): void {
 				$calledBeforeDeleteValue[] = 'appconfig.beforedeletevalue';
 				$calledBeforeDeleteValue[] = $event;
 			}
 		);
 		\OC::$server->getEventDispatcher()->addListener(
 			'appconfig.afterdeletevalue',
-			function (GenericEvent $event) use (&$calledAfterDeleteValue) {
+			function (GenericEvent $event) use (&$calledAfterDeleteValue): void {
 				$calledAfterDeleteValue[] = 'appconfig.afterdeletevalue';
 				$calledAfterDeleteValue[] = $event;
 			}
@@ -402,14 +402,14 @@ class AppConfigTest extends TestCase {
 		$calledAfterDeleteApp = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'appconfig.beforedeleteapp',
-			function (GenericEvent $event) use (&$calledBeforeDeleteApp) {
+			function (GenericEvent $event) use (&$calledBeforeDeleteApp): void {
 				$calledBeforeDeleteApp[] = 'appconfig.beforedeleteapp';
 				$calledBeforeDeleteApp[] = $event;
 			}
 		);
 		\OC::$server->getEventDispatcher()->addListener(
 			'appconfig.afterdeleteapp',
-			function (GenericEvent $event) use (&$calledAfterDeleteApp) {
+			function (GenericEvent $event) use (&$calledAfterDeleteApp): void {
 				$calledAfterDeleteApp[] = 'appconfig.afterdeleteapp';
 				$calledAfterDeleteApp[] = $event;
 			}

@@ -133,7 +133,7 @@ class ExpireTrashTest extends TestCase {
 		$this->config->expects($this->any())
 			->method('setAppValue')
 			->with('files_trashbin', 'cronjob_trash_expiry_offset')
-			->willReturnCallback(function ($app, $key, $value) use (&$offsetSetCalls, $usersOffset, $expectedExpiries, $expectedEndOffset) {
+			->willReturnCallback(function ($app, $key, $value) use (&$offsetSetCalls, $usersOffset, $expectedExpiries, $expectedEndOffset): void {
 				$offsetSetCalls++;
 				if ($offsetSetCalls <= $expectedExpiries) {
 					// assert that offset is increased while expiration progresses

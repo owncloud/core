@@ -1128,7 +1128,7 @@ class VersioningTest extends TestCase {
 
 		$eventHandler
 			->method('callback')
-			->willReturnCallback(function ($p) use (&$params) {
+			->willReturnCallback(function ($p) use (&$params): void {
 				$params = $p;
 			});
 

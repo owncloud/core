@@ -460,13 +460,13 @@ class ViewTest extends TestCase {
 		Filesystem::mount($storage2, [], '/substorage');
 
 		$calledEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('file.aftercreate', function ($event) use (&$calledEvent) {
+		\OC::$server->getEventDispatcher()->addListener('file.aftercreate', function ($event) use (&$calledEvent): void {
 			$calledEvent[] = 'file.aftercreate';
 			$calledEvent[] = $event;
 		});
 
 		$calledCopyEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('file.aftercopy', function (GenericEvent $event) use (&$calledCopyEvent) {
+		\OC::$server->getEventDispatcher()->addListener('file.aftercopy', function (GenericEvent $event) use (&$calledCopyEvent): void {
 			$calledCopyEvent[] = 'file.aftercopy';
 			$calledCopyEvent[] = $event;
 		});
@@ -571,7 +571,7 @@ class ViewTest extends TestCase {
 		Filesystem::mount($storage1, [], '/');
 
 		$calledCreateEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('file.aftercreate', function ($event) use (&$calledCreateEvent) {
+		\OC::$server->getEventDispatcher()->addListener('file.aftercreate', function ($event) use (&$calledCreateEvent): void {
 			$calledCreateEvent[] = 'file.aftercreate';
 			$calledCreateEvent[] = $event;
 		});
@@ -582,12 +582,12 @@ class ViewTest extends TestCase {
 		$rootView->file_put_contents('/sub/deep/foo.txt', 'asd');
 
 		$calledBeforeDeleteEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('file.beforedelete', function ($event) use (&$calledBeforeDeleteEvent) {
+		\OC::$server->getEventDispatcher()->addListener('file.beforedelete', function ($event) use (&$calledBeforeDeleteEvent): void {
 			$calledBeforeDeleteEvent[] = 'file.beforedelete';
 			$calledBeforeDeleteEvent[] = $event;
 		});
 		$calledDeleteEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('file.afterdelete', function ($event) use (&$calledDeleteEvent) {
+		\OC::$server->getEventDispatcher()->addListener('file.afterdelete', function ($event) use (&$calledDeleteEvent): void {
 			$calledDeleteEvent[] = 'file.afterdelete';
 			$calledDeleteEvent[] = $event;
 		});
@@ -1180,7 +1180,7 @@ class ViewTest extends TestCase {
 		$view->touch('/test/foo/bar.txt', $time);
 
 		$calledEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('file.afterrename', function ($event) use (&$calledEvent) {
+		\OC::$server->getEventDispatcher()->addListener('file.afterrename', function ($event) use (&$calledEvent): void {
 			$calledEvent[] = 'file.afterrename';
 			$calledEvent[] = $event;
 		});
@@ -1933,7 +1933,7 @@ class ViewTest extends TestCase {
 		$this->connectMockHooks('write', $view, $path, $lockTypePre, $lockTypePost);
 
 		$calledCreateAllowedRun = [];
-		\OC::$server->getEventDispatcher()->addListener('file.beforeCreate', function (GenericEvent $event) use (&$calledCreateAllowedRun) {
+		\OC::$server->getEventDispatcher()->addListener('file.beforeCreate', function (GenericEvent $event) use (&$calledCreateAllowedRun): void {
 			$calledCreateAllowedRun[] = 'file.beforeCreate';
 			$event->setArgument('run', false);
 			$calledCreateAllowedRun[] = $event;
@@ -1978,12 +1978,12 @@ class ViewTest extends TestCase {
 
 		$calledCreateAllowedRun = [];
 		$calledWriteAllowedRun = [];
-		\OC::$server->getEventDispatcher()->addListener('file.beforeCreate', function (GenericEvent $event) use (&$calledCreateAllowedRun) {
+		\OC::$server->getEventDispatcher()->addListener('file.beforeCreate', function (GenericEvent $event) use (&$calledCreateAllowedRun): void {
 			$calledCreateAllowedRun[] = 'file.beforeCreate';
 			$event->setArgument('run', true);
 			$calledCreateAllowedRun[] = $event;
 		});
-		\OC::$server->getEventDispatcher()->addListener('file.beforeWrite', function (GenericEvent $event) use (&$calledWriteAllowedRun) {
+		\OC::$server->getEventDispatcher()->addListener('file.beforeWrite', function (GenericEvent $event) use (&$calledWriteAllowedRun): void {
 			$calledWriteAllowedRun[] = 'file.beforeWrite';
 			$event->setArgument('run', true);
 			$calledWriteAllowedRun[] = $event;
@@ -2232,7 +2232,7 @@ class ViewTest extends TestCase {
 		$storage->expects($this->once())
 			->method('copy')
 			->will($this->returnCallback(
-				function () {
+				function (): void {
 					throw new \Exception();
 				}
 			));
@@ -2433,7 +2433,7 @@ class ViewTest extends TestCase {
 		$this->assertNull($this->getFileLockType($view, $targetPath, true), 'Target path not locked before operation');
 
 		$calledRenameEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('file.afterrename', function ($event) use (&$calledRenameEvent) {
+		\OC::$server->getEventDispatcher()->addListener('file.afterrename', function ($event) use (&$calledRenameEvent): void {
 			$calledRenameEvent[] = 'file.afterrename';
 			$calledRenameEvent[] = $event;
 		});
@@ -2483,14 +2483,14 @@ class ViewTest extends TestCase {
 		$eventHandler->expects($this->any())
 			->method('preCallback')
 			->will($this->returnCallback(
-				function () use ($view, $path, $onMountPoint, &$lockTypePre) {
+				function () use ($view, $path, $onMountPoint, &$lockTypePre): void {
 					$lockTypePre = $this->getFileLockType($view, $path, $onMountPoint);
 				}
 			));
 		$eventHandler->expects($this->any())
 			->method('postCallback')
 			->will($this->returnCallback(
-				function () use ($view, $path, $onMountPoint, &$lockTypePost) {
+				function () use ($view, $path, $onMountPoint, &$lockTypePost): void {
 					$lockTypePost = $this->getFileLockType($view, $path, $onMountPoint);
 				}
 			));
@@ -2601,7 +2601,7 @@ class ViewTest extends TestCase {
 		$view = new View($root);
 
 		$calledUpdateEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('file.afterupdate', function ($event) use (&$calledUpdateEvent) {
+		\OC::$server->getEventDispatcher()->addListener('file.afterupdate', function ($event) use (&$calledUpdateEvent): void {
 			$calledUpdateEvent[] = 'file.afterupdate';
 			$calledUpdateEvent[] = $event;
 		});

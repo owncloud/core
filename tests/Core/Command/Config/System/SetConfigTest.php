@@ -216,7 +216,7 @@ class SetConfigTest extends TestCase {
 		$message = null;
 		$this->consoleOutput->expects($this->once())
 			->method('writeln')
-			->willReturnCallback(function ($line) use (&$message) {
+			->willReturnCallback(function ($line) use (&$message): void {
 				$message = $line;
 			});
 

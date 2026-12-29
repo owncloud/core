@@ -43,7 +43,7 @@ $application->registerEvents();
 $eventDispatcher = \OC::$server->getEventDispatcher();
 $eventDispatcher->addListener(
 	'OCA\Files::loadAdditionalScripts',
-	function () {
+	function (): void {
 		Util::addScript('files_sharing', 'share');
 		Util::addScript('files_sharing', 'sharetabview');
 		Util::addScript('files_sharing', 'sharedialogview');

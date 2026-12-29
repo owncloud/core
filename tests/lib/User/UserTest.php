@@ -134,13 +134,13 @@ class UserTest extends TestCase {
 		 * @var GenericEvent[] $calledEvents
 		 */
 		$calledEvents = [];
-		\OC::$server->getEventDispatcher()->addListener('user.beforesetpassword', function ($event) use (&$calledEvents) {
+		\OC::$server->getEventDispatcher()->addListener('user.beforesetpassword', function ($event) use (&$calledEvents): void {
 			$calledEvents['user.beforesetpassword'] = $event;
 		});
-		\OC::$server->getEventDispatcher()->addListener('OCP\User::validatePassword', function ($event) use (&$calledEvents) {
+		\OC::$server->getEventDispatcher()->addListener('OCP\User::validatePassword', function ($event) use (&$calledEvents): void {
 			$calledEvents['OCP\User::validatePassword'] = $event;
 		});
-		\OC::$server->getEventDispatcher()->addListener('user.aftersetpassword', function ($event) use (&$calledEvents) {
+		\OC::$server->getEventDispatcher()->addListener('user.aftersetpassword', function ($event) use (&$calledEvents): void {
 			$calledEvents['user.aftersetpassword'] = $event;
 		});
 		$backend = $this->createMock(IChangePasswordBackend::class);
@@ -479,7 +479,7 @@ class UserTest extends TestCase {
 		 * @param User $user
 		 * @param string $password
 		 */
-		$hook = function ($user, $password) use ($test, &$hooksCalled) {
+		$hook = function ($user, $password) use ($test, &$hooksCalled): void {
 			$hooksCalled++;
 			$test->assertEquals('foo', $user->getUID());
 			$test->assertEquals('bar', $password);
@@ -499,7 +499,7 @@ class UserTest extends TestCase {
 		$this->user = new User($account, $this->accountMapper, $emitter, $this->config, null, \OC::$server->getEventDispatcher());
 
 		$calledEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('user.aftersetpassword', function ($event) use (&$calledEvent) {
+		\OC::$server->getEventDispatcher()->addListener('user.aftersetpassword', function ($event) use (&$calledEvent): void {
 			$calledEvent[] = 'user.aftersetpassword';
 			$calledEvent[] = $event;
 		});
@@ -518,7 +518,7 @@ class UserTest extends TestCase {
 		/**
 		 * @param User $user
 		 */
-		$hook = function ($user) use ($test, &$hooksCalled) {
+		$hook = function ($user) use ($test, &$hooksCalled): void {
 			$hooksCalled++;
 			$test->assertEquals('foo', $user->getUID());
 		};
@@ -685,7 +685,7 @@ class UserTest extends TestCase {
 		$this->eventDispatcher->expects($this->once())
 			->method('dispatch')
 			->with($userExtendedAttributesEvent, UserExtendedAttributesEvent::USER_EXTENDED_ATTRIBUTES)
-			->will($this->returnCallback(function () {
+			->will($this->returnCallback(function (): void {
 				$this->user->getExtendedAttributes();
 			}));
 

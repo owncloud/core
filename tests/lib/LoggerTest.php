@@ -338,7 +338,7 @@ class LoggerTest extends TestCase {
 			$syncService,
 			$userSearch
 		);
-		$manager->listen('\OC\User', 'preLogin', function ($uid, $password) {
+		$manager->listen('\OC\User', 'preLogin', function ($uid, $password): void {
 			$e = new \Exception('test');
 			$this->logger->logException($e);
 			$logLines = $this->getLogs();
@@ -408,14 +408,14 @@ class LoggerTest extends TestCase {
 		$beforeWriteEvent = null;
 		$this->eventDispatcher->addListener(
 			'log.beforewrite',
-			function (GenericEvent $event) use (&$beforeWriteEvent) {
+			function (GenericEvent $event) use (&$beforeWriteEvent): void {
 				$beforeWriteEvent = $event;
 			}
 		);
 		$afterWriteEvent = null;
 		$this->eventDispatcher->addListener(
 			'log.afterwrite',
-			function (GenericEvent $event) use (&$afterWriteEvent) {
+			function (GenericEvent $event) use (&$afterWriteEvent): void {
 				$afterWriteEvent = $event;
 			}
 		);
@@ -455,7 +455,7 @@ class LoggerTest extends TestCase {
 		$beforeWriteEvent = null;
 		$this->eventDispatcher->addListener(
 			'log.beforewrite',
-			function (GenericEvent $event) use (&$beforeWriteEvent) {
+			function (GenericEvent $event) use (&$beforeWriteEvent): void {
 				$beforeWriteEvent = $event;
 			}
 		);

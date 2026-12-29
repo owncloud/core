@@ -686,17 +686,17 @@ class OC {
 		}
 
 		//make sure temporary files are cleaned up
-		\OC::$server->getShutdownHandler()->register(function () {
+		\OC::$server->getShutdownHandler()->register(function (): void {
 			$tmpManager = \OC::$server->getTempManager();
 			$tmpManager->clean();
 		});
-		\OC::$server->getShutdownHandler()->register(function () {
+		\OC::$server->getShutdownHandler()->register(function (): void {
 			$lockProvider = \OC::$server->getLockingProvider();
 			$lockProvider->releaseAll();
 		});
 		$debug = \OC::$server->getConfig()->getSystemValue('debug', false);
 		if ($debug) {
-			\OC::$server->getShutdownHandler()->register(function () {
+			\OC::$server->getShutdownHandler()->register(function (): void {
 				$queries = \OC::$server->getQueryLogger()->getQueries();
 				\OC::$server->getLogger()->debug("SQL query log", [
 					'app' => 'core/sql',
@@ -761,7 +761,7 @@ class OC {
 		if (\OC::$server->getSystemConfig()->getValue('installed', false) && !self::checkUpgrade(false)) {
 			// NOTE: This will be replaced to use OCP
 			$userSession = self::$server->getUserSession();
-			$userSession->listen('\OC\User', 'postLogin', function () {
+			$userSession->listen('\OC\User', 'postLogin', function (): void {
 				try {
 					$cache = new \OC\Cache\File();
 					$cache->gc();

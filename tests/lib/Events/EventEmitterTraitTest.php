@@ -38,12 +38,12 @@ class EventEmitterTraitTest extends TestCase {
 	 */
 	public function testEmittingCall($className, $eventName, $data) {
 		$calledAfterEvent = [];
-		\OC::$server->getEventDispatcher()->addListener("$className.after$eventName", function ($event) use (&$calledAfterEvent, &$className, &$eventName) {
+		\OC::$server->getEventDispatcher()->addListener("$className.after$eventName", function ($event) use (&$calledAfterEvent, &$className, &$eventName): void {
 			$calledAfterEvent[] = "$className.after$eventName";
 			$calledAfterEvent[] = $event;
 		});
 		$calledBeforeEvent = [];
-		\OC::$server->getEventDispatcher()->addListener("$className.before$eventName", function ($event) use (&$calledBeforeEvent, &$className, &$eventName) {
+		\OC::$server->getEventDispatcher()->addListener("$className.before$eventName", function ($event) use (&$calledBeforeEvent, &$className, &$eventName): void {
 			$calledBeforeEvent[] = "$className.before$eventName";
 			$calledBeforeEvent[] = $event;
 		});
@@ -75,12 +75,12 @@ class EventEmitterTraitTest extends TestCase {
 	 */
 	public function testEmittingCallWithAdditionalArgument($className, $eventName, $data) {
 		$calledAfterEvent = [];
-		\OC::$server->getEventDispatcher()->addListener("$className.after$eventName", function ($event) use (&$calledAfterEvent, &$className, &$eventName) {
+		\OC::$server->getEventDispatcher()->addListener("$className.after$eventName", function ($event) use (&$calledAfterEvent, &$className, &$eventName): void {
 			$calledAfterEvent[] = "$className.after$eventName";
 			$calledAfterEvent[] = $event;
 		});
 		$calledBeforeEvent = [];
-		\OC::$server->getEventDispatcher()->addListener("$className.before$eventName", function ($event) use (&$calledBeforeEvent, &$className, &$eventName) {
+		\OC::$server->getEventDispatcher()->addListener("$className.before$eventName", function ($event) use (&$calledBeforeEvent, &$className, &$eventName): void {
 			$calledBeforeEvent[] = "$className.before$eventName";
 			$calledBeforeEvent[] = $event;
 		});

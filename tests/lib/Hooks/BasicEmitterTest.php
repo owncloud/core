@@ -55,7 +55,7 @@ class BasicEmitterTest extends \Test\TestCase {
 	public function testAnonymousFunction() {
 		$this->expectException(\Test\Hooks\EmittedException::class);
 
-		$this->emitter->listen('Test', 'test', function () {
+		$this->emitter->listen('Test', 'test', function (): void {
 			throw new EmittedException;
 		});
 		$this->emitter->emitEvent('Test', 'test');
@@ -81,7 +81,7 @@ class BasicEmitterTest extends \Test\TestCase {
 
 	public function testOnlyCallOnce() {
 		$count = 0;
-		$listener = function () use (&$count) {
+		$listener = function () use (&$count): void {
 			$count++;
 		};
 		$this->emitter->listen('Test', 'test', $listener);
@@ -92,7 +92,7 @@ class BasicEmitterTest extends \Test\TestCase {
 
 	public function testDifferentMethods() {
 		$count = 0;
-		$listener = function () use (&$count) {
+		$listener = function () use (&$count): void {
 			$count++;
 		};
 		$this->emitter->listen('Test', 'test', $listener);
@@ -104,7 +104,7 @@ class BasicEmitterTest extends \Test\TestCase {
 
 	public function testDifferentScopes() {
 		$count = 0;
-		$listener = function () use (&$count) {
+		$listener = function () use (&$count): void {
 			$count++;
 		};
 		$this->emitter->listen('Test', 'test', $listener);
@@ -116,10 +116,10 @@ class BasicEmitterTest extends \Test\TestCase {
 
 	public function testDifferentCallbacks() {
 		$count = 0;
-		$listener1 = function () use (&$count) {
+		$listener1 = function () use (&$count): void {
 			$count++;
 		};
-		$listener2 = function () use (&$count) {
+		$listener2 = function () use (&$count): void {
 			$count++;
 		};
 		$this->emitter->listen('Test', 'test', $listener1);
@@ -133,7 +133,7 @@ class BasicEmitterTest extends \Test\TestCase {
 	public function testArguments() {
 		$this->expectException(\Test\Hooks\EmittedException::class);
 
-		$this->emitter->listen('Test', 'test', function ($foo, $bar) {
+		$this->emitter->listen('Test', 'test', function ($foo, $bar): void {
 			if ($foo == 'foo' and $bar == 'bar') {
 				throw new EmittedException;
 			}
@@ -146,7 +146,7 @@ class BasicEmitterTest extends \Test\TestCase {
 	public function testNamedArguments() {
 		$this->expectException(\Test\Hooks\EmittedException::class);
 
-		$this->emitter->listen('Test', 'test', function ($foo, $bar) {
+		$this->emitter->listen('Test', 'test', function ($foo, $bar): void {
 			if ($foo == 'foo' and $bar == 'bar') {
 				throw new EmittedException;
 			}
@@ -155,7 +155,7 @@ class BasicEmitterTest extends \Test\TestCase {
 	}
 
 	public function testRemoveAllSpecified() {
-		$listener = function () {
+		$listener = function (): void {
 			throw new EmittedException;
 		};
 		$this->emitter->listen('Test', 'test', $listener);
@@ -166,10 +166,10 @@ class BasicEmitterTest extends \Test\TestCase {
 	}
 
 	public function testRemoveWildcardListener() {
-		$listener1 = function () {
+		$listener1 = function (): void {
 			throw new EmittedException;
 		};
-		$listener2 = function () {
+		$listener2 = function (): void {
 			throw new EmittedException;
 		};
 		$this->emitter->listen('Test', 'test', $listener1);
@@ -181,7 +181,7 @@ class BasicEmitterTest extends \Test\TestCase {
 	}
 
 	public function testRemoveWildcardMethod() {
-		$listener = function () {
+		$listener = function (): void {
 			throw new EmittedException;
 		};
 		$this->emitter->listen('Test', 'test', $listener);
@@ -194,7 +194,7 @@ class BasicEmitterTest extends \Test\TestCase {
 	}
 
 	public function testRemoveWildcardScope() {
-		$listener = function () {
+		$listener = function (): void {
 			throw new EmittedException;
 		};
 		$this->emitter->listen('Test', 'test', $listener);
@@ -207,7 +207,7 @@ class BasicEmitterTest extends \Test\TestCase {
 	}
 
 	public function testRemoveWildcardScopeAndMethod() {
-		$listener = function () {
+		$listener = function (): void {
 			throw new EmittedException;
 		};
 		$this->emitter->listen('Test', 'test', $listener);
@@ -226,10 +226,10 @@ class BasicEmitterTest extends \Test\TestCase {
 	public function testRemoveKeepOtherCallback() {
 		$this->expectException(\Test\Hooks\EmittedException::class);
 
-		$listener1 = function () {
+		$listener1 = function (): void {
 			throw new EmittedException;
 		};
-		$listener2 = function () {
+		$listener2 = function (): void {
 			throw new EmittedException;
 		};
 		$this->emitter->listen('Test', 'test', $listener1);
@@ -245,7 +245,7 @@ class BasicEmitterTest extends \Test\TestCase {
 	public function testRemoveKeepOtherMethod() {
 		$this->expectException(\Test\Hooks\EmittedException::class);
 
-		$listener = function () {
+		$listener = function (): void {
 			throw new EmittedException;
 		};
 		$this->emitter->listen('Test', 'test', $listener);
@@ -261,7 +261,7 @@ class BasicEmitterTest extends \Test\TestCase {
 	public function testRemoveKeepOtherScope() {
 		$this->expectException(\Test\Hooks\EmittedException::class);
 
-		$listener = function () {
+		$listener = function (): void {
 			throw new EmittedException;
 		};
 		$this->emitter->listen('Test', 'test', $listener);
@@ -277,7 +277,7 @@ class BasicEmitterTest extends \Test\TestCase {
 	public function testRemoveNonExistingName() {
 		$this->expectException(\Test\Hooks\EmittedException::class);
 
-		$listener = function () {
+		$listener = function (): void {
 			throw new EmittedException;
 		};
 		$this->emitter->listen('Test', 'test', $listener);

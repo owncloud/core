@@ -110,7 +110,7 @@ class LockManagerTest extends TestCase {
 		$this->lockMapper->method('getLocksByPath')->willReturn([]);
 		$this->lockMapper->expects($this->once())
 			->method('insert')
-			->willReturnCallback(function (Lock $lock) {
+			->willReturnCallback(function (Lock $lock): void {
 				$this->assertEquals(30 * 60, $lock->getTimeout());
 				$this->assertEquals('qwertzuiopü', $lock->getToken());
 				$this->assertEquals(\md5('qwertzuiopü'), $lock->getTokenHash());
@@ -145,7 +145,7 @@ class LockManagerTest extends TestCase {
 		$this->lockMapper->method('getLocksByPath')->willReturn([]);
 		$this->lockMapper->expects($this->once())
 			->method('insert')
-			->willReturnCallback(function (Lock $lock) {
+			->willReturnCallback(function (Lock $lock): void {
 				$this->assertEquals(30 * 60, $lock->getTimeout());
 				$this->assertEquals('qwertzuiopü', $lock->getToken());
 				$this->assertEquals(\md5('qwertzuiopü'), $lock->getTokenHash());
@@ -180,7 +180,7 @@ class LockManagerTest extends TestCase {
 		$this->lockMapper->method('getLocksByPath')->willReturn([]);
 		$this->lockMapper->expects($this->once())
 			->method('insert')
-			->willReturnCallback(function (Lock $lock) {
+			->willReturnCallback(function (Lock $lock): void {
 				$this->assertEquals(30 * 60, $lock->getTimeout());
 				$this->assertEquals('qwertzuiopü', $lock->getToken());
 				$this->assertEquals(\md5('qwertzuiopü'), $lock->getTokenHash());
@@ -221,7 +221,7 @@ class LockManagerTest extends TestCase {
 
 		$this->lockMapper->expects($this->once())
 			->method('update')
-			->willReturnCallback(function (Lock $lock) {
+			->willReturnCallback(function (Lock $lock): void {
 				$this->assertEquals(60 * 60, $lock->getTimeout());
 			});
 

@@ -504,7 +504,7 @@ class ViewControllerTest extends TestCase {
 		$this->eventDispatcher->expects($this->once())
 			->method('dispatch')
 			->with($event, 'files.resolvePrivateLink')
-			->will($this->returnCallback(function ($event, $eventName) {
+			->will($this->returnCallback(function ($event, $eventName): void {
 				$event->setArgument('resolvedWebLink', '/owncloud/weblink/' . $event->getArgument('uid') . '/' . $event->getArgument('fileid'));
 				$event->setArgument('resolvedDavLink', '/owncloud/davlink/' . $event->getArgument('uid') . '/' . $event->getArgument('fileid'));
 			}));

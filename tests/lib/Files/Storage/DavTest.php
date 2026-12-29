@@ -609,7 +609,7 @@ class DavTest extends TestCase {
 		$uploadOptions = null;
 		$this->httpClient->expects($this->once())
 			->method('put')
-			->will($this->returnCallback(function ($url, $options) use (&$uploadUrl, &$uploadOptions) {
+			->will($this->returnCallback(function ($url, $options) use (&$uploadUrl, &$uploadOptions): void {
 				$uploadUrl = $url;
 				$uploadOptions = $options;
 			}));
@@ -653,7 +653,7 @@ class DavTest extends TestCase {
 		$uploadOptions = null;
 		$this->httpClient->expects($this->once())
 			->method('put')
-			->will($this->returnCallback(function ($url, $options) use (&$uploadUrl, &$uploadOptions) {
+			->will($this->returnCallback(function ($url, $options) use (&$uploadUrl, &$uploadOptions): void {
 				$uploadUrl = $url;
 				$uploadOptions = $options;
 			}));
@@ -812,7 +812,7 @@ class DavTest extends TestCase {
 		$uploadOptions = null;
 		$this->httpClient->expects($this->once())
 			->method('put')
-			->will($this->returnCallback(function ($url, $options) use (&$uploadUrl, &$uploadOptions) {
+			->will($this->returnCallback(function ($url, $options) use (&$uploadUrl, &$uploadOptions): void {
 				$uploadUrl = $url;
 				$uploadOptions = $options;
 			}));

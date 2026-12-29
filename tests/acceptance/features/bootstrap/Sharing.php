@@ -2680,7 +2680,7 @@ trait Sharing {
 		// change string "true"/"false" to boolean inside array
 		\array_walk_recursive(
 			$attributes,
-			function (&$value, $key) {
+			function (&$value, $key): void {
 				if ($key !== 'enabled') {
 					return;
 				}
