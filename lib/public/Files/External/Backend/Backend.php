@@ -115,7 +115,6 @@ abstract class Backend implements \JsonSerializable {
 	/**
 	 * Serialize into JSON for client-side JS
 	 *
-	 * @return array
 	 * @since 10.0
 	 */
 	public function jsonSerialize(): array {

@@ -34,7 +34,6 @@ interface ILicense {
 
 	/**
 	 * get the raw license string, such as "owncloud_28731_df987_234sf"
-	 * @return string
 	 */
 	public function getLicenseString(): string;
 
@@ -42,7 +41,6 @@ interface ILicense {
 	 * Check if this license is valid. The license might be expired but valid.
 	 * Note that if the license fails to be parsed, it must return false, not throw an
 	 * exception
-	 * @return bool
 	 */
 	public function isValid(): bool;
 
@@ -55,7 +53,6 @@ interface ILicense {
 
 	/**
 	 * Get the type of the license, one of the LICENSE_TYPE_* constants
-	 * @return int
 	 */
 	public function getType(): int;
 }

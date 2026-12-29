@@ -462,8 +462,6 @@ class Notifications {
 	 * Validate ocs response - 100 or 200 means success
 	 *
 	 * @param array $status
-	 *
-	 * @return bool
 	 */
 	private function isOcsStatusOk($status): bool {
 		$statusCode = $status['ocs']['meta']['statuscode'] ?? 500;

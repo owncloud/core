@@ -81,7 +81,6 @@ class Verifier {
 	 * @param bool $coreMode Whether to validate in core mode (CN must be 'core')
 	 * @param ?\DateTimeInterface $now Reference time for validity checks (defaults to current UTC)
 	 * @param array $excludedFiles Files to exclude from integrity diff
-	 * @return VerificationResult
 	 * @throws MissingSignatureException
 	 * @throws BadChainException
 	 * @throws \OC\IntegrityCheck\Exceptions\BadAlgorithmException

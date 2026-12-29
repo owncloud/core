@@ -1351,9 +1351,6 @@ class RequestTest extends TestCase {
 		$this->assertSame($expected, $request->getPathInfo());
 	}
 
-	/**
-	 * @return array
-	 */
 	public function genericPathInfoProvider(): array {
 		return [
 			['/core/index.php?XDEBUG_SESSION_START=14600', '/core/index.php', '', ''],

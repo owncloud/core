@@ -94,7 +94,6 @@ class Setup {
 	 * Wrapper around the "class_exists" PHP function to be able to mock it
 	 *
 	 * @param string $name
-	 * @return bool
 	 */
 	protected function IsClassExisting(string $name): bool {
 		return \class_exists($name);
@@ -104,7 +103,6 @@ class Setup {
 	 * Wrapper around the "is_callable" PHP function to be able to mock it
 	 *
 	 * @param string $name
-	 * @return bool
 	 */
 	protected function is_callable(string $name): bool {
 		return \is_callable($name);
@@ -112,8 +110,6 @@ class Setup {
 
 	/**
 	 * Wrapper around \PDO::getAvailableDrivers
-	 *
-	 * @return array
 	 */
 	protected function getAvailableDbDriversForPdo(): array {
 		return \PDO::getAvailableDrivers();
@@ -123,7 +119,6 @@ class Setup {
 	 * Get the available and supported databases of this instance
 	 *
 	 * @param bool $allowAllDatabases
-	 * @return array
 	 * @throws Exception
 	 */
 	public function getSupportedDatabases(bool $allowAllDatabases = false): array {

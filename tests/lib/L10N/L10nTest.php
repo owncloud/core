@@ -23,9 +23,6 @@ use OCP\IRequest;
  * @package Test\L10N
  */
 class L10nTest extends TestCase {
-	/**
-	 * @return Factory
-	 */
 	protected function getFactory(): Factory {
 		/** @var IConfig $config */
 		$config = $this->createMock(IConfig::class);

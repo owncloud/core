@@ -294,7 +294,6 @@ class CacheJail extends CacheWrapper {
 	 * get the path of a file on this storage by it's id
 	 *
 	 * @param int $id
-	 * @return string|null
 	 */
 	public function getPathById($id): ?string {
 		$path = $this->cache->getPathById($id);

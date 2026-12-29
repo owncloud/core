@@ -62,7 +62,6 @@ class CronController extends Controller {
 	 * @PublicPage
 	 * @NoCSRFRequired
 	 *
-	 * @return JSONResponse
 	 * @throws \Exception
 	 */
 	public function run(): JSONResponse {

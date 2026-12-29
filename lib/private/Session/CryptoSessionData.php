@@ -102,7 +102,6 @@ class CryptoSessionData implements \ArrayAccess, ISession {
 	 * Check if a named key exists in the session
 	 *
 	 * @param string $key
-	 * @return bool
 	 */
 	public function exists($key): bool {
 		return isset($this->sessionValues[$key]);
@@ -132,7 +131,6 @@ class CryptoSessionData implements \ArrayAccess, ISession {
 	 * Wrapper around session_regenerate_id
 	 *
 	 * @param bool $deleteOldSession Whether to delete the old associated session file or not.
-	 * @return void
 	 */
 	public function regenerateId($deleteOldSession = true): void {
 		$this->session->regenerateId($deleteOldSession);
@@ -141,7 +139,6 @@ class CryptoSessionData implements \ArrayAccess, ISession {
 	/**
 	 * Wrapper around session_id
 	 *
-	 * @return string
 	 * @throws SessionNotAvailableException
 	 * @since 9.1.0
 	 */
@@ -163,7 +160,6 @@ class CryptoSessionData implements \ArrayAccess, ISession {
 
 	/**
 	 * @param mixed $offset
-	 * @return bool
 	 */
 	public function offsetExists($offset): bool {
 		return $this->exists($offset);
@@ -171,7 +167,6 @@ class CryptoSessionData implements \ArrayAccess, ISession {
 
 	/**
 	 * @param mixed $offset
-	 * @return string|null
 	 */
 	public function offsetGet($offset): ?string {
 		return $this->get($offset);

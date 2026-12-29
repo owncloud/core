@@ -385,8 +385,6 @@ class View {
 	 * Checks whether given path is a share folder or one of share folder parents
 	 *
 	 * @param $path - path relative to the files folder
-	 *
-	 * @return bool
 	 */
 	protected function isShareFolderOrShareFolderParent($path): bool {
 		$shareFolder = \trim($this->config->getSystemValue('share_folder', '/') ?? '', '/');

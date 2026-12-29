@@ -62,7 +62,6 @@ class TrashbinSkipChecker {
 	 *
 	 * @param View $view resource view
 	 * @param string $relativePath relative path to the file or folder
-	 * @return bool
 	 */
 	public function shouldSkipPath(View $view, string $relativePath): bool {
 		$isFolder = $view->getMimeType($relativePath) === 'httpd/unix-directory';

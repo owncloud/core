@@ -80,7 +80,6 @@ class CloudController extends OCSController {
 	 * @NoCSRFRequired
 	 * @CORS
 	 *
-	 * @return array
 	 * @throws \OCP\PreConditionNotMetException
 	 */
 	public function getSigningKey(): array {

@@ -65,7 +65,6 @@ interface IRequest {
 	/**
 	 * @param string $name
 	 *
-	 * @return string|null
 	 * @since 6.0.0
 	 */
 	public function getHeader(string $name): ?string;

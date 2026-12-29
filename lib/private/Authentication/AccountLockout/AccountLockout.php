@@ -106,7 +106,6 @@ class AccountLockout {
 	 * between existing and unknown login names.
 	 *
 	 * @param string $login the login name as submitted
-	 * @return int
 	 */
 	public function getRemainingLockTime($login): int {
 		if (!$this->isEnabled()) {

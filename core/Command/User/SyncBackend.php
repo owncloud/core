@@ -123,7 +123,6 @@ class SyncBackend extends Command {
 	/**
 	 * @param InputInterface $input
 	 * @param OutputInterface $output
-	 * @return int
 	 * @throws NotPermittedActionException
 	 */
 	protected function execute(InputInterface $input, OutputInterface $output): int {
@@ -192,7 +191,6 @@ class SyncBackend extends Command {
 	 * @param SyncService $syncService
 	 * @param UserInterface $backend
 	 * @param string $missingAccountsAction
-	 * @return bool
 	 * @throws NotPermittedActionException
 	 */
 	private function syncMultipleUsers(
@@ -270,7 +268,6 @@ class SyncBackend extends Command {
 	 * @param UserInterface $backend
 	 * @param string $uid
 	 * @param string $missingAccountsAction
-	 * @return bool
 	 * @throws NotPermittedActionException
 	 */
 	private function syncSingleUser(
@@ -330,7 +327,6 @@ class SyncBackend extends Command {
 	}
 	/**
 	 * @param $backend
-	 * @return null|UserInterface
 	 */
 	private function getBackend($backend): ?UserInterface {
 		switch ($backend) {

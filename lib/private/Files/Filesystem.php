@@ -1092,8 +1092,6 @@ class Filesystem {
 
 	/**
 	 * Determines whether primary object storage is enabled on the instance
-	 *
-	 * @return bool
 	 */
 	public static function isPrimaryObjectStorageEnabled(): bool {
 		$config = \OC::$server->getConfig();

@@ -238,7 +238,6 @@ class PublicSharedRootNode extends Collection implements IACL {
 
 	/**
 	 * An anonymous upload folder aka file drop folder has only the create permission
-	 * @return bool
 	 */
 	public function isFileDropFolder(): bool {
 		return $this->share->getPermissions() === Constants::PERMISSION_CREATE;

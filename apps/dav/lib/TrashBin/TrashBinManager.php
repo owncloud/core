@@ -83,7 +83,6 @@ class TrashBinManager {
 	 * @param string $user
 	 * @param AbstractTrashBinNode $trashItem
 	 * @param $targetLocation
-	 * @return bool
 	 * @throws ForbiddenException
 	 * @throws LockedException
 	 * @throws StorageNotAvailableException

@@ -317,8 +317,6 @@ class FedShareManager {
 	 *
 	 * @param IShare $share
 	 * @param int $permissions
-	 *
-	 * @return void
 	 */
 	public function updatePermissions(IShare $share, int $permissions): void {
 		# permissions can only be reduced but not upgraded

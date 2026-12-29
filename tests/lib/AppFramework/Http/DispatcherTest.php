@@ -51,7 +51,6 @@ class TestController extends Controller {
 	 * @param bool $bool
 	 * @param int $test
 	 * @param int $test2
-	 * @return array
 	 */
 	public function exec($int, $bool, $test=4, $test2=1): array {
 		$this->registerResponder('text', function ($in) {
@@ -65,7 +64,6 @@ class TestController extends Controller {
 	 * @param bool $bool
 	 * @param int $test
 	 * @param int $test2
-	 * @return DataResponse
 	 */
 	public function execDataResponse($int, $bool, $test=4, $test2=1): DataResponse {
 		return new DataResponse([

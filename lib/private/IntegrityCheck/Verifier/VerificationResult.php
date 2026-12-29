@@ -27,8 +27,6 @@ class VerificationResult {
 
 	/**
 	 * Create a result indicating verification passed.
-	 *
-	 * @return self
 	 */
 	public static function passed(): self {
 		return new self(true, [], false);
@@ -38,7 +36,6 @@ class VerificationResult {
 	 * Create a result indicating integrity diff failure.
 	 *
 	 * @param array $diff The structured diff array
-	 * @return self
 	 */
 	public static function diffFailure(array $diff): self {
 		return new self(false, $diff, false);
@@ -50,8 +47,6 @@ class VerificationResult {
 	 * This represents the warn-and-allow case from spec §8 case 2: a valid but
 	 * expired G1 app is allowed until LEGACY_SUNSET (2026-12-31), provided all
 	 * other checks pass (chain, signature, revocation, identity, diff).
-	 *
-	 * @return self
 	 */
 	public static function legacyWarn(): self {
 		return new self(true, [], true);
@@ -59,8 +54,6 @@ class VerificationResult {
 
 	/**
 	 * Check if verification passed.
-	 *
-	 * @return bool
 	 */
 	public function isPassed(): bool {
 		return $this->passed;
@@ -68,8 +61,6 @@ class VerificationResult {
 
 	/**
 	 * Check if this is a legacy-warn result (expired G1 app, allowed until sunset).
-	 *
-	 * @return bool
 	 */
 	public function isLegacyWarn(): bool {
 		return $this->isLegacyWarn;
@@ -77,8 +68,6 @@ class VerificationResult {
 
 	/**
 	 * Get the integrity diff (empty array if passed or legacy-warn).
-	 *
-	 * @return array
 	 */
 	public function getDiff(): array {
 		return $this->diff;
@@ -95,8 +84,6 @@ class VerificationResult {
 	 * NOTE: The LEGACY_ACCEPTED_WARN marker is special-cased by Checker::hasPassedCheck():
 	 * a non-empty results array is normally treated as FAILED, but legacyWarn is a
 	 * pass-with-warning, so this marker is treated as passed.
-	 *
-	 * @return array
 	 */
 	public function toLegacyResultArray(): array {
 		if ($this->isLegacyWarn) {

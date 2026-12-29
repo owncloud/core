@@ -104,7 +104,6 @@ class APCu extends Cache implements IMemcache {
 	 * @param string $key
 	 * @param mixed $old
 	 * @param mixed $new
-	 * @return bool
 	 */
 	public function cas($key, $old, $new): bool {
 		// apc only does cas for ints
@@ -115,9 +114,6 @@ class APCu extends Cache implements IMemcache {
 		return $this->casEmulated($key, $old, $new);
 	}
 
-	/**
-	 * @return bool
-	 */
 	public static function isAvailable(): bool {
 		if (!\extension_loaded('apcu')) {
 			return false;

@@ -24,7 +24,6 @@ class StoragesBackendChecker {
 
 	/**
 	 * Checks if the regular users are allowed to mount external storages
-	 * @return bool
 	 */
 	public function isUserMountingAllowed(): bool {
 		if ($this->allowUserMounting === null) {
@@ -52,7 +51,6 @@ class StoragesBackendChecker {
 	 * Checks if the regular users are allowed to mount the specified backend.
 	 * Note that the admin might still mount the backend.
 	 * @param Backend $backend
-	 * @return bool
 	 */
 	public function isAllowedUserBackend(Backend $backend): bool {
 		// Allowing users to mount local storage is a security risk, so it's
@@ -72,7 +70,6 @@ class StoragesBackendChecker {
 	/**
 	 * Checks if the admin is allowed to mount the specified backend.
 	 * @param Backend $backend
-	 * @return bool
 	 */
 	public function isAllowedAdminBackend(Backend $backend): bool {
 		if ($this->canCreateNewLocalStorage === null) {

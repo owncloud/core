@@ -180,7 +180,6 @@ class OCSAuthAPIController extends OCSController {
 	 * @note method is public for testing purposes
 	 * @param string|null $url
 	 * @param string|null $token
-	 * @return bool
 	 * @throws Exception
 	 */
 	public function isValidToken(?string $url, ?string $token): bool {

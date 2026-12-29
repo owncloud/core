@@ -160,8 +160,6 @@ $this->create('heartbeat', '/heartbeat')->action(function () {
  * Since we have two different deployment modes - external or as oc10 app -
  * we can't just decide based on whether or not the app is enabled. Only if it's
  * installed at all, we return false on the disabled app.
- *
- * @return bool
  */
 function isWebRewriteLinksEnabled(): bool {
 	if (\OC::$server->getAppManager()->isInstalled('web')

@@ -77,7 +77,6 @@ class UserSyncController extends OCSController {
 	 * @NoCSRFRequired
 	 *
 	 * @param string $userId
-	 * @return Result
 	 */
 	public function syncUser($userId): Result {
 		foreach ($this->userManager->getBackends() as $backend) {

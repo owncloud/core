@@ -33,7 +33,6 @@ interface IProvidesVersionAuthor {
 	 * Returns the username of author which made this edit. Returns
 	 * empty string if this is the initial version @see IProvidesVersionAuthor::getCreatedBy()
 	 *
-	 * @return string
 	 * @since 10.9.0
 	 */
 	public function getEditedBy() : string;

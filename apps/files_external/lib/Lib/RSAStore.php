@@ -40,7 +40,6 @@ class RSAStore {
 	/**
 	 * Get the global instance of the RSAStore. If no one is set yet, a new
 	 * one will be created using real server components.
-	 * @return RSAStore
 	 */
 	public static function getGlobalInstance(): RSAStore {
 		if (self::$rsaStore === null) {

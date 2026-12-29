@@ -48,7 +48,6 @@ interface IMailer {
 	/**
 	 * Creates a new message object that can be passed to send()
 	 *
-	 * @return Message
 	 * @since 8.1.0
 	 */
 	public function createMessage(): Message;

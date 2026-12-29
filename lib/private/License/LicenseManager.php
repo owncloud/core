@@ -64,7 +64,6 @@ class LicenseManager implements ILicenseManager {
 	 * and p = the grace period (24h)
 	 *
 	 * @param int $timestamp the timestamp when the grace period started
-	 * @return bool
 	 */
 	private function isNowUnderGracePeriod(int $timestamp): bool {
 		$currentTime = $this->timeFactory->getTime();

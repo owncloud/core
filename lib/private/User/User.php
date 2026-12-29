@@ -188,8 +188,6 @@ class User implements IUser {
 	/**
 	 * get the display name for the user, if no specific display name is set
 	 * it will fall back to the user id
-	 *
-	 * @return string
 	 */
 	public function getDisplayName(): string {
 		$displayName = $this->account->getDisplayName() ?? '';
@@ -285,8 +283,6 @@ class User implements IUser {
  
 	/**
 	 * Delete the user
-	 *
-	 * @return bool
 	 */
 	public function delete(): bool {
 		if ($this->emitter) {

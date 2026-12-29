@@ -97,7 +97,6 @@ class Principal implements BackendInterface {
 	 * getPrincipalsByPrefix.
 	 *
 	 * @param string $path
-	 * @return array|null
 	 */
 	public function getPrincipalByPath($path): ?array {
 		[$prefix, $name] = \Sabre\Uri\split($path);
@@ -217,7 +216,6 @@ class Principal implements BackendInterface {
 
 	/**
 	 * @param IUser $user
-	 * @return array
 	 */
 	protected function userToPrincipal(IUser $user): array {
 		$userId = $user->getUID();

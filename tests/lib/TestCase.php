@@ -171,7 +171,6 @@ abstract class TestCase extends BaseTestCase {
 	 * @param $object
 	 * @param $methodName
 	 * @param array $parameters
-	 * @return mixed
 	 */
 	protected static function invokePrivate($object, $methodName, array $parameters = []): mixed {
 		if (\is_string($object)) {
@@ -498,8 +497,6 @@ abstract class TestCase extends BaseTestCase {
 	 * The returned string has equivalent functionality as HTML.
 	 *
 	 * @param string $inputHtml
-	 *
-	 * @return string
 	 */
 	private function normalizeHTML(string $inputHtml):string {
 		$inputLines = \explode("\n", $inputHtml);

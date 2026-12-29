@@ -73,7 +73,6 @@ class TimestampFormatter implements OutputFormatterInterface {
 	 * Checks if output formatter has style with specified name.
 	 *
 	 * @param string $name
-	 * @return bool
 	 */
 	public function hasStyle($name): bool {
 		return $this->formatter->hasStyle($name);
@@ -83,7 +82,6 @@ class TimestampFormatter implements OutputFormatterInterface {
 	 * Gets style options from style with specified name.
 	 *
 	 * @param string $name
-	 * @return OutputFormatterStyleInterface
 	 */
 	public function getStyle($name): OutputFormatterStyleInterface {
 		return $this->formatter->getStyle($name);
