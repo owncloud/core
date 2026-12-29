@@ -36,7 +36,6 @@ class ApplicableControllerTest extends \Test\TestCase {
 	private MockObject $userManager;
 	/** @var IGroupManager */
 	private MockObject $groupManager;
-	/** @var ApplicableController */
 	private ApplicableController $controller;
 
 	protected function setUp(): void {

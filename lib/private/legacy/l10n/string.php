@@ -33,7 +33,6 @@ class OC_L10N_String implements JsonSerializable {
 
 	protected string $text;
 
-	/** @var array */
 	protected array $parameters;
 
 	/** @var integer */

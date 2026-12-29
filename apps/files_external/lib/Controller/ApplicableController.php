@@ -26,9 +26,7 @@ use OCP\IUserManager;
 use OCP\IGroupManager;
 
 class ApplicableController extends Controller {
-	/** @var IUserManager */
 	private IUserManager $userManager;
-	/** @var IGroupManager */
 	private IGroupManager $groupManager;
 
 	/**
