@@ -64,10 +64,6 @@ class RepairUnmergedShares implements IRepairStep {
 	/** @var IQueryBuilder */
 	private $queryUpdateShareInBatch;
 
-	/**
-	 * @param \OCP\IConfig $config
-	 * @param \OCP\IDBConnection $connection
-	 */
 	public function __construct(
 		IConfig $config,
 		IDBConnection $connection,

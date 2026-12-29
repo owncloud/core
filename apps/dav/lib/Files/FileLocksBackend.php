@@ -178,7 +178,6 @@ class FileLocksBackend implements BackendInterface {
 	 * Locks a uri
 	 *
 	 * @param string $uri
-	 * @param Locks\LockInfo $lockInfo
 	 * @return bool
 	 */
 	public function lock($uri, Locks\LockInfo $lockInfo) {
@@ -220,7 +219,6 @@ class FileLocksBackend implements BackendInterface {
 	 * Removes a lock from a uri
 	 *
 	 * @param string $uri
-	 * @param Locks\LockInfo $lockInfo
 	 * @return bool
 	 */
 	public function unlock($uri, Locks\LockInfo $lockInfo) {

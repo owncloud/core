@@ -45,10 +45,6 @@ class UpdateCertificateStore implements IRepairStep {
 	/** @var IConfig */
 	protected $config;
 
-	/**
-	 * @param Server $server
-	 * @param IConfig $config
-	 */
 	public function __construct(
 		Server $server,
 		IConfig $config

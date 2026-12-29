@@ -91,7 +91,6 @@ class ExpireTrash extends TimedJob {
 	}
 
 	/**
-	 * @param $argument
 	 * @throws \Exception
 	 */
 	protected function run($argument) {

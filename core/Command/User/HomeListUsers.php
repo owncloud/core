@@ -37,9 +37,6 @@ class HomeListUsers extends Base {
 	/** @var \OCP\IUserManager */
 	protected $userManager;
 
-	/**
-	 * @param IDBConnection $connection
-	 */
 	public function __construct(
 		IDBConnection $connection,
 		IUserManager $userManager

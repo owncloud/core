@@ -75,7 +75,6 @@ class Base {
 	}
 
 	/**
-	 * @param ITheme $theme
 	 * @param string $app
 	 * @param string|false $appDir
 	 * @return string[]
@@ -96,7 +95,6 @@ class Base {
 	}
 
 	/**
-	 * @param ITheme $theme
 	 * @param string $serverRoot
 	 * @return string[]
 	 */
@@ -105,7 +103,6 @@ class Base {
 	}
 
 	/**
-	 * @param ITheme $theme
 	 * @param string $serverRoot
 	 * @return string[]
 	 */
@@ -117,7 +114,6 @@ class Base {
 	 * Get path to templates directory in theme (if any) and then
 	 * in the requested ownCloud location
 	 *
-	 * @param ITheme $theme
 	 * @param string $basePath
 	 * @param string $relativePath
 	 * @return string[]

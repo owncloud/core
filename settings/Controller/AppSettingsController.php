@@ -49,10 +49,6 @@ class AppSettingsController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IL10N $l10n
-	 * @param IConfig $config
-	 * @param IAppManager $appManager
 	 */
 	public function __construct(
 		$appName,

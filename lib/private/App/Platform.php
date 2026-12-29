@@ -36,9 +36,6 @@ class Platform {
 	/** @var IConfig */
 	private $config;
 
-	/**
-	 * @param IConfig $config
-	 */
 	public function __construct(IConfig $config) {
 		$this->config = $config;
 	}
@@ -85,7 +82,6 @@ class Platform {
 	}
 
 	/**
-	 * @param $command
 	 * @return bool
 	 */
 	public function isCommandKnown($command) {

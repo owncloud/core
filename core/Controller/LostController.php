@@ -79,19 +79,8 @@ class LostController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IURLGenerator $urlGenerator
-	 * @param IUserManager $userManager
-	 * @param OC_Defaults $defaults
-	 * @param IL10N $l10n
-	 * @param IConfig $config
-	 * @param ISecureRandom $secureRandom
 	 * @param string $from
 	 * @param string $isDataEncrypted
-	 * @param IMailer $mailer
-	 * @param ITimeFactory $timeFactory
-	 * @param ILogger $logger
-	 * @param Session $userSession
 	 */
 	public function __construct(
 		$appName,
@@ -185,8 +174,6 @@ class LostController extends Controller {
 	}
 
 	/**
-	 * @param $message
-	 * @param array $additional
 	 * @return array
 	 */
 	private function error($message, array $additional= []) {

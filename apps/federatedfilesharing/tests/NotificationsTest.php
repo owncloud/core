@@ -210,10 +210,6 @@ class NotificationsTest extends \Test\TestCase {
 	/**
 	 * @dataProvider dataTryHttpPostToShareEndpointInException
 	 *
-	 * @param $exception
-	 * @param $isDiscoveryException
-	 * @param $allowHttpFallback
-	 * @param $expectedTries
 	 * @param array $expected
 	 */
 	public function testTryHttpPostToShareEndpointInException($exception, $isDiscoveryException, $allowHttpFallback, $expectedTries, $expected) {

@@ -86,7 +86,6 @@ interface IEvent {
 	 * Set the subject of the activity
 	 *
 	 * @param string $subject
-	 * @param array $parameters
 	 * @return IEvent
 	 * @since 8.2.0
 	 */
@@ -96,7 +95,6 @@ interface IEvent {
 	 * Set the message of the activity
 	 *
 	 * @param string $message
-	 * @param array $parameters
 	 * @return IEvent
 	 * @since 8.2.0
 	 */

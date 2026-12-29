@@ -235,7 +235,6 @@ class DecryptAllTest extends TestCase {
 
 	/**
 	 * @dataProvider providesConfirmVal
-	 * @param $confirmVal
 	 */
 
 	public function testExecuteConfirm($confirmVal, $expectedExitCode) {

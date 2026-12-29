@@ -171,10 +171,6 @@ class PreviewTest extends TestCase {
 
 	/**
 	 * @dataProvider txtBlacklist
-	 *
-	 * @param $extension
-	 * @param $data
-	 * @param $expectedResult
 	 */
 	public function testIsTransparent($extension, $data, $expectedResult) {
 		$x = 32;
@@ -761,8 +757,6 @@ class PreviewTest extends TestCase {
 	/**
 	 * Sets the variables used to define the boundaries which need to be respected when using a
 	 * specific sample
-	 *
-	 * @param $sampleId
 	 */
 	private function getSample($sampleId) {
 		$maxPreviewHeight = $this->samples[$sampleId]['maxPreviewHeight'];

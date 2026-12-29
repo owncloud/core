@@ -59,7 +59,6 @@ class FilesSearchReportPlugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param DavServer $server
 	 * @return void
 	 */
 	public function initialize(DavServer $server) {

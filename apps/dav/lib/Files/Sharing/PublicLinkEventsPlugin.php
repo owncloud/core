@@ -52,8 +52,6 @@ class PublicLinkEventsPlugin extends ServerPlugin {
 	/**
 	 * This callback will be called before any method. Note this is a callback
 	 * set during the plugin initialization, so don't call it directly.
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 */
 	public function beforeMethod(RequestInterface $request, ResponseInterface $response) {
 		$path = $request->getPath();
@@ -93,8 +91,6 @@ class PublicLinkEventsPlugin extends ServerPlugin {
 	/**
 	 * This callback will be called after any method. Note this is a callback
 	 * set during the plugin initialization, so don't call it directly.
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 */
 	public function afterMethod(RequestInterface $request, ResponseInterface $response) {
 		$path = $request->getPath();

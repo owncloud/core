@@ -58,9 +58,6 @@ class MetaFileVersionNode extends AbstractFile implements IPreviewNode, IProvide
 	/**
 	 * MetaFileVersionNode constructor.
 	 *
-	 * @param MetaVersionCollection $parent
-	 * @param IRootFolder $root
-	 * @param array $version
 	 * @param IStorage|IVersionedStorage|SharedStorage $storage
 	 * @param string $internalPath
 	 */

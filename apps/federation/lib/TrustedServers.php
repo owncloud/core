@@ -65,15 +65,6 @@ class TrustedServers {
 	/** @var EventDispatcherInterface */
 	private $dispatcher;
 
-	/**
-	 * @param DbHandler $dbHandler
-	 * @param IClientService $httpClientService
-	 * @param ILogger $logger
-	 * @param IJobList $jobList
-	 * @param ISecureRandom $secureRandom
-	 * @param IConfig $config
-	 * @param EventDispatcherInterface $dispatcher
-	 */
 	public function __construct(
 		DbHandler $dbHandler,
 		IClientService $httpClientService,
@@ -95,7 +86,6 @@ class TrustedServers {
 	/**
 	 * add server to the list of trusted ownCloud servers
 	 *
-	 * @param $url
 	 * @return int server id
 	 */
 	public function addServer($url) {
@@ -152,7 +142,6 @@ class TrustedServers {
 	 * add shared secret for the given server
 	 *
 	 * @param string $url
-	 * @param $sharedSecret
 	 */
 	public function addSharedSecret($url, $sharedSecret) {
 		$this->dbHandler->addSharedSecret($url, $sharedSecret);
@@ -233,7 +222,6 @@ class TrustedServers {
 	/**
 	 * check if ownCloud version is >= 9.0
 	 *
-	 * @param $status
 	 * @return bool
 	 * @throws HintException
 	 */

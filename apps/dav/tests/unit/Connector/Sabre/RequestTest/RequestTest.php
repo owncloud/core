@@ -115,8 +115,6 @@ abstract class RequestTest extends TestCase {
 	}
 
 	/**
-	 * @param Server $server
-	 * @param Request $request
 	 * @return \Sabre\HTTP\Response
 	 */
 	protected function makeRequest(Server $server, Request $request) {
@@ -128,10 +126,8 @@ abstract class RequestTest extends TestCase {
 	}
 
 	/**
-	 * @param View $view
 	 * @param string $user
 	 * @param string $password
-	 * @param ExceptionPlugin $exceptionPlugin
 	 * @return Server
 	 */
 	protected function getSabreServer(View $view, $user, $password, ExceptionPlugin $exceptionPlugin) {

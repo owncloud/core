@@ -36,7 +36,6 @@ class PermissionsTest extends TestCase {
 	 * @dataProvider dataTestToOcPermissions
 	 *
 	 * @param string[] $ocmPermissions
-	 * @param int $expectedOcPermissions
 	 */
 	public function testToOcPermissions(array $ocmPermissions, int $expectedOcPermissions): void {
 		$ocPermissions = Permissions::toOcPermissions($ocmPermissions);
@@ -78,7 +77,6 @@ class PermissionsTest extends TestCase {
 	/**
 	 * @dataProvider dataTestToOcmPermissions
 	 *
-	 * @param int $ocPermissions
 	 * @param string[] $expectedOcmPermissions
 	 */
 	public function testToOcmPermissions(int $ocPermissions, array $expectedOcmPermissions): void {

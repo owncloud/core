@@ -43,9 +43,6 @@ class Backend {
 	public const ACCESS_READ = 3;
 
 	/**
-	 * @param IDBConnection $db
-	 * @param Principal $principalBackend
-	 * @param GroupPrincipalBackend $groupPrincipalBackend
 	 * @param string $resourceType
 	 */
 	public function __construct(IDBConnection $db, Principal $principalBackend, GroupPrincipalBackend $groupPrincipalBackend, $resourceType) {
@@ -117,9 +114,6 @@ class Backend {
 		$query->execute();
 	}
 
-	/**
-	 * @param $resourceId
-	 */
 	public function deleteAllShares($resourceId) {
 		$query = $this->db->getQueryBuilder();
 		$query->delete('dav_shares')

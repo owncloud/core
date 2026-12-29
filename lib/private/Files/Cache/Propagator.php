@@ -43,10 +43,6 @@ class Propagator implements IPropagator {
 	 */
 	private $connection;
 
-	/**
-	 * @param \OC\Files\Storage\Storage $storage
-	 * @param IDBConnection $connection
-	 */
 	public function __construct(\OC\Files\Storage\Storage $storage, IDBConnection $connection) {
 		$this->storage = $storage;
 		$this->connection = $connection;

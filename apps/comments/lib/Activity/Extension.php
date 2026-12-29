@@ -53,12 +53,6 @@ class Extension implements IExtension {
 	/** @var IURLGenerator */
 	protected $URLGenerator;
 
-	/**
-	 * @param IFactory $languageFactory
-	 * @param IManager $activityManager
-	 * @param ICommentsManager $commentsManager
-	 * @param IURLGenerator $URLGenerator
-	 */
 	public function __construct(IFactory $languageFactory, IManager $activityManager, ICommentsManager $commentsManager, IURLGenerator $URLGenerator) {
 		$this->languageFactory = $languageFactory;
 		$this->activityManager = $activityManager;
@@ -146,8 +140,6 @@ class Extension implements IExtension {
 
 	/**
 	 * @param string $text
-	 * @param IL10N $l
-	 * @param array $params
 	 * @return bool|string
 	 */
 	protected function translateShort($text, IL10N $l, array $params) {
@@ -166,8 +158,6 @@ class Extension implements IExtension {
 
 	/**
 	 * @param string $text
-	 * @param IL10N $l
-	 * @param array $params
 	 * @return bool|string
 	 */
 	protected function translateLong($text, IL10N $l, array $params) {

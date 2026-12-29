@@ -22,8 +22,6 @@ class RepairSharePropagationTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider keyProvider
-	 * @param array $startKeys
-	 * @param array $expectedRemovedKeys
 	 */
 	public function testRemovePropagationEntries(array $startKeys, array $expectedRemovedKeys) {
 		/** @var \PHPUnit\Framework\MockObject\MockObject|\OCP\IConfig $config */

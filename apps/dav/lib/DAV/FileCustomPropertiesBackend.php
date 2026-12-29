@@ -215,7 +215,6 @@ class FileCustomPropertiesBackend extends AbstractCustomPropertiesBackend {
 	/**
 	 * Bulk load properties for directory children
 	 *
-	 * @param INode $node
 	 * @param array $requestedProperties requested properties
 	 *
 	 * @return void

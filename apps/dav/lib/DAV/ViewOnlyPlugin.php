@@ -42,9 +42,6 @@ class ViewOnlyPlugin extends ServerPlugin {
 	/** @var ILogger $logger */
 	private $logger;
 
-	/**
-	 * @param ILogger $logger
-	 */
 	public function __construct(ILogger $logger) {
 		$this->logger = $logger;
 	}
@@ -57,7 +54,6 @@ class ViewOnlyPlugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param Server $server
 	 * @return void
 	 */
 	public function initialize(Server $server) {

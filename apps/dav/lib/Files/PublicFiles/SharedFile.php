@@ -41,9 +41,6 @@ class SharedFile extends File implements IACL, IFileNode, IPublicSharedNode {
 
 	/**
 	 * MetaFolder constructor.
-	 *
-	 * @param \OCP\Files\File $file
-	 * @param IShare $share
 	 */
 	public function __construct(\OCP\Files\File $file, IShare $share) {
 		$this->file = $file;

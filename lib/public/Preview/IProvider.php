@@ -38,7 +38,6 @@ interface IProvider {
 	/**
 	 * Check if a preview can be generated for $path
 	 *
-	 * @param \OCP\Files\FileInfo $file
 	 * @return bool
 	 * @since 8.1.0
 	 */

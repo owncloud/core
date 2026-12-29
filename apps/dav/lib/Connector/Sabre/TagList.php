@@ -42,9 +42,6 @@ class TagList implements Element {
 	 */
 	private $tags;
 
-	/**
-	 * @param array $tags
-	 */
 	public function __construct(array $tags) {
 		$this->tags = $tags;
 	}
@@ -76,7 +73,6 @@ class TagList implements Element {
 	 * $reader->parseInnerTree() will parse the entire sub-tree, and advance to
 	 * the next element.
 	 *
-	 * @param Reader $reader
 	 * @return mixed
 	 */
 	public static function xmlDeserialize(Reader $reader) {
@@ -110,7 +106,6 @@ class TagList implements Element {
 	 *
 	 * If you are opening new elements, you must also close them again.
 	 *
-	 * @param Writer $writer
 	 * @return void
 	 */
 	public function xmlSerialize(Writer $writer) {

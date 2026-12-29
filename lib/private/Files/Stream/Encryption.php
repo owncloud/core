@@ -128,13 +128,7 @@ class Encryption extends Wrapper {
 	 * @param resource $source
 	 * @param string $internalPath relative to mount point
 	 * @param string $fullPath relative to data/
-	 * @param array $header
 	 * @param string $uid
-	 * @param \OCP\Encryption\IEncryptionModule $encryptionModule
-	 * @param \OC\Files\Storage\Storage $storage
-	 * @param \OC\Files\Storage\Wrapper\Encryption $encStorage
-	 * @param \OC\Encryption\Util $util
-	 * @param \OC\Encryption\File $file
 	 * @param string $mode
 	 * @param int $size
 	 * @param int $unencryptedSize

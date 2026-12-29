@@ -28,9 +28,6 @@ use OCP\Migration\ISimpleMigration;
  * installations need it added here.
  */
 class Version20260904090001 implements ISimpleMigration {
-	/**
-	 * @param IOutput $out
-	 */
 	public function run(IOutput $out) {
 		// spelled exactly like in Setup::installBackgroundJobs(), the job list
 		// compares the class name verbatim when it deduplicates

@@ -51,8 +51,6 @@ class RetryJob extends Job {
 
 	/**
 	 * UnShare constructor.
-	 *
-	 * @param Notifications $notifications
 	 */
 	public function __construct(Notifications $notifications = null) {
 		if ($notifications) {
@@ -67,7 +65,6 @@ class RetryJob extends Job {
 	 * run the job, then remove it from the jobList
 	 *
 	 * @param JobList $jobList
-	 * @param ILogger $logger
 	 */
 	public function execute($jobList, ILogger $logger = null) {
 		if ($this->shouldRun($this->argument)) {
@@ -96,9 +93,6 @@ class RetryJob extends Job {
 
 	/**
 	 * re-add background job with new arguments
-	 *
-	 * @param IJobList $jobList
-	 * @param array $argument
 	 */
 	protected function reAddJob(IJobList $jobList, array $argument) {
 		$jobList->add(
@@ -118,7 +112,6 @@ class RetryJob extends Job {
 	/**
 	 * test if it is time for the next run
 	 *
-	 * @param array $argument
 	 * @return bool
 	 */
 	protected function shouldRun(array $argument) {

@@ -43,10 +43,6 @@ class CleanTags implements IRepairStep {
 
 	protected $deletedTags = 0;
 
-	/**
-	 * @param IDBConnection $connection
-	 * @param IUserManager $userManager
-	 */
 	public function __construct(IDBConnection $connection, IUserManager $userManager) {
 		$this->connection = $connection;
 		$this->userManager = $userManager;

@@ -210,7 +210,6 @@ class Trashbin {
 	 * @param string $sourcePath
 	 * @param string $owner
 	 * @param string $targetPath
-	 * @param $user
 	 * @param integer $timestamp
 	 */
 	private static function copyFilesToUser($sourcePath, $owner, $targetPath, $user, $timestamp) {
@@ -472,7 +471,6 @@ class Trashbin {
 	/**
 	 * Move a file or folder on storage level
 	 *
-	 * @param View $view
 	 * @param string $source
 	 * @param string $target
 	 * @return bool
@@ -494,7 +492,6 @@ class Trashbin {
 	/**
 	 * Copy a file or folder on storage level
 	 *
-	 * @param View $view
 	 * @param string $source
 	 * @param string $target
 	 * @return bool
@@ -820,7 +817,6 @@ class Trashbin {
 
 	/**
 	 * Permanently delete the versions of the file from the trashbin
-	 * @param View $view
 	 * @param string $file complete path to file in the trashbin, including the
 	 * deletion timestamp, such as "folder1.d98765/folder2/file.txt"
 	 * @param string $user the user owning the trashbin
@@ -1155,7 +1151,6 @@ class Trashbin {
 	}
 
 	/**
-	 * @param $path
 	 * @return string
 	 */
 	public static function preview_icon($path) {

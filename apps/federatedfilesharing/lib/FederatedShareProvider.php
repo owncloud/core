@@ -87,17 +87,6 @@ class FederatedShareProvider implements IShareProvider {
 
 	/**
 	 * DefaultShareProvider constructor.
-	 *
-	 * @param IDBConnection $connection
-	 * @param EventDispatcherInterface $eventDispatcher
-	 * @param AddressHandler $addressHandler
-	 * @param Notifications $notifications
-	 * @param TokenHandler $tokenHandler
-	 * @param IL10N $l10n
-	 * @param ILogger $logger
-	 * @param IRootFolder $rootFolder
-	 * @param IConfig $config
-	 * @param IUserManager $userManager
 	 */
 	public function __construct(
 		IDBConnection $connection,
@@ -135,7 +124,6 @@ class FederatedShareProvider implements IShareProvider {
 	/**
 	 * Share a path
 	 *
-	 * @param IShare $share
 	 * @return IShare The share object
 	 * @throws ShareNotFound
 	 * @throws \Exception
@@ -212,7 +200,6 @@ class FederatedShareProvider implements IShareProvider {
 	/**
 	 * create federated share and inform the recipient
 	 *
-	 * @param IShare $share
 	 * @return int
 	 * @throws ShareNotFound
 	 * @throws \Exception
@@ -285,7 +272,6 @@ class FederatedShareProvider implements IShareProvider {
 
 	/**
 	 * @param string $shareWith
-	 * @param IShare $share
 	 * @param string $shareId internal share Id
 	 * @return array
 	 * @throws \Exception
@@ -311,7 +297,6 @@ class FederatedShareProvider implements IShareProvider {
 	/**
 	 * get federated share from the share_external table but exclude mounted link shares
 	 *
-	 * @param IShare $share
 	 * @return array
 	 * @throws ShareNotFound
 	 */
@@ -373,7 +358,6 @@ class FederatedShareProvider implements IShareProvider {
 	/**
 	 * Update a share
 	 *
-	 * @param IShare $share
 	 * @return IShare The share object
 	 */
 	public function update(IShare $share) {
@@ -414,7 +398,6 @@ class FederatedShareProvider implements IShareProvider {
 	/**
 	 * send the updated permission to the owner/initiator, if they are not the same
 	 *
-	 * @param IShare $share
 	 * @throws ShareNotFound
 	 * @throws \OC\HintException
 	 */
@@ -445,9 +428,6 @@ class FederatedShareProvider implements IShareProvider {
 
 	/**
 	 * store remote ID in federated reShare table
-	 *
-	 * @param $shareId
-	 * @param $remoteId
 	 */
 	public function storeRemoteId($shareId, $remoteId) {
 		$query = $this->dbConnection->getQueryBuilder();
@@ -464,7 +444,6 @@ class FederatedShareProvider implements IShareProvider {
 	/**
 	 * get share ID on remote server for federated re-shares
 	 *
-	 * @param IShare $share
 	 * @return string
 	 * @throws ShareNotFound
 	 */
@@ -498,7 +477,6 @@ class FederatedShareProvider implements IShareProvider {
 	/**
 	 * Get all children of this share
 	 *
-	 * @param IShare $parent
 	 * @return IShare[]
 	 */
 	public function getChildren(IShare $parent) {
@@ -522,8 +500,6 @@ class FederatedShareProvider implements IShareProvider {
 
 	/**
 	 * Delete a share (owner unShares the file)
-	 *
-	 * @param IShare $share
 	 */
 	public function delete(IShare $share) {
 		list(, $remote) = $this->addressHandler->splitUserRemote($share->getSharedWith());
@@ -578,8 +554,6 @@ class FederatedShareProvider implements IShareProvider {
 
 	/**
 	 * remove share from table
-	 *
-	 * @param IShare $share
 	 */
 	public function removeShareFromTable(IShare $share) {
 		$this->removeShareFromTableById($share->getId());
@@ -764,7 +738,6 @@ class FederatedShareProvider implements IShareProvider {
 	/**
 	 * Get shares for a given path
 	 *
-	 * @param \OCP\Files\Node $path
 	 * @return IShare[]
 	 */
 	public function getSharesByPath(Node $path) {
@@ -903,7 +876,6 @@ class FederatedShareProvider implements IShareProvider {
 	/**
 	 * get database row of a give share
 	 *
-	 * @param $id
 	 * @return array
 	 * @throws ShareNotFound
 	 */
@@ -1120,13 +1092,6 @@ class FederatedShareProvider implements IShareProvider {
 	}
 
 	/**
-	 * @param $remote
-	 * @param $token
-	 * @param $name
-	 * @param $owner
-	 * @param $shareWith
-	 * @param $remoteId
-	 *
 	 * @return int
 	 */
 	public function addShare($remote, $token, $name, $owner, $shareWith, $remoteId) {

@@ -45,11 +45,6 @@ class AddressBookImpl implements IAddressBook {
 
 	/**
 	 * AddressBookImpl constructor.
-	 *
-	 * @param AddressBook $addressBook
-	 * @param array $addressBookInfo
-	 * @param CardDavBackend $backend
-	 * @param IUrlGenerator $urlGenerator
 	 */
 	public function __construct(
 		AddressBook $addressBook,
@@ -214,7 +209,6 @@ class AddressBookImpl implements IAddressBook {
 	 * create array with all vCard properties
 	 *
 	 * @param string $uri
-	 * @param VCard $vCard
 	 * @return array
 	 */
 	protected function vCard2Array($uri, VCard $vCard) {

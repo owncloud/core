@@ -44,10 +44,6 @@ abstract class Node implements FilesNode {
 	/** @var string $path relativ to the storage root */
 	protected $path;
 
-	/**
-	 * @param IStorage $storage
-	 * @param $path
-	 */
 	public function __construct(IStorage $storage, $path) {
 		$this->storage = $storage;
 		$this->path = $path;

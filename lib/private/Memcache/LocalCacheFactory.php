@@ -45,7 +45,6 @@ class LocalCacheFactory {
 	 * request scoped rather than a no-op, so the caller still benefits from
 	 * caching within a single request.
 	 *
-	 * @param ICacheFactory $factory
 	 * @param string $prefix
 	 * @return ICache
 	 */

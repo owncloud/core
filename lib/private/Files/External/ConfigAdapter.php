@@ -52,10 +52,6 @@ class ConfigAdapter implements IMountProvider {
 	/** @var ISession */
 	private $session;
 
-	/**
-	 * @param IUserStoragesService $userStoragesService
-	 * @param IUserGlobalStoragesService $userGlobalStoragesService
-	 */
 	public function __construct(
 		IConfig $config,
 		IUserStoragesService $userStoragesService,
@@ -70,9 +66,6 @@ class ConfigAdapter implements IMountProvider {
 
 	/**
 	 * Process storage ready for mounting
-	 *
-	 * @param IStorageConfig $storage
-	 * @param IUser $user
 	 */
 	private function prepareStorageConfig(IStorageConfig &$storage, IUser $user) {
 		foreach ($storage->getBackendOptions() as $option => $value) {
@@ -98,7 +91,6 @@ class ConfigAdapter implements IMountProvider {
 	/**
 	 * Construct the storage implementation
 	 *
-	 * @param IStorageConfig $storageConfig
 	 * @return Storage
 	 */
 	private function constructStorage(IStorageConfig $storageConfig) {
@@ -115,8 +107,6 @@ class ConfigAdapter implements IMountProvider {
 	/**
 	 * Get all mountpoints applicable for the user
 	 *
-	 * @param \OCP\IUser $user
-	 * @param \OCP\Files\Storage\IStorageFactory $loader
 	 * @return \OCP\Files\Mount\IMountPoint[]
 	 */
 	public function getMountsForUser(IUser $user, IStorageFactory $loader) {
@@ -187,7 +177,6 @@ class ConfigAdapter implements IMountProvider {
 	 * fill in the correct values for $user
 	 *
 	 * @param string $user user value
-	 * @param array|string $input
 	 * @return string
 	 */
 	private function setUserVars(string $user, array|string $input): array|string {

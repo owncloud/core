@@ -29,9 +29,6 @@ class TrustedServerList extends Command {
 	/** @var TrustedServers */
 	private $trustedServers;
 
-	/**
-	 * @param TrustedServers $trustedServers
-	 */
 	public function __construct(TrustedServers $trustedServers) {
 		parent::__construct();
 		$this->trustedServers = $trustedServers;
@@ -44,8 +41,6 @@ class TrustedServerList extends Command {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @return int
 	 */
 	protected function execute(InputInterface $input, OutputInterface $output): int {

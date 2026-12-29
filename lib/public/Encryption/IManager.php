@@ -45,7 +45,6 @@ interface IManager {
 	 *
 	 * @param string $id
 	 * @param string $displayName
-	 * @param callable $callback
 	 * @throws ModuleAlreadyExistsException
 	 * @since 8.1.0
 	 */

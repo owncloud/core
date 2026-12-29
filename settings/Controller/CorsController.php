@@ -59,7 +59,6 @@ class CorsController extends Controller {
 	 * @param IUserSession $userSession Logged in user's session
 	 * @param ILogger $logger The logger.
 	 * @param IURLGenerator $urlGenerator Use for url generation
-	 * @param IConfig $config
 	 */
 	public function __construct(
 		$AppName,

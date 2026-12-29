@@ -55,9 +55,6 @@ class Hasher implements IHasher {
 	/** @var int Current version of the generated hash */
 	private $currentVersion = 1;
 
-	/**
-	 * @param IConfig $config
-	 */
 	public function __construct(IConfig $config) {
 		$this->config = $config;
 

@@ -123,7 +123,6 @@ class GlobalStoragesServiceDeleteUserTest extends TestCase {
 
 	/**
 	 * @dataProvider providesDeleteAllUser
-	 * @param $storageParams
 	 */
 	public function testDeleteAllForUser($storageParams, $userId) {
 		$backendService = new StoragesBackendService(new StoragesBackendChecker(\OC::$server->getConfig()));

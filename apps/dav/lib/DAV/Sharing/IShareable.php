@@ -40,8 +40,6 @@ interface IShareable extends INode {
 	 *
 	 * Every element in the remove array is just the address string.
 	 *
-	 * @param array $add
-	 * @param array $remove
 	 * @return void
 	 */
 	public function updateShares(array $add, array $remove);

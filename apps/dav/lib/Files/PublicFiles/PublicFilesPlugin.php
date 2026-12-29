@@ -258,7 +258,6 @@ class PublicFilesPlugin extends ServerPlugin {
 	/**
 	 * This method is called before any HTTP method and validates there is enough free space to store the file
 	 *
-	 * @param Folder $folder
 	 * @param int $length size to check whether it fits
 	 * @return bool
 	 * @throws InsufficientStorage

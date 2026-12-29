@@ -33,9 +33,6 @@ class CsrfTokenGenerator {
 	/** @var ISecureRandom  */
 	private $random;
 
-	/**
-	 * @param ISecureRandom $random
-	 */
 	public function __construct(ISecureRandom $random) {
 		$this->random = $random;
 	}

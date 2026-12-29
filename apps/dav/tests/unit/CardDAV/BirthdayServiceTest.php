@@ -150,9 +150,6 @@ class BirthdayServiceTest extends TestCase {
 
 	/**
 	 * @dataProvider providesBirthday
-	 * @param $expected
-	 * @param $old
-	 * @param $new
 	 */
 	public function testBirthdayEvenChanged($expected, $old, $new) {
 		$new = Reader::read($new);

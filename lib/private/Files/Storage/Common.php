@@ -541,9 +541,6 @@ abstract class Common implements Storage, ILockingStorage, IVersionedStorage, IP
 		}
 	}
 
-	/**
-	 * @param array $options
-	 */
 	public function setMountOptions(array $options) {
 		$this->mountOptions = $options;
 	}
@@ -558,7 +555,6 @@ abstract class Common implements Storage, ILockingStorage, IVersionedStorage, IP
 	}
 
 	/**
-	 * @param \OCP\Files\Storage $sourceStorage
 	 * @param string $sourceInternalPath
 	 * @param string $targetInternalPath
 	 * @param bool $preserveMtime
@@ -605,7 +601,6 @@ abstract class Common implements Storage, ILockingStorage, IVersionedStorage, IP
 	}
 
 	/**
-	 * @param \OCP\Files\Storage $sourceStorage
 	 * @param string $sourceInternalPath
 	 * @param string $targetInternalPath
 	 * @return bool
@@ -661,7 +656,6 @@ abstract class Common implements Storage, ILockingStorage, IVersionedStorage, IP
 	/**
 	 * @param string $path
 	 * @param int $type \OCP\Lock\ILockingProvider::LOCK_SHARED or \OCP\Lock\ILockingProvider::LOCK_EXCLUSIVE
-	 * @param \OCP\Lock\ILockingProvider $provider
 	 * @throws \OCP\Lock\LockedException
 	 */
 	public function acquireLock($path, $type, ILockingProvider $provider) {
@@ -671,7 +665,6 @@ abstract class Common implements Storage, ILockingStorage, IVersionedStorage, IP
 	/**
 	 * @param string $path
 	 * @param int $type \OCP\Lock\ILockingProvider::LOCK_SHARED or \OCP\Lock\ILockingProvider::LOCK_EXCLUSIVE
-	 * @param \OCP\Lock\ILockingProvider $provider
 	 */
 	public function releaseLock($path, $type, ILockingProvider $provider) {
 		$provider->releaseLock('files/' . \md5($this->getId() . '::' . \trim($path, '/')), $type);
@@ -680,7 +673,6 @@ abstract class Common implements Storage, ILockingStorage, IVersionedStorage, IP
 	/**
 	 * @param string $path
 	 * @param int $type \OCP\Lock\ILockingProvider::LOCK_SHARED or \OCP\Lock\ILockingProvider::LOCK_EXCLUSIVE
-	 * @param \OCP\Lock\ILockingProvider $provider
 	 * @throws \OCP\Lock\LockedException
 	 */
 	public function changeLock($path, $type, ILockingProvider $provider) {
@@ -727,7 +719,6 @@ abstract class Common implements Storage, ILockingStorage, IVersionedStorage, IP
 	}
 
 	/**
-	 * @param $internalPath
 	 * @return array
 	 */
 	public function convertInternalPathToGlobalPath($internalPath) {

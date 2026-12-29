@@ -51,7 +51,6 @@ class Sapi {
 	}
 
 	/**
-	 * @param \Sabre\HTTP\Response $response
 	 * @return void
 	 */
 	public function sendResponse(Response $response) {

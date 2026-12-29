@@ -1605,9 +1605,6 @@ class ViewTest extends TestCase {
 
 	/**
 	 * @dataProvider hookPathProvider
-	 * @param $root
-	 * @param $path
-	 * @param $shouldEmit
 	 */
 	public function testHookPaths($root, $path, $shouldEmit) {
 		$filesystemReflection = new \ReflectionClass(Filesystem::class);

@@ -36,7 +36,6 @@ interface ILogger {
 	 * System is unusable.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -46,7 +45,6 @@ interface ILogger {
 	 * Action must be taken immediately.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -56,7 +54,6 @@ interface ILogger {
 	 * Critical conditions.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -67,7 +64,6 @@ interface ILogger {
 	 * be logged and monitored.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -77,7 +73,6 @@ interface ILogger {
 	 * Exceptional occurrences that are not errors.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -87,7 +82,6 @@ interface ILogger {
 	 * Normal but significant events.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -97,7 +91,6 @@ interface ILogger {
 	 * Interesting events.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -107,7 +100,6 @@ interface ILogger {
 	 * Detailed debug information.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -118,7 +110,6 @@ interface ILogger {
 	 *
 	 * @param mixed $level
 	 * @param string $message
-	 * @param array $context
 	 * @return mixed
 	 * @since 7.0.0
 	 */
@@ -136,7 +127,6 @@ interface ILogger {
 	 * </code>
 	 *
 	 * @param \Exception | \Throwable $exception
-	 * @param array $context
 	 * @return void
 	 * @since 8.2.0
 	 */

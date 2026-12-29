@@ -47,7 +47,6 @@ interface IStoragesBackendService {
 	 * Register a backend provider
 	 *
 	 * @since 9.1.0
-	 * @param IBackendProvider $provider
 	 */
 	public function registerBackendProvider(IBackendProvider $provider);
 
@@ -55,7 +54,6 @@ interface IStoragesBackendService {
 	 * Register an auth mechanism provider
 	 *
 	 * @since 9.1.0
-	 * @param IAuthMechanismProvider $provider
 	 */
 	public function registerAuthMechanismProvider(IAuthMechanismProvider $provider);
 
@@ -63,7 +61,6 @@ interface IStoragesBackendService {
 	 * Register a backend
 	 *
 	 * @deprecated 9.1.0 use registerBackendProvider()
-	 * @param Backend $backend
 	 */
 	public function registerBackend(Backend $backend);
 
@@ -77,7 +74,6 @@ interface IStoragesBackendService {
 	 * Register an authentication mechanism
 	 *
 	 * @deprecated 9.1.0 use registerAuthMechanismProvider()
-	 * @param AuthMechanism $authMech
 	 */
 	public function registerAuthMechanism(AuthMechanism $authMech);
 

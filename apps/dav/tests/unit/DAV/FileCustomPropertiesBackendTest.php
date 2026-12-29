@@ -485,9 +485,6 @@ class FileCustomPropertiesBackendTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider slicesProvider
-	 * @param $toSlice
-	 * @param $otherPlaceholdersCount
-	 * @param $expected
 	 */
 	public function testGetChunks($toSlice, $otherPlaceholdersCount, $expected) {
 		$dbConnectionMock = $this->getMockBuilder(\OCP\IDBConnection::class)

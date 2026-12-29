@@ -59,7 +59,6 @@ class ShareTypeList implements Element {
 	/**
 	 * The deserialize method is called during xml parsing.
 	 *
-	 * @param Reader $reader
 	 * @return mixed
 	 */
 	public static function xmlDeserialize(Reader $reader) {
@@ -80,7 +79,6 @@ class ShareTypeList implements Element {
 	/**
 	 * The xmlSerialize metod is called during xml writing.
 	 *
-	 * @param Writer $writer
 	 * @return void
 	 */
 	public function xmlSerialize(Writer $writer) {

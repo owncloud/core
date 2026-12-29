@@ -207,7 +207,6 @@ class ChangeKeyStorageRootTest extends TestCase {
 
 	/**
 	 * @dataProvider nulldir
-	 * @param $dirExists
 	 */
 	public function testPrepareNewRootExceptionForNullDir($dirExists) {
 		$this->expectException(\Exception::class);

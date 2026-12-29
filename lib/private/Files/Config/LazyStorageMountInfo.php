@@ -31,9 +31,6 @@ class LazyStorageMountInfo extends CachedMountInfo {
 
 	/**
 	 * CachedMountInfo constructor.
-	 *
-	 * @param IUser $user
-	 * @param IMountPoint $mount
 	 */
 	public function __construct(IUser $user, IMountPoint $mount) {
 		parent::__construct($user, null, null, null);

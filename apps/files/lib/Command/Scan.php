@@ -157,8 +157,6 @@ class Scan extends Base {
 
 	/**
 	 * Repair all storages at once
-	 *
-	 * @param OutputInterface $output
 	 */
 	protected function repairAll(OutputInterface $output) {
 		$connection = $this->reconnectToDatabase($output);
@@ -428,9 +426,6 @@ class Scan extends Base {
 		throw new \ErrorException($message, 0, $severity, $file, $line);
 	}
 
-	/**
-	 * @param OutputInterface $output
-	 */
 	protected function presentStats(OutputInterface $output) {
 		// Stop the timer
 		$this->execTime += \microtime(true);
@@ -448,7 +443,6 @@ class Scan extends Base {
 	 *
 	 * @param string[] $headers
 	 * @param string[] $rows
-	 * @param OutputInterface $output
 	 */
 	protected function showSummary($headers, $rows, OutputInterface $output) {
 		$niceDate = $this->formatExecTime();

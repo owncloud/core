@@ -46,10 +46,7 @@ class UserStoragesService extends StoragesService implements IUserStoragesServic
 	/**
 	 * Create a user storages service
 	 *
-	 * @param IStoragesBackendService $backendService
-	 * @param DBConfigService $dbConfig
 	 * @param IUserSession $userSession user session
-	 * @param IUserMountCache $userMountCache
 	 */
 	public function __construct(
 		IStoragesBackendService $backendService,
@@ -153,7 +150,6 @@ class UserStoragesService extends StoragesService implements IUserStoragesServic
 
 	/**
 	 * Deletes the storages mounted to a user
-	 * @param IUser $user
 	 * @return bool
 	 */
 	public function deleteAllMountsForUser(IUser $user) {

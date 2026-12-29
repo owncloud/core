@@ -39,8 +39,6 @@ class AppConfigController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IAppConfig $appConfig
 	 */
 	public function __construct(
 		$appName,

@@ -40,8 +40,6 @@ class ExpressionBuilder implements IExpressionBuilder {
 
 	/**
 	 * Initializes a new <tt>ExpressionBuilder</tt>.
-	 *
-	 * @param \OCP\IDBConnection $connection
 	 */
 	public function __construct(IDBConnection $connection) {
 		$this->helper = new QuoteHelper();

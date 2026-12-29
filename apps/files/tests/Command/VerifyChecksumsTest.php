@@ -74,8 +74,6 @@ class VerifyChecksumsTest extends TestCase {
 
 	/**
 	 * @param string $uid
-	 * @param $path
-	 * @param $content
 	 * @return array
 	 * @throws \OCP\Files\NotPermittedException
 	 */

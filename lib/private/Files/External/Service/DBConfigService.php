@@ -52,9 +52,6 @@ class DBConfigService {
 
 	/**
 	 * DBConfigService constructor.
-	 *
-	 * @param IDBConnection $connection
-	 * @param ICrypto $crypto
 	 */
 	public function __construct(IDBConnection $connection, ICrypto $crypto) {
 		$this->connection = $connection;

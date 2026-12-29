@@ -39,9 +39,6 @@ class AddressHandler {
 
 	/**
 	 * AddressHandler constructor.
-	 *
-	 * @param IURLGenerator $urlGenerator
-	 * @param IL10N $il10n
 	 */
 	public function __construct(
 		IURLGenerator $urlGenerator,

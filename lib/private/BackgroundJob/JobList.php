@@ -44,11 +44,6 @@ class JobList implements IJobList {
 	/** @var ILogger  */
 	protected $logger;
 
-	/**
-	 * @param IDBConnection $connection
-	 * @param IConfig $config
-	 * @param ITimeFactory $timeFactory
-	 */
 	public function __construct(IDBConnection $connection, IConfig $config, ITimeFactory $timeFactory, ILogger $logger) {
 		$this->connection = $connection;
 		$this->config = $config;

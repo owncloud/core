@@ -38,15 +38,11 @@ class BlockLegacyClientPlugin extends ServerPlugin {
 	/** @var IConfig */
 	protected $config;
 
-	/**
-	 * @param IConfig $config
-	 */
 	public function __construct(IConfig $config) {
 		$this->config = $config;
 	}
 
 	/**
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {
@@ -57,7 +53,6 @@ class BlockLegacyClientPlugin extends ServerPlugin {
 	/**
 	 * Detects all unsupported clients and throws a \Sabre\DAV\Exception\Forbidden
 	 * exception which will result in a 403 to them.
-	 * @param RequestInterface $request
 	 * @throws \Sabre\DAV\Exception\Forbidden If the client version is not supported
 	 */
 	public function beforeHandler(RequestInterface $request) {

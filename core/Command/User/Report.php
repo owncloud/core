@@ -41,10 +41,6 @@ class Report extends Command {
 	/** @var UserTypeHelper */
 	protected $userTypeHelper;
 
-	/**
-	 * @param IUserManager $userManager
-	 * @param UserTypeHelper $userTypeHelper
-	 */
 	public function __construct(IUserManager $userManager, UserTypeHelper $userTypeHelper) {
 		$this->userManager = $userManager;
 		$this->userTypeHelper = $userTypeHelper;

@@ -191,8 +191,6 @@ class CleanTagsTest extends \Test\TestCase {
 	}
 
 	/**
-	 * @param $tableName
-	 * @param $idName
 	 * @return int
 	 */
 	protected function getLastInsertID($tableName, $idName) {

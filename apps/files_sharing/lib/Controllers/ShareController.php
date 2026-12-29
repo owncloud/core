@@ -91,18 +91,6 @@ class ShareController extends Controller {
 	 * ShareController constructor.
 	 *
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IConfig $config
-	 * @param IURLGenerator $urlGenerator
-	 * @param IUserManager $userManager
-	 * @param ILogger $logger
-	 * @param OCP\Activity\IManager $activityManager
-	 * @param Share\IManager $shareManager
-	 * @param ISession $session
-	 * @param IPreview $previewManager
-	 * @param IRootFolder $rootFolder
-	 * @param IUserSession $userSession
-	 * @param EventDispatcher $eventDispatcher
 	 */
 	public function __construct(
 		$appName,
@@ -187,7 +175,6 @@ class ShareController extends Controller {
 	 * This is a modified version of Helper::authenticate
 	 * TODO: Try to merge back eventually with Helper::authenticate
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @param string|null $password
 	 * @return bool
 	 */
@@ -265,7 +252,6 @@ class ShareController extends Controller {
 	/**
 	 * Validate the permissions of the share
 	 *
-	 * @param Share\IShare $share
 	 * @return bool
 	 */
 	private function validateShare(\OCP\Share\IShare $share) {

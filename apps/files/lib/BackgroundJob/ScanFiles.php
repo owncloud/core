@@ -74,9 +74,6 @@ class ScanFiles extends \OC\BackgroundJob\TimedJob {
 		$this->logger = \OC::$server->getLogger();
 	}
 
-	/**
-	 * @param IUser $user
-	 */
 	protected function runScanner(IUser $user) {
 		try {
 			$scanner = new Scanner(
@@ -92,7 +89,6 @@ class ScanFiles extends \OC\BackgroundJob\TimedJob {
 	}
 
 	/**
-	 * @param $argument
 	 * @throws \Exception
 	 */
 	protected function run($argument) {

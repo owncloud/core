@@ -39,7 +39,6 @@ interface IAccountModule {
 	 *
 	 * @since 10.0.9
 	 *
-	 * @param IUser $user
 	 * @throws AccountCheckException
 	 */
 	public function check(IUser $user);

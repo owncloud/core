@@ -109,19 +109,7 @@ class SettingsManager implements ISettingsManager {
 	protected $sections = [];
 
 	/**
-	 * @param IL10N $l
-	 * @param IAppManager $appManager
-	 * @param IUserSession $userSession
-	 * @param ILogger $logger
-	 * @param IGroupManager $groupManager
-	 * @param IConfig $config
-	 * @param Defaults $defaults
-	 * @param IURLGenerator $urlGenerator
-	 * @param Helper $helper
-	 * @param ILockingProvider $lockingProvider
-	 * @param IDBConnection $dbconnection
 	 * @param CertificateManager $certificateManager
-	 * @param IFactory $lfactory
 	 */
 	public function __construct(
 		IL10N $l,

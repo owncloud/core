@@ -96,14 +96,6 @@ class AppManager implements IAppManager {
 		'templateeditor' => 'Discontinued - please use a theme to change mail templates.',
 	];
 
-	/**
-	 * @param IUserSession $userSession
-	 * @param IAppConfig $appConfig
-	 * @param IGroupManager $groupManager
-	 * @param ICacheFactory $memCacheFactory
-	 * @param EventDispatcherInterface $dispatcher
-	 * @param IConfig $config
-	 */
 	public function __construct(
 		IUserSession $userSession = null,
 		IAppConfig $appConfig = null,
@@ -282,7 +274,6 @@ class AppManager implements IAppManager {
 	/**
 	 * Do not allow more than one active app-theme
 	 *
-	 * @param $appId
 	 * @throws AppManagerException
 	 */
 	protected function canEnableTheme($appId) {
@@ -404,7 +395,6 @@ class AppManager implements IAppManager {
 	}
 
 	/**
-	 * @param $path
 	 * @return string|null an etag for the given $path or null
 	 */
 	private function getEtag($path) {
@@ -799,7 +789,6 @@ class AppManager implements IAppManager {
 	}
 
 	/**
-	 * @param string $appId
 	 * @return void
 	 * @throws \Exception
 	 */

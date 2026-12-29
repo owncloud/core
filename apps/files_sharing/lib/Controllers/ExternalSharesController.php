@@ -58,11 +58,6 @@ class ExternalSharesController extends Controller {
 	 * ExternalSharesController constructor.
 	 *
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param \OCA\Files_Sharing\External\Manager $externalManager
-	 * @param IClientService $clientService
-	 * @param EventDispatcherInterface $eventDispatcher
-	 * @param IConfig $config
 	 */
 	public function __construct(
 		$appName,

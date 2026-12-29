@@ -37,9 +37,6 @@ class SettingsController extends Controller {
 
 	/**
 	 * @param string $AppName
-	 * @param IRequest $request
-	 * @param IL10N $l10n
-	 * @param TrustedServers $trustedServers
 	 */
 	public function __construct(
 		$AppName,

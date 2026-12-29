@@ -317,8 +317,6 @@ class ServerTest extends TestCase {
 
 	/**
 	 * @dataProvider providesServiceLoader
-	 * @param $xmlPath
-	 * @param $expects
 	 * @throws \Exception
 	 */
 	public function testServiceLoader($xmlPath, $expects) {

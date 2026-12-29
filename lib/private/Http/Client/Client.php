@@ -43,11 +43,6 @@ class Client implements IClient {
 	/** @var array */
 	private $defaultOptions;
 
-	/**
-	 * @param IConfig $config
-	 * @param ICertificateManager $certificateManager
-	 * @param GuzzleClient $client
-	 */
 	public function __construct(
 		IConfig $config,
 		ICertificateManager $certificateManager,
@@ -61,7 +56,6 @@ class Client implements IClient {
 	/**
 	 * Build options for a request
 	 *
-	 * @param array $options
 	 * @return array
 	 */
 	private function buildRequestOptions(array $options): array {

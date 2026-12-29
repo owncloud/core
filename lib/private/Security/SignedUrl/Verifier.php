@@ -105,9 +105,6 @@ class Verifier {
 	}
 
 	/**
-	 * @param string $algo
-	 * @param string $url
-	 * @param $signingKey
 	 * @return false|mixed|string
 	 */
 	protected function computeHash(string $algo, string $url, $signingKey) {
@@ -128,10 +125,6 @@ class Verifier {
 	}
 
 	/**
-	 * @param array $params
-	 * @param $urlCredential
-	 * @param $algo
-	 * @param $urlSignature
 	 * @return bool
 	 * @throws \Sabre\Uri\InvalidUriException
 	 */

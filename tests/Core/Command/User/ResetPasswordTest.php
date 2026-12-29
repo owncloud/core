@@ -250,7 +250,6 @@ class ResetPasswordTest extends TestCase {
 
 	/**
 	 * @dataProvider providesStatusOfPasswordFromEnvWithEmailConfirmation
-	 * @param $expectedResult
 	 */
 	public function testPasswordFromEnvAndPasswordConfirmationEmail($expectedResult) {
 		$input = $this->createMock(InputInterface::class);

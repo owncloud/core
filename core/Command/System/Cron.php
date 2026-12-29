@@ -43,11 +43,6 @@ class Cron extends Command {
 
 	/**
 	 * Cron constructor.
-	 *
-	 * @param IJobList $jobList
-	 * @param IConfig $config
-	 * @param ILogger $logger
-	 * @param ITempManager $tempManager
 	 */
 	public function __construct(
 		IJobList $jobList,
@@ -70,8 +65,6 @@ class Cron extends Command {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @return int
 	 */
 	protected function execute(InputInterface $input, OutputInterface $output): int {

@@ -61,7 +61,6 @@ class SystemTagManager implements ISystemTagManager {
 	 * Constructor.
 	 *
 	 * @param IDBConnection $connection database connection
-	 * @param EventDispatcherInterface $dispatcher
 	 */
 	public function __construct(
 		IDBConnection $connection,

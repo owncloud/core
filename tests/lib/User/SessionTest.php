@@ -180,7 +180,6 @@ class SessionTest extends TestCase {
 
 	/**
 	 * @dataProvider isLoggedInData
-	 * @param $isLoggedIn
 	 */
 	public function testIsLoggedIn($isLoggedIn) {
 		$session = $this->createMock(Memory::class);
@@ -665,8 +664,6 @@ class SessionTest extends TestCase {
 
 	/**
 	 * @dataProvider dataLogClientInUnexist
-	 * @param $strictLoginCheck
-	 * @param $expectedGetByEmailCalls
 	 */
 	public function testLogClientInUnexist($strictLoginCheck, $expectedGetByEmailCalls) {
 		$manager = $this->getMockBuilder(Manager::class)
@@ -2025,8 +2022,6 @@ class SessionTest extends TestCase {
 
 	/**
 	 * @dataProvider providesModules
-	 * @param $expectedReturn
-	 * @param array $modules
 	 * @param null $loggedInUser
 	 */
 	public function testVerifyAuthHeaders($expectedReturn, array $modules, $loggedInUser = null) {
@@ -2076,7 +2071,6 @@ class SessionTest extends TestCase {
 	/**
 	 * @dataProvider providesModulesForLogin
 	 * @param mixed $expectedReturn
-	 * @param array $modules
 	 * @throws \Exception
 	 */
 	public function testTryAuthModuleLogin($expectedReturn, array $modules) {

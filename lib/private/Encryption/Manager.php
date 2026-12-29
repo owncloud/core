@@ -57,14 +57,6 @@ class Manager implements IManager {
 	/** @var ArrayCache  */
 	protected $arrayCache;
 
-	/**
-	 * @param IConfig $config
-	 * @param ILogger $logger
-	 * @param IL10N $l10n
-	 * @param View $rootView
-	 * @param Util $util
-	 * @param ArrayCache $arrayCache
-	 */
 	public function __construct(IConfig $config, ILogger $logger, IL10N $l10n, View $rootView, Util $util, ArrayCache $arrayCache) {
 		$this->encryptionModules = [];
 		$this->config = $config;
@@ -140,7 +132,6 @@ class Manager implements IManager {
 	 *
 	 * @param string $id
 	 * @param string $displayName
-	 * @param callable $callback
 	 * @throws Exceptions\ModuleAlreadyExistsException
 	 */
 	public function registerEncryptionModule($id, $displayName, callable $callback) {

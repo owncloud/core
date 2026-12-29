@@ -90,7 +90,6 @@ class LockPluginTest extends TestCase {
 
 	/**
 	 * @dataProvider providesConfigValues
-	 * @param string $lockBreakerGroups
 	 * @throws DoesNotExistException
 	 * @throws Forbidden
 	 * @throws MultipleObjectsReturnedException

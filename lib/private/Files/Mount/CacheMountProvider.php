@@ -37,8 +37,6 @@ class CacheMountProvider implements IMountProvider {
 
 	/**
 	 * CacheMountProvider constructor.
-	 *
-	 * @param IConfig $config
 	 */
 	public function __construct(IConfig $config) {
 		$this->config = $config;
@@ -47,8 +45,6 @@ class CacheMountProvider implements IMountProvider {
 	/**
 	 * Get the cache mount for a user
 	 *
-	 * @param IUser $user
-	 * @param IStorageFactory $loader
 	 * @return \OCP\Files\Mount\IMountPoint[]
 	 */
 	public function getMountsForUser(IUser $user, IStorageFactory $loader) {

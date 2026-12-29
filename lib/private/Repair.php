@@ -68,7 +68,6 @@ class Repair implements IOutput {
 	 * Creates a new repair step runner
 	 *
 	 * @param IRepairStep[] $repairSteps array of RepairStep instances
-	 * @param EventDispatcherInterface $dispatcher
 	 */
 	public function __construct($repairSteps = [], EventDispatcherInterface $dispatcher = null) {
 		$this->repairSteps = $repairSteps;
@@ -219,7 +218,6 @@ class Repair implements IOutput {
 	/**
 	 * @param string $scope
 	 * @param string $method
-	 * @param array $arguments
 	 */
 	public function emit($scope, $method, array $arguments = []) {
 		if ($this->dispatcher !== null) {

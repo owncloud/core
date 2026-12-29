@@ -74,8 +74,6 @@ class SystemTagMappingNode implements \Sabre\DAV\INode {
 	 * @param string $objectId
 	 * @param string $objectType
 	 * @param IUser $user user
-	 * @param ISystemTagManager $tagManager
-	 * @param ISystemTagObjectMapper $tagMapper
 	 */
 	public function __construct(
 		ISystemTag $tag,

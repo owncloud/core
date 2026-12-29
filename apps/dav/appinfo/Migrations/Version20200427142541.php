@@ -30,10 +30,6 @@ use OCP\Migration\ISchemaMigration;
  * Adds a new property type column to properties and dav_properties tables
  */
 class Version20200427142541 implements ISchemaMigration {
-	/**
-	 * @param Schema $schema
-	 * @param array $options
-	 */
 	public function changeSchema(Schema $schema, array $options) {
 		$prefix = $options['tablePrefix'];
 		$tableNames = ['properties', 'dav_properties'];

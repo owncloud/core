@@ -40,10 +40,6 @@ class Disable extends Command {
 	/** @var IConfig */
 	protected $config;
 
-	/**
-	 * @param IDBConnection $db
-	 * @param IConfig $config
-	 */
 	public function __construct(IDBConnection $db, IConfig $config) {
 		parent::__construct();
 		$this->db = $db;

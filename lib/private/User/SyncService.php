@@ -53,10 +53,6 @@ class SyncService {
 
 	/**
 	 * SyncService constructor.
-	 *
-	 * @param IConfig $config
-	 * @param ILogger $logger
-	 * @param AccountMapper $mapper
 	 */
 	public function __construct(
 		IConfig $config,
@@ -70,7 +66,6 @@ class SyncService {
 
 	/**
 	 * For unit tests
-	 * @param AccountMapper $mapper
 	 */
 	public function setAccountMapper(AccountMapper $mapper) {
 		$this->mapper = $mapper;
@@ -96,11 +91,6 @@ class SyncService {
 
 	/**
 	 * Checks a backend to see if a user reappeared relative to the accounts table
-	 * @param Account $a
-	 * @param array $removed
-	 * @param array $reappeared
-	 * @param UserInterface $backend
-	 * @param $backendClass
 	 * @return void
 	 */
 	private function checkIfAccountReappeared(Account $a, array &$removed, array &$reappeared, UserInterface $backend, $backendClass) {
@@ -145,9 +135,6 @@ class SyncService {
 		}
 	}
 
-	/**
-	 * @param Account $a
-	 */
 	private function syncState(Account $a) {
 		$uid = $a->getUserId();
 		list($hasKey, $value) = $this->readUserConfig($uid, 'core', 'enabled');
@@ -173,9 +160,6 @@ class SyncService {
 		}
 	}
 
-	/**
-	 * @param Account $a
-	 */
 	private function syncLastLogin(Account $a) {
 		$uid = $a->getUserId();
 		list($hasKey, $value) = $this->readUserConfig($uid, 'login', 'lastLogin');
@@ -190,10 +174,6 @@ class SyncService {
 		}
 	}
 
-	/**
-	 * @param Account $a
-	 * @param UserInterface $backend
-	 */
 	private function syncEmail(Account $a, UserInterface $backend) {
 		$uid = $a->getUserId();
 		$email = null;
@@ -214,10 +194,6 @@ class SyncService {
 		}
 	}
 
-	/**
-	 * @param Account $a
-	 * @param UserInterface $backend
-	 */
 	private function syncQuota(Account $a, UserInterface $backend) {
 		$uid = $a->getUserId();
 		$quota = null;
@@ -242,8 +218,6 @@ class SyncService {
 	}
 
 	/**
-	 * @param Account $a
-	 * @param UserInterface $backend
 	 * @throws \OutOfBoundsException if the backend provides a home outside of the permitted base directories
 	 */
 	private function syncHome(Account $a, UserInterface $backend) {
@@ -423,10 +397,6 @@ class SyncService {
 		return \strpos($path, \rtrim($baseDir, '/') . '/') === 0;
 	}
 
-	/**
-	 * @param Account $a
-	 * @param UserInterface $backend
-	 */
 	private function syncDisplayName(Account $a, UserInterface $backend) {
 		$uid = $a->getUserId();
 		if ($backend instanceof IProvidesDisplayNameBackend || $backend->implementsActions(\OC_User_Backend::GET_DISPLAYNAME)) {
@@ -443,9 +413,6 @@ class SyncService {
 
 	/**
 	 * TODO store username in account table instead of user preferences
-	 *
-	 * @param Account $a
-	 * @param UserInterface $backend
 	 */
 	private function syncUserName(Account $a, UserInterface $backend) {
 		$uid = $a->getUserId();
@@ -466,10 +433,6 @@ class SyncService {
 		}
 	}
 
-	/**
-	 * @param Account $a
-	 * @param UserInterface $backend
-	 */
 	private function syncSearchTerms(Account $a, UserInterface $backend) {
 		$uid = $a->getUserId();
 		if ($backend instanceof IProvidesExtendedSearchBackend) {
@@ -486,7 +449,6 @@ class SyncService {
 	}
 
 	/**
-	 * @param Account $a
 	 * @param UserInterface $backend of the user
 	 * @return Account
 	 */
@@ -503,8 +465,6 @@ class SyncService {
 	}
 
 	/**
-	 * @param $uid
-	 * @param UserInterface $backend
 	 * @return Account
 	 * @throws \Exception
 	 * @throws \InvalidArgumentException if you try to sync with a backend

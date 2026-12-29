@@ -26,7 +26,6 @@ use OCP\Constants;
 
 class ReadOnlyJail extends DirMask {
 	/**
-	 * @param $path
 	 * @return bool
 	 */
 	protected function checkPath($path) {

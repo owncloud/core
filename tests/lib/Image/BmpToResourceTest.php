@@ -119,9 +119,6 @@ class BmpToResourceTest extends TestCase {
 
 	/**
 	 * @dataProvider bytesProvider
-	 * @param $char
-	 * @param $bitsPerPart
-	 * @param $expectedArray
 	 */
 	public function testSplitByteIntoArray($char, $bitsPerPart, $expectedArray) {
 		$stub = $this->getReadFileStub([]);

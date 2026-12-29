@@ -297,7 +297,6 @@ interface IDBConnection {
 	/**
 	 * Escape a parameter to be used in a LIKE query
 	 *
-	 * @param string $param
 	 * @return string
 	 * @since 9.0.0
 	 */
@@ -314,7 +313,6 @@ interface IDBConnection {
 	/**
 	 * Migrate the database to the given schema
 	 *
-	 * @param Schema $toSchema
 	 * @since 10.0
 	 */
 	public function migrateToSchema(Schema $toSchema);

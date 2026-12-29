@@ -29,7 +29,6 @@ use Sabre\VObject\Property\Text;
 
 class Converter {
 	/**
-	 * @param IUser $user
 	 * @return VCard
 	 */
 	public function createCardFromUser(IUser $user) {
@@ -62,8 +61,6 @@ class Converter {
 	}
 
 	/**
-	 * @param VCard $vCard
-	 * @param IUser $user
 	 * @return bool
 	 */
 	public function updateCard(VCard $vCard, IUser $user) {
@@ -113,7 +110,6 @@ class Converter {
 	}
 
 	/**
-	 * @param VCard $vCard
 	 * @param string $name
 	 * @param string|IImage $newValue
 	 * @return bool
@@ -157,7 +153,6 @@ class Converter {
 	}
 
 	/**
-	 * @param IUser $user
 	 * @return null|IImage
 	 */
 	private function getAvatarImage(IUser $user) {

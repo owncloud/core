@@ -123,17 +123,6 @@ class Session implements IUserSession, Emitter {
 
 	/**
 	 * Session constructor.
-	 *
-	 * @param IUserManager $manager
-	 * @param ISession $session
-	 * @param ITimeFactory $timeFactory
-	 * @param IProvider $tokenProvider
-	 * @param IConfig $config
-	 * @param ILogger $logger
-	 * @param IServiceLoader $serviceLoader
-	 * @param SyncService $userSyncService
-	 * @param EventDispatcher $eventDispatcher
-	 * @param AccountLockout $accountLockout
 	 */
 	public function __construct(
 		IUserManager $manager,
@@ -159,9 +148,6 @@ class Session implements IUserSession, Emitter {
 		$this->accountLockout = $accountLockout;
 	}
 
-	/**
-	 * @param IProvider $provider
-	 */
 	public function setTokenProvider(IProvider $provider) {
 		$this->tokenProvider = $provider;
 	}
@@ -169,7 +155,6 @@ class Session implements IUserSession, Emitter {
 	/**
 	 * @param string $scope
 	 * @param string $method
-	 * @param callable $callback
 	 */
 	public function listen($scope, $method, callable $callback) {
 		$this->manager->listen($scope, $method, $callback);
@@ -195,8 +180,6 @@ class Session implements IUserSession, Emitter {
 
 	/**
 	 * set the session object
-	 *
-	 * @param ISession $session
 	 */
 	public function setSession(ISession $session) {
 		if ($this->session instanceof ISession) {
@@ -360,7 +343,6 @@ class Session implements IUserSession, Emitter {
 	 *
 	 * @param string $user
 	 * @param string $password
-	 * @param IRequest $request
 	 * @throws \InvalidArgumentException
 	 * @throws LoginException
 	 * @throws PasswordLoginForbiddenException
@@ -500,7 +482,6 @@ class Session implements IUserSession, Emitter {
 	 * Tries to login the user with HTTP Basic Authentication
 	 *
 	 * @todo do not allow basic auth if the user is 2FA enforced
-	 * @param IRequest $request
 	 * @return boolean if the login was successful
 	 * @throws LoginException
 	 */
@@ -610,7 +591,6 @@ class Session implements IUserSession, Emitter {
 	 *
 	 * Log in a user and regenerate a new session.
 	 *
-	 * @param \OCP\Authentication\IApacheBackend $apacheBackend
 	 * @return bool
 	 * @throws LoginException
 	 */
@@ -673,7 +653,6 @@ class Session implements IUserSession, Emitter {
 	/**
 	 * Create a new session token for the given user credentials
 	 *
-	 * @param IRequest $request
 	 * @param string $uid user UID
 	 * @param string $loginName login name
 	 * @param string $password
@@ -743,7 +722,6 @@ class Session implements IUserSession, Emitter {
 	}
 
 	/**
-	 * @param IToken $dbToken
 	 * @param string $token
 	 * @return boolean
 	 */
@@ -875,7 +853,6 @@ class Session implements IUserSession, Emitter {
 	/**
 	 * Tries to login the user with auth token header
 	 *
-	 * @param IRequest $request
 	 * @todo check remember me cookie
 	 * @return boolean
 	 * @throws LoginException
@@ -1244,7 +1221,6 @@ class Session implements IUserSession, Emitter {
 	}
 
 	/**
-	 * @param $includeBuiltIn
 	 * @return \Generator | IAuthModule[]
 	 * @throws Exception
 	 */

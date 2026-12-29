@@ -401,7 +401,6 @@ class EncryptionTest extends Storage {
 	 *
 	 * @param string $source
 	 * @param string $target
-	 * @param $encryptionEnabled
 	 * @param boolean $renameKeysReturn
 	 */
 	public function testRename(

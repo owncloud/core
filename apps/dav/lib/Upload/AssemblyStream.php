@@ -263,7 +263,6 @@ class AssemblyStream implements \Icewind\Streams\File {
 	}
 
 	/**
-	 * @param $pos
 	 * @return IFile | null
 	 */
 	private function getNodeForPosition($pos) {
@@ -276,7 +275,6 @@ class AssemblyStream implements \Icewind\Streams\File {
 	}
 
 	/**
-	 * @param IFile $node
 	 * @return resource
 	 */
 	private function getStream(IFile $node) {

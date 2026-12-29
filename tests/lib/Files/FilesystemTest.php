@@ -36,9 +36,6 @@ use Test\Traits\UserTrait;
 class DummyMountProvider implements IMountProvider {
 	private $mounts = [];
 
-	/**
-	 * @param array $mounts
-	 */
 	public function __construct(array $mounts) {
 		$this->mounts = $mounts;
 	}
@@ -46,8 +43,6 @@ class DummyMountProvider implements IMountProvider {
 	/**
 	 * Get the pre-registered mount points
 	 *
-	 * @param IUser $user
-	 * @param IStorageFactory $loader
 	 * @return \OCP\Files\Mount\IMountPoint[]
 	 */
 	public function getMountsForUser(IUser $user, IStorageFactory $loader) {

@@ -87,9 +87,6 @@ class CrlFetcher {
 	/**
 	 * Log a warning if a logger is available. No-op otherwise (logger is optional
 	 * so the fetcher stays trivially constructible in unit tests).
-	 *
-	 * @param string $message
-	 * @param array $context
 	 */
 	private function logWarning(string $message, array $context = []): void {
 		if ($this->logger === null) {

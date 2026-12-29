@@ -32,9 +32,6 @@ class TrashBinHome extends Collection {
 
 	/**
 	 * TrashBinHome constructor.
-	 *
-	 * @param TrashBinManager $trashBinManager
-	 * @param string $user
 	 */
 	public function __construct(TrashBinManager $trashBinManager, string $user) {
 		$this->trashBinManager = $trashBinManager;

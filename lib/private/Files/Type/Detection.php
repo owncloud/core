@@ -59,7 +59,6 @@ class Detection implements IMimeTypeDetector {
 	private $defaultConfigDir;
 
 	/**
-	 * @param IURLGenerator $urlGenerator
 	 * @param string $customConfigDir
 	 * @param string $defaultConfigDir
 	 */

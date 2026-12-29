@@ -45,7 +45,6 @@ abstract class CommandTest extends TestCase {
 	}
 
 	/**
-	 * @param \PHPUnit\Framework\MockObject\MockObject $mock
 	 * @param IStorageConfig[] $mounts
 	 */
 	protected function bindMounts(\PHPUnit\Framework\MockObject\MockObject $mock, array $mounts) {
@@ -62,9 +61,6 @@ abstract class CommandTest extends TestCase {
 	}
 
 	/**
-	 * @param $id
-	 * @param $mountPoint
-	 * @param $backendClass
 	 * @param string $applicableIdentifier
 	 * @param array $config
 	 * @param array $options

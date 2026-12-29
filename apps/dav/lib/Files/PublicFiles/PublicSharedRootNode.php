@@ -52,9 +52,6 @@ class PublicSharedRootNode extends Collection implements IACL {
 
 	/**
 	 * PublicSharedRootNode constructor.
-	 *
-	 * @param IShare $share
-	 * @param IRequest $request
 	 */
 	public function __construct(IShare $share, IRequest $request) {
 		$this->share = $share;

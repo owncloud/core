@@ -100,7 +100,6 @@ class ScanExternalSharesJob extends TimedJob {
 	}
 
 	/**
-	 * @param $argument
 	 * @throws \Exception
 	 */
 	protected function run($argument) {

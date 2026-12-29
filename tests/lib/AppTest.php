@@ -563,8 +563,6 @@ class AppTest extends \Test\TestCase {
 	 * Test app info parser
 	 *
 	 * @dataProvider appDataProvider
-	 * @param array $data
-	 * @param array $expected
 	 */
 	public function testParseAppInfo(array $data, array $expected) {
 		$this->assertSame($expected, \OC_App::parseAppInfo($data));
@@ -572,9 +570,6 @@ class AppTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider providesAppVersion
-	 * @param $expected
-	 * @param $version1
-	 * @param $version2
 	 */
 	public function testAppVersionCompare($expected, $version1, $version2) {
 		$this->assertEquals($expected, \OC_App::atLeastMinorVersionLevelChanged($version1, $version2));

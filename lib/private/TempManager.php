@@ -46,10 +46,6 @@ class TempManager implements ITempManager {
 	/** Prefix */
 	public const TMP_PREFIX = 'oc_tmp_';
 
-	/**
-	 * @param ILogger $logger
-	 * @param IConfig $config
-	 */
 	public function __construct(ILogger $logger, IConfig $config) {
 		$this->logger = $logger;
 		$this->config = $config;
@@ -271,8 +267,6 @@ class TempManager implements ITempManager {
 
 	/**
 	 * Override the temporary base directory
-	 *
-	 * @param string $directory
 	 */
 	public function overrideTempBaseDir(string $directory): void {
 		$this->tmpBaseDir = $directory;

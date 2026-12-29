@@ -34,8 +34,6 @@ class AdminPanel implements ISettings {
 
 	/**
 	 * AdminPanel constructor.
-	 *
-	 * @param FederatedShareProvider $shareProvider
 	 */
 	public function __construct(FederatedShareProvider $shareProvider, IConfig $config) {
 		$this->shareProvider = $shareProvider;

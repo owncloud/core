@@ -30,9 +30,6 @@ interface ISchemaMigration {
 	/**
 	 * Apply changes to the schema
 	 *
-	 * @param Schema $schema
-	 * @param array $options
-	 *
 	 * @since 10.0
 	 */
 	public function changeSchema(Schema $schema, array $options);

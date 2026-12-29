@@ -40,9 +40,6 @@ class Modify extends Base {
 
 	/**
 	 * Modify constructor.
-	 *
-	 * @param IUserManager $userManager
-	 * @param IMailer $mailer
 	 */
 	public function __construct(IUserManager $userManager, IMailer $mailer) {
 		parent::__construct();
@@ -74,7 +71,6 @@ class Modify extends Base {
 	}
 
 	/**
-	 * @param InputInterface $input
 	 * @throws \InvalidArgumentException
 	 */
 	protected function validateInput(InputInterface $input) {

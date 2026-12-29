@@ -125,9 +125,6 @@ class Connection extends \Doctrine\DBAL\Connection implements IDBConnection {
 	 * Initializes a new instance of the Connection class.
 	 *
 	 * @param array $params  The connection parameters.
-	 * @param \Doctrine\DBAL\Driver $driver
-	 * @param \Doctrine\DBAL\Configuration $config
-	 * @param \Doctrine\Common\EventManager $eventManager
 	 * @throws \Exception
 	 */
 	public function __construct(
@@ -437,7 +434,6 @@ class Connection extends \Doctrine\DBAL\Connection implements IDBConnection {
 	/**
 	 * Espace a parameter to be used in a LIKE query
 	 *
-	 * @param string $param
 	 * @return string
 	 */
 	public function escapeLikeParameter(string $param): string {
@@ -457,8 +453,6 @@ class Connection extends \Doctrine\DBAL\Connection implements IDBConnection {
 
 	/**
 	 * Migrate the database to the given schema
-	 *
-	 * @param Schema $toSchema
 	 */
 	public function migrateToSchema(Schema $toSchema) {
 		$schemaManager = new MDB2SchemaManager($this);

@@ -30,7 +30,6 @@ interface ISqlMigration {
 	/**
 	 * Generate an array of sql statements
 	 *
-	 * @param IDBConnection $connection
 	 * @return array of sql statements
 	 *
 	 * @since 10.0

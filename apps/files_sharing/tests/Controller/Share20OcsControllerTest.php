@@ -2748,11 +2748,6 @@ class Share20OcsControllerTest extends TestCase {
 
 	/**
 	 * @dataProvider dataFormatShare
-	 *
-	 * @param array $expects
-	 * @param IShare $share
-	 * @param array $users
-	 * @param $exception
 	 */
 	public function testFormatShare(array $expects, IShare $share, array $users, $exception): void {
 		$this->userManager->method('get')->willReturnMap($users);

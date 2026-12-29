@@ -41,8 +41,6 @@ class CryptoSessionData implements \ArrayAccess, ISession {
 	public const encryptedSessionName = 'encrypted_session_data';
 
 	/**
-	 * @param ISession $session
-	 * @param ICrypto $crypto
 	 * @param string $passphrase
 	 */
 	public function __construct(
@@ -179,7 +177,6 @@ class CryptoSessionData implements \ArrayAccess, ISession {
 
 	/**
 	 * @param mixed $offset
-	 * @param mixed $value
 	 */
 	public function offsetSet($offset, mixed $value): void {
 		$this->set($offset, $value);

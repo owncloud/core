@@ -51,7 +51,6 @@ class CachedMountInfo implements ICachedMountInfo {
 	/**
 	 * CachedMountInfo constructor.
 	 *
-	 * @param IUser $user
 	 * @param int $storageId
 	 * @param int $rootId
 	 * @param string $mountPoint

@@ -551,7 +551,6 @@ class Wrapper implements \OC\Files\Storage\Storage, ILockingStorage, IPersistent
 	}
 
 	/**
-	 * @param \OCP\Files\Storage $sourceStorage
 	 * @param string $sourceInternalPath
 	 * @param string $targetInternalPath
 	 * @return bool
@@ -565,7 +564,6 @@ class Wrapper implements \OC\Files\Storage\Storage, ILockingStorage, IPersistent
 	}
 
 	/**
-	 * @param \OCP\Files\Storage $sourceStorage
 	 * @param string $sourceInternalPath
 	 * @param string $targetInternalPath
 	 * @return bool
@@ -589,7 +587,6 @@ class Wrapper implements \OC\Files\Storage\Storage, ILockingStorage, IPersistent
 	/**
 	 * @param string $path
 	 * @param int $type \OCP\Lock\ILockingProvider::LOCK_SHARED or \OCP\Lock\ILockingProvider::LOCK_EXCLUSIVE
-	 * @param \OCP\Lock\ILockingProvider $provider
 	 * @throws \OCP\Lock\LockedException
 	 */
 	public function acquireLock($path, $type, ILockingProvider $provider) {
@@ -602,7 +599,6 @@ class Wrapper implements \OC\Files\Storage\Storage, ILockingStorage, IPersistent
 	/**
 	 * @param string $path
 	 * @param int $type \OCP\Lock\ILockingProvider::LOCK_SHARED or \OCP\Lock\ILockingProvider::LOCK_EXCLUSIVE
-	 * @param \OCP\Lock\ILockingProvider $provider
 	 */
 	public function releaseLock($path, $type, ILockingProvider $provider) {
 		$storage = $this->getWrapperStorage();
@@ -614,7 +610,6 @@ class Wrapper implements \OC\Files\Storage\Storage, ILockingStorage, IPersistent
 	/**
 	 * @param string $path
 	 * @param int $type \OCP\Lock\ILockingProvider::LOCK_SHARED or \OCP\Lock\ILockingProvider::LOCK_EXCLUSIVE
-	 * @param \OCP\Lock\ILockingProvider $provider
 	 */
 	public function changeLock($path, $type, ILockingProvider $provider) {
 		$storage = $this->getWrapperStorage();

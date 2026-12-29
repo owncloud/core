@@ -60,7 +60,6 @@ class CommentPropertiesPlugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {
@@ -72,8 +71,6 @@ class CommentPropertiesPlugin extends ServerPlugin {
 	 * Adds tags and favorites properties to the response,
 	 * if requested.
 	 *
-	 * @param PropFind $propFind
-	 * @param \Sabre\DAV\INode $node
 	 * @return void
 	 */
 	public function handleGetProperties(
@@ -141,7 +138,6 @@ class CommentPropertiesPlugin extends ServerPlugin {
 	/**
 	 * returns a reference to the comments node
 	 *
-	 * @param Node $node
 	 * @return mixed|string
 	 */
 	public function getCommentsLink(Node $node) {
@@ -160,7 +156,6 @@ class CommentPropertiesPlugin extends ServerPlugin {
 	 * returns the number of unread comments for the currently logged in user
 	 * on the given file or directory node
 	 *
-	 * @param Node $node
 	 * @return Int|null
 	 */
 	public function getUnreadCount(Node $node) {

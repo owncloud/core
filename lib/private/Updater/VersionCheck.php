@@ -33,10 +33,6 @@ class VersionCheck {
 	/** @var IConfig */
 	private $config;
 
-	/**
-	 * @param IClientService $clientService
-	 * @param IConfig $config
-	 */
 	public function __construct(
 		IClientService $clientService,
 		IConfig $config

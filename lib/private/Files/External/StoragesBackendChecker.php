@@ -15,9 +15,6 @@ class StoragesBackendChecker {
 	/** @var array|null */
 	private $userMountingBackends = null;
 
-	/**
-	 * @param IConfig $config
-	 */
 	public function __construct(IConfig $config) {
 		$this->config = $config;
 	}
@@ -51,7 +48,6 @@ class StoragesBackendChecker {
 	/**
 	 * Checks if the regular users are allowed to mount the specified backend.
 	 * Note that the admin might still mount the backend.
-	 * @param Backend $backend
 	 * @return bool
 	 */
 	public function isAllowedUserBackend(Backend $backend): bool {
@@ -71,7 +67,6 @@ class StoragesBackendChecker {
 
 	/**
 	 * Checks if the admin is allowed to mount the specified backend.
-	 * @param Backend $backend
 	 * @return bool
 	 */
 	public function isAllowedAdminBackend(Backend $backend): bool {

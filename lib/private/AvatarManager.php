@@ -57,11 +57,6 @@ class AvatarManager implements IAvatarManager {
 
 	/**
 	 * AvatarManager constructor.
-	 *
-	 * @param IUserManager $userManager
-	 * @param IRootFolder $rootFolder
-	 * @param IL10N $l
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		IUserManager $userManager,

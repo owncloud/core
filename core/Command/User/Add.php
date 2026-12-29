@@ -45,11 +45,6 @@ class Add extends Command {
 	/** @var IMailer  */
 	protected $mailer;
 
-	/**
-	 * @param IUserManager $userManager
-	 * @param IGroupManager $groupManager
-	 * @param IMailer $mailer
-	 */
 	public function __construct(IUserManager $userManager, IGroupManager $groupManager, IMailer $mailer) {
 		parent::__construct();
 		$this->userManager = $userManager;

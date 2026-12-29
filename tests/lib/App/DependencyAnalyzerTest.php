@@ -100,8 +100,6 @@ class DependencyAnalyzerTest extends TestCase {
 
 	/**
 	 * @dataProvider providesDatabases
-	 * @param $expectedMissing
-	 * @param $databases
 	 */
 	public function testDatabases($expectedMissing, $databases) {
 		$app = [
@@ -139,8 +137,6 @@ class DependencyAnalyzerTest extends TestCase {
 
 	/**
 	 * @dataProvider providesLibs
-	 * @param $expectedMissing
-	 * @param $libs
 	 */
 	public function testLibs($expectedMissing, $libs) {
 		$app = [
@@ -159,8 +155,6 @@ class DependencyAnalyzerTest extends TestCase {
 
 	/**
 	 * @dataProvider providesOS
-	 * @param $expectedMissing
-	 * @param $oss
 	 */
 	public function testOS($expectedMissing, $oss) {
 		$app = [
@@ -178,8 +172,6 @@ class DependencyAnalyzerTest extends TestCase {
 
 	/**
 	 * @dataProvider providesOC
-	 * @param $expectedMissing
-	 * @param $oc
 	 */
 	public function testOC($expectedMissing, $oc) {
 		$app = [

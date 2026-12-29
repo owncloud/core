@@ -56,11 +56,6 @@ class ExpireSharesJob extends TimedJob {
 
 	/**
 	 * sets the correct interval for this timed job
-	 *
-	 * @param IManager $shareManager
-	 * @param IDBConnection $connection
-	 * @param DefaultShareProvider $defaultShareProvider
-	 * @param ActivityIManager $activityManager
 	 */
 	public function __construct(
 		IManager $shareManager,

@@ -61,11 +61,6 @@ abstract class StoragesService implements IStoragesService {
 	/** @var ICrypto */
 	protected $crypto;
 
-	/**
-	 * @param IStoragesBackendService $backendService
-	 * @param DBConfigService $dbConfigService
-	 * @param IUserMountCache $userMountCache
-	 */
 	public function __construct(
 		IStoragesBackendService $backendService,
 		DBConfigService $dbConfigService,
@@ -209,7 +204,6 @@ abstract class StoragesService implements IStoragesService {
 	 * Validate storage
 	 * FIXME: De-duplicate with StoragesController::validate()
 	 *
-	 * @param IStorageConfig $storage
 	 * @return bool
 	 */
 	protected function validateStorage(IStorageConfig $storage) {
@@ -528,7 +522,6 @@ abstract class StoragesService implements IStoragesService {
 	/**
 	 * Returns the rusty storage id from oc_storages from the given storage config.
 	 *
-	 * @param IStorageConfig $storageConfig
 	 * @return string rusty storage id
 	 */
 	private function getRustyStorageIdFromConfig(IStorageConfig $storageConfig) {
@@ -554,7 +547,6 @@ abstract class StoragesService implements IStoragesService {
 	/**
 	 * Construct the storage implementation
 	 *
-	 * @param IStorageConfig $storageConfig
 	 * @return int
 	 */
 	private function getStorageId(IStorageConfig $storageConfig) {

@@ -55,10 +55,6 @@ class Crypto implements ICrypto {
 	/** @var ISecureRandom */
 	private $random;
 
-	/**
-	 * @param IConfig $config
-	 * @param ISecureRandom $random
-	 */
 	public function __construct(IConfig $config, ISecureRandom $random) {
 		$this->cipher = new AES(self::CRYPT_MODE);
 		$this->config = $config;
@@ -113,7 +109,6 @@ class Crypto implements ICrypto {
 	/**
 	 * Decrypts a value and verifies the HMAC (Encrypt-Then-Mac)
 	 *
-	 * @param string $authenticatedCiphertext
 	 * @param string $password Password to encrypt, if not specified the secret from config.php will be taken
 	 * @return string plaintext
 	 * @throws \Exception If the HMAC does not match

@@ -127,7 +127,6 @@ class LegacyUtil {
 	 * Convert a IStorageConfig to the legacy mountPoints array format
 	 * There's a lot of extra information in here, to satisfy all of the legacy functions
 	 *
-	 * @param IStorageConfig $storage
 	 * @param bool $isPersonal
 	 * @return array
 	 */

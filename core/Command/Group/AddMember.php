@@ -36,9 +36,6 @@ class AddMember extends Command {
 	/** @var IUserManager  */
 	private $userManager;
 
-	/**
-	 * @param IGroupManager $groupManager
-	 */
 	public function __construct(IGroupManager $groupManager, IUserManager $userManager) {
 		parent::__construct();
 		$this->groupManager = $groupManager;

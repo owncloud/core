@@ -58,7 +58,6 @@ class BackgroundJobTest extends TestCase {
 	}
 
 	/**
-	 * @param array $methods
 	 * @return BackgroundJob|\PHPUnit\Framework\MockObject\MockObject
 	 */
 	protected function getJob(array $methods = []) {
@@ -278,7 +277,6 @@ class BackgroundJobTest extends TestCase {
 	/**
 	 * @dataProvider dataGetUsersToNotify
 	 * @param string[] $groups
-	 * @param array $groupUsers
 	 * @param string[] $expected
 	 */
 	public function testGetUsersToNotify($groups, array $groupUsers, array $expected) {
@@ -364,7 +362,6 @@ class BackgroundJobTest extends TestCase {
 	}
 
 	/**
-	 * @param $gid
 	 * @return \OCP\IGroup|\PHPUnit\Framework\MockObject\MockObject
 	 */
 	protected function getGroup($gid) {

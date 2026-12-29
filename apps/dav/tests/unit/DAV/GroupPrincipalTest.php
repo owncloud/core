@@ -170,7 +170,6 @@ class GroupPrincipalTest extends \Test\TestCase {
 	}
 
 	/**
-	 * @param $gid
 	 * @return PHPUnit\Framework\MockObject\MockObject
 	 */
 	private function mockGroup($gid) {

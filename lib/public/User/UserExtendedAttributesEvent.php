@@ -44,7 +44,6 @@ class UserExtendedAttributesEvent extends Event {
 	/**
 	 * UserExtendedAttributesEvent constructor.
 	 *
-	 * @param IUser $user
 	 * @since 10.11.0
 	 */
 	public function __construct(IUser $user) {

@@ -44,10 +44,6 @@ class MetaFileIdNode extends AbstractFolder {
 
 	/**
 	 * MetaFileIdNode constructor.
-	 *
-	 * @param MetaRootNode $parentNode
-	 * @param IRootFolder $root
-	 * @param \OCP\Files\Node $node
 	 */
 	public function __construct(MetaRootNode $parentNode, IRootFolder $root, \OCP\Files\Node $node) {
 		$this->parentNode = $parentNode;

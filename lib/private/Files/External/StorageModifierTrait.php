@@ -45,7 +45,6 @@ trait StorageModifierTrait {
 	/**
 	 * Modify a IStorageConfig parameters
 	 *
-	 * @param IStorageConfig $storage
 	 * @param IUser $user User the storage is being used as
 	 * @throws InsufficientDataForMeaningfulAnswerException
 	 * @throws StorageNotAvailableException
@@ -56,7 +55,6 @@ trait StorageModifierTrait {
 	/**
 	 * Wrap a Storage if necessary
 	 *
-	 * @param Storage $storage
 	 * @return Storage
 	 * @throws InsufficientDataForMeaningfulAnswerException
 	 * @throws StorageNotAvailableException

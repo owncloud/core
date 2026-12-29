@@ -31,9 +31,6 @@ class ListModules extends Base {
 	/** @var IManager */
 	protected $encryptionManager;
 
-	/**
-	 * @param IManager $encryptionManager
-	 */
 	public function __construct(IManager $encryptionManager) {
 		parent::__construct();
 		$this->encryptionManager = $encryptionManager;
@@ -62,8 +59,6 @@ class ListModules extends Base {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @param array $items
 	 */
 	protected function writeModuleList(InputInterface $input, OutputInterface $output, $items) {

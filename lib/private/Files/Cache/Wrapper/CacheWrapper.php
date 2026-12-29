@@ -97,7 +97,6 @@ class CacheWrapper extends Cache {
 	 * insert or update meta data for a file or folder
 	 *
 	 * @param string $file
-	 * @param array $data
 	 *
 	 * @return int file id
 	 * @throws \RuntimeException
@@ -115,7 +114,6 @@ class CacheWrapper extends Cache {
 	 * insert meta data for a new file or folder
 	 *
 	 * @param string $file
-	 * @param array $data
 	 *
 	 * @return int file id
 	 * @throws \RuntimeException
@@ -128,7 +126,6 @@ class CacheWrapper extends Cache {
 	 * update the metadata in the cache
 	 *
 	 * @param int $id
-	 * @param array $data
 	 */
 	public function update($id, array $data) {
 		$this->cache->update($id, $data);

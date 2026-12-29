@@ -73,7 +73,6 @@ class StorageFactory implements IStorageFactory {
 	/**
 	 * Create an instance of a storage and apply the registered storage wrappers
 	 *
-	 * @param \OCP\Files\Mount\IMountPoint $mountPoint
 	 * @param string $class
 	 * @param array $arguments
 	 * @return \OCP\Files\Storage
@@ -83,7 +82,6 @@ class StorageFactory implements IStorageFactory {
 	}
 
 	/**
-	 * @param \OCP\Files\Mount\IMountPoint $mountPoint
 	 * @param \OCP\Files\Storage $storage
 	 * @return \OCP\Files\Storage
 	 */

@@ -76,17 +76,6 @@ class MailNotifications {
 	/** @var IRootFolder */
 	private $rootFolder;
 
-	/**
-	 * @param IManager $shareManager
-	 * @param IL10N $l10n
-	 * @param IMailer $mailer
-	 * @param IConfig $config
-	 * @param ILogger $logger
-	 * @param Defaults $defaults
-	 * @param IURLGenerator $urlGenerator
-	 * @param EventDispatcher $eventDispatcher
-	 * @param \OCP\Activity\IManager $activityManager
-	 */
 	public function __construct(
 		IManager $shareManager,
 		IL10N $l10n,

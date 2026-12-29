@@ -138,7 +138,6 @@ class OCSControllerTest extends TestCase {
 
 	/**
 	 * @dataProvider providesData
-	 * @param $params
 	 */
 	public function testJSON($params) {
 		$controller = new ChildOCSController('app', new Request(

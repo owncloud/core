@@ -64,7 +64,6 @@ class ImageExportPluginTest extends TestCase {
 
 	/**
 	 * @dataProvider providesQueryParams
-	 * @param $param
 	 */
 	public function testQueryParams($param) {
 		$this->request->expects($this->once())->method('getQueryParameters')->willReturn($param);
@@ -124,8 +123,6 @@ class ImageExportPluginTest extends TestCase {
 
 	/**
 	 * @dataProvider providesPhotoData
-	 * @param $expected
-	 * @param $cardData
 	 */
 	public function testGetPhoto($expected, $cardData) {
 		/** @var Card | \PHPUnit\Framework\MockObject\MockObject $card */

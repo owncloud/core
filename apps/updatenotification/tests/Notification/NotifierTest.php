@@ -41,7 +41,6 @@ class NotifierTest extends TestCase {
 	}
 
 	/**
-	 * @param array $methods
 	 * @return Notifier|\PHPUnit\Framework\MockObject\MockObject
 	 */
 	protected function getNotifier(array $methods = []) {

@@ -31,8 +31,6 @@ class RepairOrphanedSubshare implements IRepairStep {
 
 	/**
 	 * RepairOrphanedSubshare constructor.
-	 *
-	 * @param IDBConnection $connection
 	 */
 	public function __construct(IDBConnection $connection) {
 		$this->connection = $connection;
@@ -51,7 +49,6 @@ class RepairOrphanedSubshare implements IRepairStep {
 	 * Run repair step.
 	 * Must throw exception on error.
 	 *
-	 * @param IOutput $output
 	 * @throws \Exception in case of failure
 	 */
 	public function run(IOutput $output) {

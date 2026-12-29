@@ -70,7 +70,6 @@ class FactoryTest extends TestCase {
 	}
 
 	/**
-	 * @param array $methods
 	 * @return Factory|MockObject
 	 */
 	protected function getFactory(array $methods = []) {

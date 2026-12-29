@@ -47,9 +47,6 @@ class PublicSharingAuth extends AbstractBasic {
 
 	/**
 	 * PublicSharingAuth constructor.
-	 *
-	 * @param Server $server
-	 * @param IManager $manager
 	 */
 	public function __construct(Server $server, IManager $manager) {
 		$this->server = $server;
@@ -82,8 +79,6 @@ class PublicSharingAuth extends AbstractBasic {
 	 *
 	 * principals/users/[username]
 	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return array
 	 * @throws NotFound
 	 * @throws NotAuthenticated

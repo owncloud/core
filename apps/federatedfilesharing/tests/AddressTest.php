@@ -101,8 +101,6 @@ class AddressTest extends \Test\TestCase {
 	/**
 	 * @dataProvider dataTestEqualTo
 	 *
-	 * @param Address $cloudAddress1
-	 * @param Address $cloudAddress2
 	 * @param bool $expectedIsEqual
 	 */
 	public function testEqualTo(Address $cloudAddress1, Address $cloudAddress2, $expectedIsEqual) {

@@ -51,8 +51,6 @@ class Principal implements BackendInterface {
 	private $hasGroups;
 
 	/**
-	 * @param IUserManager $userManager
-	 * @param IGroupManager $groupManager
 	 * @param string $principalPrefix
 	 */
 	public function __construct(
@@ -174,7 +172,6 @@ class Principal implements BackendInterface {
 
 	/**
 	 * @param string $path
-	 * @param PropPatch $propPatch
 	 * @return int
 	 */
 	public function updatePrincipal($path, PropPatch $propPatch) {
@@ -183,7 +180,6 @@ class Principal implements BackendInterface {
 
 	/**
 	 * @param string $prefixPath
-	 * @param array $searchProperties
 	 * @param string $test
 	 * @return array
 	 */
@@ -216,7 +212,6 @@ class Principal implements BackendInterface {
 	}
 
 	/**
-	 * @param IUser $user
 	 * @return array
 	 */
 	protected function userToPrincipal(IUser $user): array {

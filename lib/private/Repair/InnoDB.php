@@ -34,8 +34,6 @@ class InnoDB implements IRepairStep {
 
 	/**
 	 * Fix mime types
-	 *
-	 * @param IOutput $output
 	 */
 	public function run(IOutput $output) {
 		$connection = \OC::$server->getDatabaseConnection();

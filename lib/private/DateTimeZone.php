@@ -35,9 +35,6 @@ class DateTimeZone implements IDateTimeZone {
 
 	/**
 	 * Constructor
-	 *
-	 * @param IConfig $config
-	 * @param ISession $session
 	 */
 	public function __construct(IConfig $config, ISession $session) {
 		$this->config = $config;

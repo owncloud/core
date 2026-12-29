@@ -29,7 +29,6 @@ class PropagatorTest extends TestCase {
 	}
 
 	/**
-	 * @param $paths
 	 * @return ICacheEntry[]
 	 */
 	private function getFileInfos($paths) {
@@ -92,7 +91,6 @@ class PropagatorTest extends TestCase {
 
 	/**
 	 * @dataProvider getParentsProvider
-	 * @param $path
 	 * @throws \OCP\Files\StorageNotAvailableException
 	 */
 	public function testGetParents($path, $expected) {

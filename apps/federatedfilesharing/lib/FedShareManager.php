@@ -76,14 +76,6 @@ class FedShareManager {
 
 	/**
 	 * FedShareManager constructor.
-	 *
-	 * @param FederatedShareProvider $federatedShareProvider
-	 * @param Notifications $notifications
-	 * @param IUserManager $userManager
-	 * @param ActivityManager $activityManager
-	 * @param NotificationManager $notificationManager
-	 * @param AddressHandler $addressHandler
-	 * @param EventDispatcherInterface $eventDispatcher
 	 */
 	public function __construct(
 		FederatedShareProvider $federatedShareProvider,
@@ -106,8 +98,6 @@ class FedShareManager {
 	/**
 	 * Create an incoming share
 	 *
-	 * @param Address $ownerAddress
-	 * @param Address $sharedByAddress
 	 * @param string $shareWith
 	 * @param string $remoteId
 	 * @param string $name
@@ -182,7 +172,6 @@ class FedShareManager {
 	}
 
 	/**
-	 * @param IShare $share
 	 * @param string $remoteId
 	 * @param string $shareWith
 	 * @param int|null $permissions - null for OCM 1.0-proposal1
@@ -209,8 +198,6 @@ class FedShareManager {
 	/**
 	 *
 	 *
-	 * @param IShare $share
-	 *
 	 * @throws \OCP\Files\InvalidPathException
 	 * @throws \OCP\Files\NotFoundException
 	 */
@@ -232,8 +219,6 @@ class FedShareManager {
 
 	/**
 	 * Delete declined share and create a activity
-	 *
-	 * @param IShare $share
 	 *
 	 * @throws \OCP\Files\InvalidPathException
 	 * @throws \OCP\Files\NotFoundException
@@ -291,8 +276,6 @@ class FedShareManager {
 	}
 
 	/**
-	 * @param IShare $share
-	 *
 	 * @return void
 	 */
 	public function undoReshare(IShare $share) {
@@ -302,7 +285,6 @@ class FedShareManager {
 	/**
 	 * Update permissions
 	 *
-	 * @param IShare $share
 	 * @param string[] $ocmPermissions as ['read', 'write', 'share']
 	 *
 	 * @return void
@@ -314,9 +296,6 @@ class FedShareManager {
 
 	/**
 	 * Update permissions
-	 *
-	 * @param IShare $share
-	 * @param int $permissions
 	 *
 	 * @return void
 	 */
@@ -331,7 +310,6 @@ class FedShareManager {
 	/**
 	 * Check if a federated share was re-shared with another federated server.
 	 *
-	 * @param IShare $share
 	 * @return bool
 	 * @throws NotFoundException
 	 */
@@ -454,8 +432,6 @@ class FedShareManager {
 	/**
 	 * Check if we are the initiator or the owner of a re-share
 	 * and return the correct UID
-	 *
-	 * @param IShare $share
 	 *
 	 * @return string
 	 */

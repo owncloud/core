@@ -33,9 +33,6 @@ class ApplicableController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IUserManager $userManager
-	 * @param IGroupManager $groupManager
 	 */
 	public function __construct($appName, IRequest $request, IUserManager $userManager, IGroupManager $groupManager) {
 		parent::__construct($appName, $request);

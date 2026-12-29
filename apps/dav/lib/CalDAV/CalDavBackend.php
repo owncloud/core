@@ -119,10 +119,6 @@ class CalDavBackend extends AbstractBackend implements SyncSupport, Subscription
 	/**
 	 * CalDavBackend constructor.
 	 *
-	 * @param IDBConnection $db
-	 * @param Principal $principalBackend
-	 * @param GroupPrincipalBackend $groupPrincipalBackend
-	 * @param ISecureRandom $random
 	 * @param bool $legacyMode
 	 */
 	public function __construct(
@@ -529,7 +525,6 @@ class CalDavBackend extends AbstractBackend implements SyncSupport, Subscription
 	 *
 	 * @param string $principalUri
 	 * @param string $calendarUri
-	 * @param array $properties
 	 * @return int
 	 * @throws DAV\Exception
 	 */
@@ -585,7 +580,6 @@ class CalDavBackend extends AbstractBackend implements SyncSupport, Subscription
 	 * Read the PropPatch documentation for more info and examples.
 	 *
 	 * @param mixed $calendarId
-	 * @param PropPatch $propPatch
 	 * @return void
 	 */
 	public function updateCalendar($calendarId, PropPatch $propPatch) {
@@ -964,7 +958,6 @@ class CalDavBackend extends AbstractBackend implements SyncSupport, Subscription
 	 * to think of.
 	 *
 	 * @param mixed $calendarId
-	 * @param array $filters
 	 * @return array
 	 */
 	public function calendarQuery($calendarId, array $filters) {
@@ -1262,7 +1255,6 @@ class CalDavBackend extends AbstractBackend implements SyncSupport, Subscription
 	 *
 	 * @param string $principalUri
 	 * @param string $uri
-	 * @param array $properties
 	 * @return mixed
 	 * @throws Forbidden
 	 */
@@ -1317,7 +1309,6 @@ class CalDavBackend extends AbstractBackend implements SyncSupport, Subscription
 	 * Read the PropPatch documentation for more info and examples.
 	 *
 	 * @param mixed $subscriptionId
-	 * @param PropPatch $propPatch
 	 * @return void
 	 */
 	public function updateSubscription($subscriptionId, PropPatch $propPatch) {

@@ -79,8 +79,6 @@ trait CopyDirectory {
 	/**
 	 * For adapters that don't support copying folders natively
 	 *
-	 * @param $source
-	 * @param $target
 	 * @return bool
 	 */
 	protected function copyRecursive($source, $target) {

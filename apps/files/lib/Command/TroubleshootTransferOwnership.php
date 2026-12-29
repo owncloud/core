@@ -108,10 +108,7 @@ class TroubleshootTransferOwnership extends Command {
 	 * to past bug or as a result of lack of transactions in IManager->transferShare
 	 * that could cause mismatching entries when a run has been terminated.
 	 *
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @param boolean $fix
-	 * @param $scopeUid
 	 */
 	private function findInvalidShareOwner(InputInterface $input, OutputInterface $output, $fix, $scopeUid) {
 		$output->writeln([
@@ -191,8 +188,6 @@ class TroubleshootTransferOwnership extends Command {
 	 *
 	 * NOTE: this command can take long
 	 *
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @param boolean $fix
 	 * @param string|null $scopeUid if uid provided, it will check only that user
 	 */
@@ -300,7 +295,6 @@ class TroubleshootTransferOwnership extends Command {
 	/**
 	 * Note: protected is used to allow testing without using dedicated class
 	 *
-	 * @param $userId
 	 * @return mixed[]
 	 */
 	protected function getResharesForUser($userId) {
@@ -333,8 +327,6 @@ class TroubleshootTransferOwnership extends Command {
 	/**
 	 * Note: protected is used to allow testing without using dedicated class
 	 *
-	 * @param $storageType
-	 * @param $scopeUid
 	 * @return mixed[]
 	 */
 	protected function getAllInvalidShareStorages($storageType, $scopeUid) {
@@ -390,8 +382,6 @@ class TroubleshootTransferOwnership extends Command {
 	/**
 	 * Note: protected is used to allow testing without using dedicated class
 	 *
-	 * @param $shareId
-	 * @param $newUidInitiator
 	 * @return int
 	 */
 	protected function adjustShareInitiator($shareId, $newUidInitiator) {
@@ -419,9 +409,6 @@ class TroubleshootTransferOwnership extends Command {
 	/**
 	 * Note: protected is used to allow testing without using dedicated class
 	 *
-	 * @param $shareId
-	 * @param $shareType
-	 * @param $newUidOwner
 	 * @return int
 	 */
 	protected function adjustShareOwner($shareId, $shareType, $newUidOwner) {
@@ -464,8 +451,6 @@ class TroubleshootTransferOwnership extends Command {
 	/**
 	 * Note: protected is used to allow testing without using dedicated class
 	 *
-	 * @param $shareId
-	 * @param $shareType
 	 * @throws ProviderException
 	 * @throws ShareNotFound
 	 */
@@ -478,7 +463,6 @@ class TroubleshootTransferOwnership extends Command {
 	/**
 	 * Note: wrapped with protected to allow testing of the static helper methods
 	 *
-	 * @param $uid
 	 * @return \OCP\Files\Folder|null
 	 */
 	protected function getUserFolder($uid) {
@@ -494,8 +478,6 @@ class TroubleshootTransferOwnership extends Command {
 
 	/**
 	 * Note: wrapped with protected to allow testing of the static helper methods
-	 *
-	 * @param $user
 	 */
 	protected function setupFS($user) {
 		\OC_Util::setupFS($user);

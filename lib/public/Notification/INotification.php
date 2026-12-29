@@ -57,7 +57,6 @@ interface INotification {
 	public function getUser();
 
 	/**
-	 * @param \DateTime $dateTime
 	 * @return $this
 	 * @throws \InvalidArgumentException if the $dateTime is invalid
 	 * @since 9.0.0
@@ -93,7 +92,6 @@ interface INotification {
 
 	/**
 	 * @param string $subject
-	 * @param array $parameters
 	 * @return $this
 	 * @throws \InvalidArgumentException if the subject or parameters are invalid
 	 * @since 9.0.0
@@ -128,7 +126,6 @@ interface INotification {
 
 	/**
 	 * @param string $message
-	 * @param array $parameters
 	 * @return $this
 	 * @throws \InvalidArgumentException if the message or parameters are invalid
 	 * @since 9.0.0
@@ -182,7 +179,6 @@ interface INotification {
 	public function createAction();
 
 	/**
-	 * @param IAction $action
 	 * @return $this
 	 * @throws \InvalidArgumentException if the action are invalid
 	 * @since 9.0.0
@@ -196,7 +192,6 @@ interface INotification {
 	public function getActions();
 
 	/**
-	 * @param IAction $action
 	 * @return $this
 	 * @throws \InvalidArgumentException if the action are invalid
 	 * @since 9.0.0

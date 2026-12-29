@@ -31,8 +31,6 @@ class CommandLogger implements ILogger {
 
 	/**
 	 * CommandLogger constructor.
-	 *
-	 * @param OutputInterface $output
 	 */
 	public function __construct(OutputInterface $output) {
 		$this->output = $output;
@@ -42,7 +40,6 @@ class CommandLogger implements ILogger {
 	 * System is unusable.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -54,7 +51,6 @@ class CommandLogger implements ILogger {
 	 * Action must be taken immediately.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -66,7 +62,6 @@ class CommandLogger implements ILogger {
 	 * Critical conditions.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -79,7 +74,6 @@ class CommandLogger implements ILogger {
 	 * be logged and monitored.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -91,7 +85,6 @@ class CommandLogger implements ILogger {
 	 * Exceptional occurrences that are not errors.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -103,7 +96,6 @@ class CommandLogger implements ILogger {
 	 * Normal but significant events.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -115,7 +107,6 @@ class CommandLogger implements ILogger {
 	 * Interesting events.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -127,7 +118,6 @@ class CommandLogger implements ILogger {
 	 * Detailed debug information.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 * @since 7.0.0
 	 */
@@ -140,7 +130,6 @@ class CommandLogger implements ILogger {
 	 *
 	 * @param mixed $level
 	 * @param string $message
-	 * @param array $context
 	 * @return mixed
 	 * @since 7.0.0
 	 */
@@ -182,7 +171,6 @@ class CommandLogger implements ILogger {
 	 * </code>
 	 *
 	 * @param \Exception | \Throwable $exception
-	 * @param array $context
 	 * @return void
 	 * @since 8.2.0
 	 */

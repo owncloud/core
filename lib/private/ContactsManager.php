@@ -105,16 +105,10 @@ namespace OC {
 			return !empty($this->addressBooks) || !empty($this->addressBookLoaders);
 		}
 
-		/**
-		 * @param \OCP\IAddressBook $addressBook
-		 */
 		public function registerAddressBook(\OCP\IAddressBook $addressBook) {
 			$this->addressBooks[$addressBook->getKey()] = $addressBook;
 		}
 
-		/**
-		 * @param \OCP\IAddressBook $addressBook
-		 */
 		public function unregisterAddressBook(\OCP\IAddressBook $addressBook) {
 			unset($this->addressBooks[$addressBook->getKey()]);
 		}
@@ -153,8 +147,6 @@ namespace OC {
 		/**
 		 * In order to improve lazy loading a closure can be registered which will be called in case
 		 * address books are actually requested
-		 *
-		 * @param \Closure $callable
 		 */
 		public function register(\Closure $callable) {
 			$this->addressBookLoaders[] = $callable;

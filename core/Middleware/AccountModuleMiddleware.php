@@ -55,12 +55,6 @@ class AccountModuleMiddleware extends Middleware {
 	/** @var IControllerMethodReflector */
 	private $reflector;
 
-	/**
-	 * @param ILogger $logger
-	 * @param Manager $manager
-	 * @param IUserSession $session
-	 * @param IControllerMethodReflector $reflector
-	 */
 	public function __construct(
 		ILogger $logger,
 		Manager $manager,
@@ -111,7 +105,6 @@ class AccountModuleMiddleware extends Middleware {
 	/**
 	 * @param Controller $controller
 	 * @param string $methodName
-	 * @param Exception $exception
 	 * @return Http\Response
 	 * @throws Exception
 	 */

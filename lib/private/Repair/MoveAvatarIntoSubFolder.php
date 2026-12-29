@@ -68,10 +68,6 @@ class MoveAvatarIntoSubFolder implements IRepairStep {
 	 * @param IConfig $config config
 	 * @param IDBConnection $connection database connection
 	 * @param IUserManager $userManager user manager
-	 * @param IAvatarManager $avatarManager
-	 * @param IRootFolder $rootFolder
-	 * @param IL10N $l10n
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		IConfig $config,
@@ -100,9 +96,6 @@ class MoveAvatarIntoSubFolder implements IRepairStep {
 
 	/**
 	 * Move avatars outside of their homes
-	 *
-	 * @param IOutput $out
-	 * @param IUser $user
 	 */
 	private function moveAvatars(IOutput $out, IUser $user) {
 		$userId = $user->getUID();
@@ -175,9 +168,6 @@ class MoveAvatarIntoSubFolder implements IRepairStep {
 		}
 	}
 
-	/**
-	 * @param IOutput $output
-	 */
 	public function run(IOutput $output) {
 		$ocVersionFromBeforeUpdate = $this->config->getSystemValue('version', '0.0.0');
 		if (\version_compare($ocVersionFromBeforeUpdate, '10.2.0.5', '=')) {

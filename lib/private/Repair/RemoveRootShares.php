@@ -45,10 +45,6 @@ class RemoveRootShares implements IRepairStep {
 
 	/**
 	 * RemoveRootShares constructor.
-	 *
-	 * @param IDBConnection $connection
-	 * @param IUserManager $userManager
-	 * @param IRootFolder $rootFolder
 	 */
 	public function __construct(
 		IDBConnection $connection,
@@ -67,18 +63,12 @@ class RemoveRootShares implements IRepairStep {
 		return 'Remove shares of a users root folder';
 	}
 
-	/**
-	 * @param IOutput $output
-	 */
 	public function run(IOutput $output) {
 		if ($this->rootSharesExist()) {
 			$this->removeRootShares($output);
 		}
 	}
 
-	/**
-	 * @param IOutput $output
-	 */
 	private function removeRootShares(IOutput $output) {
 		$function = function (IUser $user) use ($output) {
 			$userFolder = $this->rootFolder->getUserFolder($user->getUID());

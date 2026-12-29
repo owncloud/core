@@ -313,8 +313,6 @@ class Google extends \OCP\Files\Storage\StorageAdapter {
 	 * file the user never opened in Drive. strtotime(null) returns false as
 	 * well but is deprecated since PHP 8.1 and logs an error on every stat.
 	 *
-	 * @param string|null $time
-	 *
 	 * @return int|false unix timestamp, false if the time is not set or invalid
 	 */
 	private static function toTimestamp(?string $time) {

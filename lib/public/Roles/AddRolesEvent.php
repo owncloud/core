@@ -32,7 +32,6 @@ class AddRolesEvent extends Event {
 	private $roles;
 
 	/**
-	 * @param array $role
 	 * @since 10.3
 	 */
 	public function addRole(array $role) {

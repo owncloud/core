@@ -56,9 +56,6 @@ class Migrator {
 
 	/**
 	 * @param \Doctrine\DBAL\Connection|Connection $connection
-	 * @param ISecureRandom $random
-	 * @param IConfig $config
-	 * @param EventDispatcher $dispatcher
 	 */
 	public function __construct(
 		\Doctrine\DBAL\Connection $connection,
@@ -72,16 +69,12 @@ class Migrator {
 		$this->dispatcher = $dispatcher;
 	}
 
-	/**
-	 * @param \Doctrine\DBAL\Schema\Schema $targetSchema
-	 */
 	public function migrate(Schema $targetSchema) {
 		$this->noEmit = true;
 		$this->applySchema($targetSchema);
 	}
 
 	/**
-	 * @param \Doctrine\DBAL\Schema\Schema $targetSchema
 	 * @return string
 	 */
 	public function generateChangeScript(Schema $targetSchema) {
@@ -122,8 +115,6 @@ class Migrator {
 	}
 
 	/**
-	 * @param Schema $targetSchema
-	 * @param \Doctrine\DBAL\Connection $connection
 	 * @return \Doctrine\DBAL\Schema\SchemaDiff
 	 * @throws \Doctrine\DBAL\Exception
 	 */
@@ -163,10 +154,6 @@ class Migrator {
 		return $comparator->compare($sourceSchema, $targetSchema);
 	}
 
-	/**
-	 * @param \Doctrine\DBAL\Schema\Schema $targetSchema
-	 * @param \Doctrine\DBAL\Connection $connection
-	 */
 	protected function applySchema(Schema $targetSchema, \Doctrine\DBAL\Connection $connection = null) {
 		if ($connection === null) {
 			$connection = $this->connection;
@@ -196,7 +183,6 @@ class Migrator {
 	}
 
 	/**
-	 * @param $statement
 	 * @return string
 	 */
 	protected function convertStatementToScript($statement) {

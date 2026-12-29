@@ -31,17 +31,13 @@ class ContactsManager {
 
 	/**
 	 * ContactsManager constructor.
-	 *
-	 * @param CardDavBackend $backend
 	 */
 	public function __construct(CardDavBackend $backend) {
 		$this->backend = $backend;
 	}
 
 	/**
-	 * @param IManager $cm
 	 * @param string $userId
-	 * @param IURLGenerator $urlGenerator
 	 */
 	public function setupContactsProvider(IManager $cm, $userId, IURLGenerator $urlGenerator) {
 		$addressBooks = $this->backend->getAddressBooksForUser("principals/users/$userId");
@@ -51,8 +47,6 @@ class ContactsManager {
 	}
 
 	/**
-	 * @param IManager $cm
-	 * @param $addressBooks
 	 * @param IURLGenerator $urlGenerator
 	 */
 	private function register(IManager $cm, $addressBooks, $urlGenerator) {

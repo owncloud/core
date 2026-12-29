@@ -32,7 +32,6 @@ interface IMountProviderCollection {
 	/**
 	 * Get all configured mount points for the user
 	 *
-	 * @param \OCP\IUser $user
 	 * @return \OCP\Files\Mount\IMountPoint[]
 	 * @since 8.0.0
 	 */
@@ -41,7 +40,6 @@ interface IMountProviderCollection {
 	/**
 	 * Get the configured home mount for this user
 	 *
-	 * @param \OCP\IUser $user
 	 * @return \OCP\Files\Mount\IMountPoint
 	 * @since 9.1.0
 	 */
@@ -50,7 +48,6 @@ interface IMountProviderCollection {
 	/**
 	 * Add a provider for mount points
 	 *
-	 * @param \OCP\Files\Config\IMountProvider $provider
 	 * @since 8.0.0
 	 */
 	public function registerProvider(IMountProvider $provider);
@@ -58,7 +55,6 @@ interface IMountProviderCollection {
 	/**
 	 * Add a provider for home mount points
 	 *
-	 * @param \OCP\Files\Config\IHomeMountProvider $provider
 	 * @since 9.1.0
 	 */
 	public function registerHomeProvider(IHomeMountProvider $provider);

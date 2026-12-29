@@ -41,7 +41,6 @@ interface IServiceLoader {
 	 * The optional argument user can be used to look into apps which are only
 	 * enabled for a given user.
 	 *
-	 * @param array $xmlPath
 	 * @param IUser|null $user
 	 * @return \Generator
 	 * @since 10.0.4

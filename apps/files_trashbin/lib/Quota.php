@@ -80,7 +80,6 @@ class Quota {
 	 * Get free space for the current user
 	 * or free disk space if the current user has no quota set
 	 *
-	 * @param IUser $user
 	 * @return int
 	 */
 	protected function getFreeSpace(IUser $user) {

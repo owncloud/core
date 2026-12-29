@@ -52,8 +52,6 @@ class DeleteTest extends TestCase {
 
 	/**
 	 * @dataProvider providesJobIds
-	 * @param $jobId
-	 * @param $expectedOutput
 	 */
 	public function testCommandInput($jobId, $expectedOutput) {
 		$input = ['Job ID' => $jobId];

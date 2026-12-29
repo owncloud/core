@@ -65,7 +65,6 @@ class QuotaPlugin extends \Sabre\DAV\ServerPlugin {
 	 *
 	 * This method should set up the requires event subscriptions.
 	 *
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {

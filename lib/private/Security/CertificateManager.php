@@ -53,7 +53,6 @@ class CertificateManager implements ICertificateManager {
 	/**
 	 * @param string $uid
 	 * @param \OC\Files\View $view relative to data/
-	 * @param IConfig $config
 	 */
 	public function __construct($uid, \OC\Files\View $view, IConfig $config) {
 		$this->uid = $uid;

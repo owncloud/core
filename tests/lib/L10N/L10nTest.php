@@ -170,8 +170,6 @@ class L10nTest extends TestCase {
 
 	/**
 	 * @dataProvider firstDayData
-	 * @param $expected
-	 * @param $lang
 	 */
 	public function testFirstWeekDay($expected, $lang): void {
 		$l = new L10N($this->getFactory(), 'test', $lang, []);
@@ -187,8 +185,6 @@ class L10nTest extends TestCase {
 
 	/**
 	 * @dataProvider jsDateData
-	 * @param $expected
-	 * @param $lang
 	 */
 	public function testJSDate($expected, $lang): void {
 		$l = new L10N($this->getFactory(), 'test', $lang, []);

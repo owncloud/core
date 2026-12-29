@@ -41,7 +41,6 @@ class ShutDownManager implements IShutdownManager {
 	 * Anything which shall be processed before the cleanup routes better
 	 * uses a value smaller then LOW
 	 *
-	 * @param \Closure $callback
 	 * @param int $priority - the lower the number the higher is the priority
 	 * @return void
 	 * @since 10.0.10

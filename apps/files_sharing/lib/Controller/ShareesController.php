@@ -116,20 +116,6 @@ class ShareesController extends OCSController {
 	/** @var SharingBlacklist */
 	protected $sharingBlacklist;
 
-	/**
-	 * @param $appName
-	 * @param IRequest $request
-	 * @param IGroupManager $groupManager
-	 * @param IUserManager $userManager
-	 * @param IManager $contactsManager
-	 * @param IConfig $config
-	 * @param IUserSession $userSession
-	 * @param IURLGenerator $urlGenerator
-	 * @param ILogger $logger
-	 * @param \OCP\Share\IManager $shareManager
-	 * @param SharingBlacklist $sharingBlacklist
-	 * @param UserSearch $userSearch
-	 */
 	public function __construct(
 		$appName,
 		IRequest $request,
@@ -675,7 +661,6 @@ class ShareesController extends OCSController {
 	 *
 	 * @param string $search
 	 * @param string $itemType
-	 * @param array $shareTypes
 	 * @param int $page
 	 * @param int $perPage
 	 * @return DataResponse|array

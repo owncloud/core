@@ -64,8 +64,6 @@ class TrashExpiryManager {
 
 	/**
 	 * Expire trashbin using only retention.
-	 *
-	 * @param string $uid
 	 */
 	public function expireTrashByRetention(string $uid) {
 		// get trashbin files for this user and sort ascending by mtime
@@ -91,8 +89,6 @@ class TrashExpiryManager {
 	 * Retention expiry will be applied first, and if space used by user still
 	 * over the  quota (available space would be still negative for the user),
 	 * trashbin will be cleaned by space expiry.
-	 *
-	 * @param string $uid
 	 */
 	public function expireTrash(string $uid) {
 		$trashBinSize = Trashbin::getTrashbinSize($uid);

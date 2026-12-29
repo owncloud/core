@@ -58,8 +58,6 @@ class Plugin extends \Sabre\CardDAV\Plugin {
 	/**
 	 * Adds all CardDAV-specific properties
 	 *
-	 * @param PropFind $propFind
-	 * @param INode $node
 	 * @return void
 	 */
 	public function propFind(PropFind $propFind, INode $node) {

@@ -122,8 +122,6 @@ class LockPlugin extends ServerPlugin {
 	}
 
 	/**
-	 * @param $uri
-	 * @param LockInfo $lock
 	 * @throws Forbidden
 	 * @throws \OCP\AppFramework\Db\DoesNotExistException
 	 * @throws \OCP\AppFramework\Db\MultipleObjectsReturnedException

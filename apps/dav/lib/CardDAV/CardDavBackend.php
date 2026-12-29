@@ -75,10 +75,6 @@ class CardDavBackend implements BackendInterface, SyncSupport {
 	/**
 	 * CardDavBackend constructor.
 	 *
-	 * @param IDBConnection $db
-	 * @param Principal $principalBackend
-	 * @param GroupPrincipalBackend $groupPrincipalBackend
-	 * @param EventDispatcherInterface $dispatcher
 	 * @param bool $legacyMode
 	 */
 	public function __construct(
@@ -231,7 +227,6 @@ class CardDavBackend implements BackendInterface, SyncSupport {
 	}
 
 	/**
-	 * @param $addressBookUri
 	 * @return array|null
 	 */
 	public function getAddressBooksByUri($principal, $addressBookUri) {
@@ -273,7 +268,6 @@ class CardDavBackend implements BackendInterface, SyncSupport {
 	 * Read the PropPatch documentation for more info and examples.
 	 *
 	 * @param string $addressBookId
-	 * @param \Sabre\DAV\PropPatch $propPatch
 	 * @return void
 	 */
 	public function updateAddressBook($addressBookId, \Sabre\DAV\PropPatch $propPatch) {
@@ -314,7 +308,6 @@ class CardDavBackend implements BackendInterface, SyncSupport {
 	 *
 	 * @param string $principalUri
 	 * @param string $url Just the 'basename' of the url.
-	 * @param array $properties
 	 * @return int
 	 * @throws \BadMethodCallException
 	 * @throws BadRequest
@@ -802,7 +795,6 @@ class CardDavBackend implements BackendInterface, SyncSupport {
 	}
 
 	/**
-	 * @param IShareable $shareable
 	 * @param string[] $add
 	 * @param string[] $remove
 	 */
@@ -1072,8 +1064,6 @@ class CardDavBackend implements BackendInterface, SyncSupport {
 
 	/**
 	 * For shared address books the sharee is set in the ACL of the address book
-	 * @param $addressBookId
-	 * @param $acl
 	 * @return array
 	 */
 	public function applyShareAcl($addressBookId, $acl) {

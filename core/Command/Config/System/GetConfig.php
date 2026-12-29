@@ -32,9 +32,6 @@ class GetConfig extends Base {
 	/** * @var SystemConfig */
 	protected $systemConfig;
 
-	/**
-	 * @param SystemConfig $systemConfig
-	 */
 	public function __construct(SystemConfig $systemConfig) {
 		parent::__construct();
 		$this->systemConfig = $systemConfig;

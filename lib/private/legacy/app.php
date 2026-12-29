@@ -863,9 +863,6 @@ class OC_App {
 		];
 	}
 
-	/**
-	 * @param array $entry
-	 */
 	public static function registerLogIn(array $entry) {
 		self::$altLogin[] = $entry;
 	}
@@ -1278,8 +1275,6 @@ class OC_App {
 	}
 
 	/**
-	 * @param $currentVersion
-	 * @param $installedVersion
 	 * @return bool
 	 */
 	public static function atLeastMinorVersionLevelChanged($currentVersion, $installedVersion) {

@@ -55,8 +55,6 @@ class QueryBuilder implements IQueryBuilder {
 
 	/**
 	 * Initializes a new QueryBuilder.
-	 *
-	 * @param \OCP\IDBConnection $connection
 	 */
 	public function __construct(IDBConnection $connection) {
 		$this->connection = $connection;

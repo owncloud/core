@@ -121,7 +121,6 @@ abstract class AbstractTrashBinNode implements ITrashBinNode {
 	}
 
 	/**
-	 * @param string $targetLocation
 	 * @return bool
 	 */
 	public function restore(string $targetLocation): bool {

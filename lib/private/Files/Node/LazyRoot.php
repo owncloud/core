@@ -41,8 +41,6 @@ class LazyRoot implements IRootFolder {
 
 	/**
 	 * LazyRoot constructor.
-	 *
-	 * @param \Closure $rootFolderClosure
 	 */
 	public function __construct(\Closure $rootFolderClosure) {
 		$this->rootFolderClosure = $rootFolderClosure;
@@ -52,8 +50,6 @@ class LazyRoot implements IRootFolder {
 	 * Magic method to first get the real rootFolder and then
 	 * call $method with $args on it
 	 *
-	 * @param $method
-	 * @param $args
 	 * @return mixed
 	 */
 	public function __call($method, $args) {

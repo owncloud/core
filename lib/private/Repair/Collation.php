@@ -38,7 +38,6 @@ class Collation implements IRepairStep {
 
 	/**
 	 * @param \OCP\IConfig $config
-	 * @param IDBConnection $connection
 	 */
 	public function __construct($config, IDBConnection $connection) {
 		$this->connection = $connection;
@@ -51,8 +50,6 @@ class Collation implements IRepairStep {
 
 	/**
 	 * Fix mime types
-	 *
-	 * @param IOutput $output
 	 */
 	public function run(IOutput $output) {
 		if (!$this->connection->getDatabasePlatform() instanceof MySQLPlatform) {
@@ -74,7 +71,6 @@ class Collation implements IRepairStep {
 	}
 
 	/**
-	 * @param IDBConnection $connection
 	 * @return string[]
 	 */
 	protected function getAllNonUTF8BinTables(IDBConnection $connection) {

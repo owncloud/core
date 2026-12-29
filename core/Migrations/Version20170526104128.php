@@ -48,7 +48,6 @@ class Version20170526104128 implements ISchemaMigration {
 	}
 
 	/**
-	 * @param $longTerm
 	 * @return string the shortened string ready for the new db column
 	 */
 	public function trimTerm($longTerm) {

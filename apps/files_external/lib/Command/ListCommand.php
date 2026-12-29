@@ -131,8 +131,6 @@ class ListCommand extends Base {
 	/**
 	 * @param $userId $userId
 	 * @param IStorageConfig[] $mounts
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 */
 	public function listMounts($userId, array $mounts, InputInterface $input, OutputInterface $output) {
 		$outputType = $input->getOption('output');

@@ -28,8 +28,6 @@ interface ISimpleMigration {
 	/**
 	 * Do what ever you need to do as a migration step
 	 *
-	 * @param IOutput $out
-	 *
 	 * @since 10.0
 	 */
 	public function run(IOutput $out);

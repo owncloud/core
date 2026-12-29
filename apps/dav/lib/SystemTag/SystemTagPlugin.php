@@ -77,8 +77,6 @@ class SystemTagPlugin extends \Sabre\DAV\ServerPlugin {
 
 	/**
 	 * @param ISystemTagManager $tagManager tag manager
-	 * @param IGroupManager $groupManager
-	 * @param IUserSession $userSession
 	 */
 	public function __construct(
 		ISystemTagManager $tagManager,
@@ -98,7 +96,6 @@ class SystemTagPlugin extends \Sabre\DAV\ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {
@@ -219,9 +216,6 @@ class SystemTagPlugin extends \Sabre\DAV\ServerPlugin {
 
 	/**
 	 * Retrieves system tag properties
-	 *
-	 * @param PropFind $propFind
-	 * @param \Sabre\DAV\INode $node
 	 */
 	public function handleGetProperties(
 		PropFind $propFind,
@@ -285,7 +279,6 @@ class SystemTagPlugin extends \Sabre\DAV\ServerPlugin {
 	 * Updates tag attributes
 	 *
 	 * @param string $path
-	 * @param PropPatch $propPatch
 	 *
 	 * @return void
 	 */

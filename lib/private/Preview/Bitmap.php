@@ -97,8 +97,6 @@ abstract class Bitmap implements IProvider2 {
 	 *    * It's possible to Gamma-correct an image via gammaImage()
 	 *
 	 * @param resource $stream the handle of the file to convert
-	 * @param int $maxX
-	 * @param int $maxY
 	 * @param string $mimeType the file's own detected mime type, used to pin the
 	 *   Imagick coder so it cannot be redirected by the file's actual content
 	 *

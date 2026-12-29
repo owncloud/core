@@ -70,8 +70,6 @@ class ConnectionFactory {
 
 	/**
 	 * ConnectionFactory constructor.
-	 *
-	 * @param SystemConfig $systemConfig
 	 */
 	public function __construct(SystemConfig $systemConfig) {
 		$this->config = $systemConfig;

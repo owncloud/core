@@ -51,12 +51,6 @@ class EncryptAll extends Command {
 	/** @var  bool */
 	protected $wasSingleUserModeEnabled;
 
-	/**
-	 * @param IManager $encryptionManager
-	 * @param IAppManager $appManager
-	 * @param IConfig $config
-	 * @param QuestionHelper $questionHelper
-	 */
 	public function __construct(
 		IManager $encryptionManager,
 		IAppManager $appManager,

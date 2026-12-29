@@ -50,7 +50,6 @@ class ChildController extends Controller {
 	}
 
 	/**
-	 * @param $in
 	 * @return DataResponse
 	 */
 	public function customDataResponse($in) {

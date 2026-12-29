@@ -59,10 +59,6 @@ class Upgrade extends Command {
 	/** @var ICacheFactory */
 	private $cacheFactory;
 
-	/**
-	 * @param IConfig $config
-	 * @param ILogger $logger
-	 */
 	public function __construct(IConfig $config, ILogger $logger, ICacheFactory $cacheFactory) {
 		parent::__construct();
 		$this->config = $config;

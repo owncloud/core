@@ -30,9 +30,6 @@ class ShowKeyStorageRoot extends Command {
 	/** @var Util  */
 	protected $util;
 
-	/**
-	 * @param Util $util
-	 */
 	public function __construct(Util $util) {
 		parent::__construct();
 		$this->util = $util;

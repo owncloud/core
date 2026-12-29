@@ -32,7 +32,6 @@ use OCP\Files\Storage\IStorage;
  */
 class FolderTest extends NodeTest {
 	/**
-	 * @param $path
 	 * @param IStorage|\PHPUnit\Framework\MockObject\MockObject|null $storage
 	 * @return Folder
 	 */

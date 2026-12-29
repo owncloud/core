@@ -129,7 +129,6 @@ interface ICommentsManager {
 	 *
 	 * @param string $objectType string the object type: Example 'files'
 	 * @param int[] $objectIds NodeIDs that may be returned: Example { 44, 36, 50, 60 }[4]
-	 * @param IUser $user
 	 * @return int[] $unreadCountsForNodes hash table: Example { 44 => 2, 36 => 1 }[2]
 	 * @since 10.0.0
 	 */
@@ -182,7 +181,6 @@ interface ICommentsManager {
 	 * Throws NotFoundException when a comment that is to be updated does not
 	 * exist anymore at this point of time.
 	 *
-	 * @param IComment $comment
 	 * @return bool
 	 * @throws NotFoundException
 	 * @since 9.0.0
@@ -219,8 +217,6 @@ interface ICommentsManager {
 	 *
 	 * @param string $objectType
 	 * @param string $objectId
-	 * @param \DateTime $dateTime
-	 * @param \OCP\IUser $user
 	 * @since 9.0.0
 	 */
 	public function setReadMark($objectType, $objectId, \DateTime $dateTime, \OCP\IUser $user);
@@ -232,7 +228,6 @@ interface ICommentsManager {
 	 *
 	 * @param string $objectType
 	 * @param string $objectId
-	 * @param \OCP\IUser $user
 	 * @return \DateTime|null
 	 * @since 9.0.0
 	 */
@@ -241,7 +236,6 @@ interface ICommentsManager {
 	/**
 	 * deletes the read markers for the specified user
 	 *
-	 * @param \OCP\IUser $user
 	 * @return bool
 	 * @since 9.0.0
 	 */

@@ -37,9 +37,6 @@ class SetConfig extends Base {
 	/** * @var SystemConfig */
 	protected $systemConfig;
 
-	/**
-	 * @param SystemConfig $systemConfig
-	 */
 	public function __construct(SystemConfig $systemConfig) {
 		parent::__construct();
 		$this->systemConfig = $systemConfig;
@@ -208,7 +205,6 @@ class SetConfig extends Base {
 	}
 
 	/**
-	 * @param array $configNames
 	 * @param mixed $existingValues
 	 * @param mixed $value
 	 * @param bool $updateOnly

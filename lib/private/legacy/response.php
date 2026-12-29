@@ -273,7 +273,6 @@ class OC_Response {
 	 *
 	 * @param string $userId
 	 * @param string $domain
-	 * @param \OCP\IConfig $config
 	 * @param array $headers
 	 *
 	 * Format of $headers:
@@ -379,7 +378,6 @@ class OC_Response {
 	 * These are the headers the browser is allowed to ask for in a CORS request.
 	 * @see https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Headers
 	 *
-	 * @param \OCP\IConfig $config
 	 * @return array|mixed
 	 */
 	private static function getAllowedCorsHeaders(\OCP\IConfig $config = null) {

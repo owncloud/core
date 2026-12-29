@@ -39,10 +39,6 @@ class SessionMiddleware extends Middleware {
 	/** @var ISession */
 	private $session;
 
-	/**
-	 * @param IRequest $request
-	 * @param ControllerMethodReflector $reflector
-	 */
 	public function __construct(
 		IRequest $request,
 		ControllerMethodReflector $reflector,
@@ -67,7 +63,6 @@ class SessionMiddleware extends Middleware {
 	/**
 	 * @param \OCP\AppFramework\Controller $controller
 	 * @param string $methodName
-	 * @param Response $response
 	 * @return Response
 	 */
 	public function afterController($controller, $methodName, Response $response) {

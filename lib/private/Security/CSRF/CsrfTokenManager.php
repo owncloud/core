@@ -34,10 +34,6 @@ class CsrfTokenManager {
 	/** @var SessionStorage */
 	private $sessionStorage;
 
-	/**
-	 * @param CsrfTokenGenerator $tokenGenerator
-	 * @param SessionStorage $storageInterface
-	 */
 	public function __construct(
 		CsrfTokenGenerator $tokenGenerator,
 		SessionStorage $storageInterface
@@ -83,7 +79,6 @@ class CsrfTokenManager {
 	/**
 	 * Verifies whether the provided token is valid.
 	 *
-	 * @param CsrfToken $token
 	 * @return bool
 	 */
 	public function isTokenValid(CsrfToken $token) {

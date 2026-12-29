@@ -41,9 +41,6 @@ class CleanProperties extends TimedJob {
 
 	/**
 	 * CleanProperties constructor.
-	 *
-	 * @param IDBConnection $connection
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		IDBConnection $connection,

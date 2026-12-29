@@ -38,11 +38,6 @@ class Manager {
 	/** @var IServiceLoader */
 	private $loader;
 
-	/**
-	 * @param IConfig $config
-	 * @param ILogger $logger
-	 * @param IServiceLoader $loader
-	 */
 	public function __construct(IConfig $config, ILogger $logger, IServiceLoader $loader) {
 		$this->config = $config;
 		$this->logger = $logger;
@@ -53,7 +48,6 @@ class Manager {
 	 * Get the list of account modules for the given user
 	 * Limited to auth-modules that are enabled for this user
 	 *
-	 * @param IUser $user
 	 * @return IAccountModule[]
 	 */
 	public function getAccountModules(IUser $user) {
@@ -90,7 +84,6 @@ class Manager {
 	}
 
 	/**
-	 * @param IUser $user
 	 * @throws AccountCheckException
 	 */
 	public function check(IUser $user) {

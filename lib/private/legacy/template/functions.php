@@ -150,7 +150,6 @@ function link_to($app, $file, $args = []) {
 }
 
 /**
- * @param $key
  * @return string url to the online documentation
  */
 function link_to_docs($key) {

@@ -154,7 +154,6 @@ class AccountLockout {
 	}
 
 	/**
-	 * @param IL10N $l
 	 * @param int $remaining seconds
 	 * @return string
 	 */

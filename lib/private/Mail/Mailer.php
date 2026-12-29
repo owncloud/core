@@ -155,7 +155,6 @@ class Mailer implements IMailer {
 	 *
 	 * FIXME: Remove this once SwiftMailer supports IDN
 	 *
-	 * @param string $email
 	 * @return string Converted mail address if `idn_to_ascii` exists
 	 */
 	protected function convertEmail(string $email): string {

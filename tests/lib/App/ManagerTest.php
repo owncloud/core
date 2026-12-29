@@ -234,8 +234,6 @@ class ManagerTest extends TestCase {
 
 	/**
 	 * @dataProvider dataEnableAppForGroupsAllowedTypes
-	 *
-	 * @param array $appInfo
 	 */
 	public function testEnableAppForGroupsAllowedTypes(array $appInfo) {
 		$groups = [

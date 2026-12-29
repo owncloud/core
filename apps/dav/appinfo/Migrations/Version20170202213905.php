@@ -45,7 +45,6 @@ class Version20170202213905 implements ISqlMigration {
 	}
 
 	/**
-	 * @param IDBConnection $connection
 	 * @return array
 	 */
 	public function sql(IDBConnection $connection) {
@@ -99,8 +98,6 @@ class Version20170202213905 implements ISqlMigration {
 	}
 
 	/**
-	 * @param IQueryBuilder $qb
-	 * @param $entry
 	 * @return string|null
 	 */
 	private function getRepairEntrySql(IQueryBuilder $qb, $entry) {
@@ -120,7 +117,6 @@ class Version20170202213905 implements ISqlMigration {
 	}
 
 	/**
-	 * @param IQueryBuilder $qb
 	 * @param int $fileId
 	 * @param string $userId
 	 * @param string $propertyPath

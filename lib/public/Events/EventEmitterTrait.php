@@ -36,7 +36,6 @@ trait EventEmitterTrait {
 	 * The function with accepts functions which needs before and/or after
 	 * events to be triggered using Symfony dispatcher
 	 *
-	 * @param \Closure $fn
 	 * @param $arguments
 	 * @param $class
 	 * @param $eventName

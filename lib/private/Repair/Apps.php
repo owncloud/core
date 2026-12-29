@@ -60,11 +60,6 @@ class Apps implements IRepairStep {
 
 	/**
 	 * Apps constructor.
-	 *
-	 * @param IAppManager $appManager
-	 * @param EventDispatcherInterface $eventDispatcher
-	 * @param IConfig $config
-	 * @param \OC_Defaults $defaults
 	 */
 	public function __construct(IAppManager $appManager, EventDispatcherInterface $eventDispatcher, IConfig $config, \OC_Defaults $defaults, $forceMajorUpgrade = false) {
 		$this->appManager = $appManager;
@@ -129,7 +124,6 @@ class Apps implements IRepairStep {
 	}
 
 	/**
-	 * @param IOutput $output
 	 * @throws RepairException
 	 */
 	public function run(IOutput $output) {
@@ -229,7 +223,6 @@ class Apps implements IRepairStep {
 	 * Upgrade appList from market
 	 * Return an array of apps that were not upgraded successfully
 	 *
-	 * @param IOutput $output
 	 * @param string[] $appList
 	 * @param string $event
 	 * @return array
@@ -387,8 +380,6 @@ class Apps implements IRepairStep {
 	 * it is intentionally duplicates 20170213215145 and a part of 20170101215145
 	 * to allow seamless market app installation
 	 *
-	 * @param Schema $schema
-	 * @param array $options
 	 * @throws \Doctrine\DBAL\Schema\SchemaException
 	 */
 	private function changeSchema(Schema $schema, array $options) {

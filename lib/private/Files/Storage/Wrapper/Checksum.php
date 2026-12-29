@@ -86,8 +86,6 @@ class Checksum extends Wrapper {
 	}
 
 	/**
-	 * @param $mode
-	 * @param $path
 	 * @return int
 	 */
 	private function getChecksumRequirement($path, $mode) {
@@ -119,7 +117,6 @@ class Checksum extends Wrapper {
 	}
 
 	/**
-	 * @param $mode
 	 * @return bool
 	 */
 	private function isReadWriteStream($mode) {
@@ -146,7 +143,6 @@ class Checksum extends Wrapper {
 	}
 
 	/**
-	 * @param $path
 	 * @return string Format like "SHA1:abc MD5:def ADLER32:ghi"
 	 */
 	private static function getChecksumsInDbFormat($path) {

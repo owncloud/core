@@ -171,12 +171,9 @@ class RoutingTest extends \Test\TestCase {
 	}
 
 	/**
-	 * @param DIContainer $container
 	 * @param string $verb
 	 * @param string $controllerName
 	 * @param string $actionName
-	 * @param array $requirements
-	 * @param array $defaults
 	 * @return \PHPUnit\Framework\MockObject\MockObject
 	 */
 	private function mockRoute(

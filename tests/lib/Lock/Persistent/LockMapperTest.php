@@ -298,8 +298,6 @@ class LockMapperTest extends TestCase {
 	}
 
 	/**
-	 * @param $expectedMessage
-	 * @param $entity
 	 * @dataProvider providesInvalidEntities
 	 */
 	public function testInsertOrUpdateOfInvalid($expectedMessage, $entity, $method) {
@@ -309,7 +307,6 @@ class LockMapperTest extends TestCase {
 	}
 
 	/**
-	 * @param Lock $expected
 	 * @param Lock $actual
 	 */
 	private function assertLock(Lock $expected, $actual) {

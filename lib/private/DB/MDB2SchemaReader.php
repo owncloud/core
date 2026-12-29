@@ -39,10 +39,6 @@ class MDB2SchemaReader {
 	/** @var \Doctrine\DBAL\Platforms\AbstractPlatform $platform */
 	protected $platform;
 
-	/**
-	 * @param \OCP\IConfig $config
-	 * @param \Doctrine\DBAL\Platforms\AbstractPlatform $platform
-	 */
 	public function __construct(IConfig $config, AbstractPlatform $platform) {
 		$this->platform = $platform;
 		$this->DBTABLEPREFIX = $config->getSystemValue('dbtableprefix', 'oc_');
@@ -50,7 +46,6 @@ class MDB2SchemaReader {
 
 	/**
 	 * @param string $file
-	 * @param Schema $schema
 	 * @return Schema
 	 */
 	public function loadSchemaFromFile($file, Schema $schema) {

@@ -159,7 +159,6 @@ class MiscCustomPropertiesBackend extends AbstractCustomPropertiesBackend {
 	/**
 	 * Bulk load properties for children
 	 *
-	 * @param INode $node
 	 * @param array $requestedProperties requested properties
 	 *
 	 * @return void

@@ -77,7 +77,6 @@ abstract class Node implements \Sabre\DAV\INode {
 	 *
 	 * @param \OC\Files\View $view
 	 * @param \OCP\Files\FileInfo $info
-	 * @param IManager $shareManager
 	 */
 	public function __construct($view, $info, IManager $shareManager = null) {
 		$this->fileView = $view;

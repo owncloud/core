@@ -30,7 +30,6 @@ namespace OCP\Files\External\Service;
 interface IUserStoragesService extends IStoragesService {
 	/**
 	 * Deletes the storages mounted to a user
-	 * @param \OCP\IUser $user
 	 * @return bool
 	 * @since 10.0.10
 	 */

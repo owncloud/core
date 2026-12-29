@@ -35,17 +35,11 @@ class SetupController {
 	/** @var string */
 	private $autoConfigFile;
 
-	/**
-	 * @param Setup $setupHelper
-	 */
 	public function __construct(Setup $setupHelper) {
 		$this->autoConfigFile = \OC::$SERVERROOT.'/config/autoconfig.php';
 		$this->setupHelper = $setupHelper;
 	}
 
-	/**
-	 * @param $post
-	 */
 	public function run($post) {
 		// Check for autosetup:
 		$post = $this->loadAutoConfig($post);

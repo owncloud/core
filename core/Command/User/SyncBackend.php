@@ -50,12 +50,6 @@ class SyncBackend extends Command {
 	private IUserManager $userManager;
 	private ILogger $logger;
 
-	/**
-	 * @param AccountMapper $accountMapper
-	 * @param IConfig $config
-	 * @param IUserManager $userManager
-	 * @param ILogger $logger
-	 */
 	public function __construct(
 		AccountMapper $accountMapper,
 		IConfig $config,
@@ -121,8 +115,6 @@ class SyncBackend extends Command {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @return int
 	 * @throws NotPermittedActionException
 	 */
@@ -187,10 +179,6 @@ class SyncBackend extends Command {
 	 * Sync multiple users. Returns true if all users
 	 * were successfully synced, and returns false if at least 1 user had error
 	 *
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
-	 * @param SyncService $syncService
-	 * @param UserInterface $backend
 	 * @param string $missingAccountsAction
 	 * @return bool
 	 * @throws NotPermittedActionException
@@ -264,10 +252,6 @@ class SyncBackend extends Command {
 	 * Sync single user. Returns true if user
 	 * was successfully synced, and returns false if there was an error
 	 *
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
-	 * @param SyncService $syncService
-	 * @param UserInterface $backend
 	 * @param string $uid
 	 * @param string $missingAccountsAction
 	 * @return bool
@@ -329,7 +313,6 @@ class SyncBackend extends Command {
 		return true;
 	}
 	/**
-	 * @param $backend
 	 * @return null|UserInterface
 	 */
 	private function getBackend($backend): ?UserInterface {
@@ -373,10 +356,6 @@ class SyncBackend extends Command {
 	}
 
 	/**
-	 * @param array $removedUsers
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
-	 * @param $missingAccountsAction
 	 * @throws NotPermittedActionException
 	 */
 	private function handleRemovedUsers(array $removedUsers, InputInterface $input, OutputInterface $output, $missingAccountsAction): void {
@@ -463,7 +442,6 @@ class SyncBackend extends Command {
 	 * Re-enable disabled accounts
 	 *
 	 * @param array $reappearedUsers map of user ids to account objects
-	 * @param OutputInterface $output
 	 * @throws NotPermittedActionException
 	 */
 	private function reEnableUsers(array $reappearedUsers, OutputInterface $output): void {

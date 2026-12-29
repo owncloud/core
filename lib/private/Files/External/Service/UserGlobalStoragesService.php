@@ -41,13 +41,6 @@ class UserGlobalStoragesService extends GlobalStoragesService implements IUserGl
 	/** @var IGroupManager */
 	protected $groupManager;
 
-	/**
-	 * @param IStoragesBackendService $backendService
-	 * @param DBConfigService $dbConfig
-	 * @param IUserSession $userSession
-	 * @param IGroupManager $groupManager
-	 * @param IUserMountCache $userMountCache
-	 */
 	public function __construct(
 		IStoragesBackendService $backendService,
 		DBConfigService $dbConfig,
@@ -141,7 +134,6 @@ class UserGlobalStoragesService extends GlobalStoragesService implements IUserGl
 	 * Get a priority 'type', where a bigger number means higher priority
 	 * user applicable > group applicable > 'all'
 	 *
-	 * @param IStorageConfig $storage
 	 * @return int
 	 */
 	protected function getPriorityType(IStorageConfig $storage) {

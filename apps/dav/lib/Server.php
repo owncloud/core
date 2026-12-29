@@ -87,7 +87,6 @@ class Server {
 	/**
 	 * Server constructor.
 	 *
-	 * @param IRequest $request
 	 * @param string $baseUri
 	 * @throws QueryException
 	 * @throws Exception

@@ -31,9 +31,6 @@ class SyncFederationAddressBooks extends Command {
 	/** @var \OCA\Federation\SyncFederationAddressBooks */
 	private $syncService;
 
-	/**
-	 * @param \OCA\Federation\SyncFederationAddressBooks $syncService
-	 */
 	public function __construct(\OCA\Federation\SyncFederationAddressBooks $syncService) {
 		parent::__construct();
 
@@ -47,8 +44,6 @@ class SyncFederationAddressBooks extends Command {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @return int
 	 */
 	protected function execute(InputInterface $input, OutputInterface $output): int {

@@ -782,7 +782,6 @@ class RepairMismatchFileCachePathTest extends TestCase {
 
 	/**
 	 * @dataProvider provideVersions
-	 * @param $version
 	 */
 	public function testVersions($version) {
 		$this->config->expects($this->any())

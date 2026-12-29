@@ -43,7 +43,6 @@ class ProviderFactory implements IProviderFactory {
 
 	/**
 	 * IProviderFactory constructor.
-	 * @param IServerContainer $serverContainer
 	 */
 	public function __construct(IServerContainer $serverContainer) {
 		$this->serverContainer = $serverContainer;

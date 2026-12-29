@@ -218,7 +218,6 @@ class Preview {
 	/**
 	 * Sets the path of the file you want a preview of
 	 *
-	 * @param Node $file
 	 * @param string $versionId
 	 *
 	 * @return Preview
@@ -1083,7 +1082,6 @@ class Preview {
 	}
 
 	/**
-	 * @param File $file
 	 * @return bool
 	 * @throws \OCP\Files\InvalidPathException
 	 * @throws \OCP\Files\NotFoundException

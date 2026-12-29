@@ -28,9 +28,6 @@ class UpdateChecker {
 	/** @var VersionCheck */
 	private $updater;
 
-	/**
-	 * @param VersionCheck $updater
-	 */
 	public function __construct(VersionCheck $updater) {
 		$this->updater = $updater;
 	}
@@ -55,9 +52,6 @@ class UpdateChecker {
 		return [];
 	}
 
-	/**
-	 * @param array $data
-	 */
 	public function getJavaScript(array $data) {
 		$data['array']['oc_updateState'] =  \json_encode([
 			'updateAvailable' => true,

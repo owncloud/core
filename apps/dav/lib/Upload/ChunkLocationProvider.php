@@ -45,8 +45,6 @@ class ChunkLocationProvider implements IMountProvider {
 
 	/**
 	 * ChunkLocationProvider constructor.
-	 *
-	 * @param IConfig $config
 	 */
 	public function __construct(IConfig $config) {
 		$this->config = $config;
@@ -55,8 +53,6 @@ class ChunkLocationProvider implements IMountProvider {
 	/**
 	 * Get the cache mount for a user
 	 *
-	 * @param IUser $user
-	 * @param IStorageFactory $loader
 	 * @return \OCP\Files\Mount\IMountPoint[]
 	 */
 	public function getMountsForUser(IUser $user, IStorageFactory $loader) {

@@ -51,9 +51,6 @@ abstract class ResourceLocator {
 	protected $logger;
 
 	/**
-	 * @param ITheme $theme
-	 * @param IAppManager $appManager
-	 * @param ILogger $logger
 	 * @param array $core_map
 	 */
 	public function __construct(ITheme $theme, IAppManager $appManager, ILogger $logger, $core_map) {

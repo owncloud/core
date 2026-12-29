@@ -379,7 +379,6 @@ class OC_Util {
 	 * copies the skeleton to the users /files
 	 *
 	 * @param String $userId
-	 * @param \OCP\Files\Folder $userDirectory
 	 * @throws \OC\HintException
 	 */
 	public static function copySkeleton($userId, \OCP\Files\Folder $userDirectory) {
@@ -410,7 +409,6 @@ class OC_Util {
 	 * copies a directory recursively by using streams
 	 *
 	 * @param string $source
-	 * @param \OCP\Files\Folder $target
 	 * @return void
 	 * @throws NoReadAccessException
 	 */
@@ -714,7 +712,6 @@ class OC_Util {
 	/**
 	 * check if the current server configuration is suitable for ownCloud
 	 *
-	 * @param \OCP\IConfig $config
 	 * @return array arrays with error messages and hints
 	 */
 	public static function checkServer(\OCP\IConfig $config) {
@@ -1542,7 +1539,6 @@ class OC_Util {
 	 * either when the core version is higher or any app requires
 	 * an upgrade.
 	 *
-	 * @param \OCP\IConfig $config
 	 * @return bool whether the core or any app needs an upgrade
 	 * @throws \OC\HintException When the upgrade from the given version is not allowed
 	 */

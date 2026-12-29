@@ -58,9 +58,6 @@ class Loader implements IMimeTypeLoader {
 	/** @var array [mimetype => id] */
 	protected $mimetypeIds;
 
-	/**
-	 * @param IDBConnection $dbConnection
-	 */
 	public function __construct(IDBConnection $dbConnection, ICacheFactory $cacheFactory) {
 		$this->dbConnection = $dbConnection;
 		$this->memcache = LocalCacheFactory::create($cacheFactory, 'mimetypes');

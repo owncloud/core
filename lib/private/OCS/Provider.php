@@ -28,8 +28,6 @@ class Provider extends \OCP\AppFramework\Controller {
 
 	/**
 	 * @param string $appName
-	 * @param \OCP\IRequest $request
-	 * @param \OCP\App\IAppManager $appManager
 	 */
 	public function __construct(
 		$appName,

@@ -563,10 +563,6 @@ class SystemTagManagerTest extends TestCase {
 	}
 
 	/**
-	 * @param $userGroups
-	 * @param $isAdmin
-	 * @param $tagGroups
-	 * @param $expectedResult
 	 * @dataProvider provideCanUserUseStaticTagInGroup
 	 */
 	public function testCanUserUseStaticTagInGroup($userGroups, $isAdmin, $tagGroups, $expectedResult) {

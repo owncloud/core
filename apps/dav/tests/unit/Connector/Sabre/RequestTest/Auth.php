@@ -73,8 +73,6 @@ class Auth implements BackendInterface {
 	 *
 	 * principals/users/[username]
 	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return array
 	 */
 	public function check(RequestInterface $request, ResponseInterface $response) {
@@ -108,8 +106,6 @@ class Auth implements BackendInterface {
 	 * append your own WWW-Authenticate header instead of overwriting the
 	 * existing one.
 	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return void
 	 */
 	public function challenge(RequestInterface $request, ResponseInterface $response) {

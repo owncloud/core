@@ -140,7 +140,6 @@ namespace OCP {
 		}
 
 		/**
-		 * @param \OCP\IAddressBook $address_book
 		 * @deprecated 8.1.0 use registerAddressBook() of \OCP\Contacts\IManager - \OC::$server->getContactsManager();
 		 * @since 5.0.0
 		 */
@@ -150,7 +149,6 @@ namespace OCP {
 		}
 
 		/**
-		 * @param \OCP\IAddressBook $address_book
 		 * @deprecated 8.1.0 use unregisterAddressBook() of \OCP\Contacts\IManager - \OC::$server->getContactsManager();
 		 * @since 5.0.0
 		 */

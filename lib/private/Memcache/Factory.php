@@ -62,7 +62,6 @@ class Factory implements ICacheFactory {
 
 	/**
 	 * @param string $globalPrefix
-	 * @param ILogger $logger
 	 * @param string|null $localCacheClass
 	 * @param string|null $distributedCacheClass
 	 * @param string|null $lockingCacheClass

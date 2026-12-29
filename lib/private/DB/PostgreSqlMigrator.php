@@ -25,8 +25,6 @@ use Doctrine\DBAL\Schema\Schema;
 
 class PostgreSqlMigrator extends Migrator {
 	/**
-	 * @param Schema $targetSchema
-	 * @param \Doctrine\DBAL\Connection $connection
 	 * @return \Doctrine\DBAL\Schema\SchemaDiff
 	 */
 	protected function getDiff(Schema $targetSchema, \Doctrine\DBAL\Connection $connection) {

@@ -42,9 +42,6 @@ class Execute extends Command {
 	/** @var ITimeFactory */
 	protected $timeFactory;
 
-	/**
-	 * @param IJobList $jobList
-	 */
 	public function __construct(IJobList $jobList, ITimeFactory $timeFactory) {
 		parent::__construct();
 		$this->jobList = $jobList;
@@ -60,10 +57,6 @@ class Execute extends Command {
 			->addOption('accept-warning', null, InputOption::VALUE_NONE, 'No warning about the usage of this command will be displayed');
 	}
 
-	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
-	 */
 	protected function execute(InputInterface $input, OutputInterface $output): int {
 		if (!$input->getOption('accept-warning')) {
 			$helper = new QuestionHelper();

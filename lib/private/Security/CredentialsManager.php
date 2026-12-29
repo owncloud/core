@@ -39,10 +39,6 @@ class CredentialsManager implements ICredentialsManager {
 	/** @var IDBConnection */
 	protected $dbConnection;
 
-	/**
-	 * @param ICrypto $crypto
-	 * @param IDBConnection $dbConnection
-	 */
 	public function __construct(ICrypto $crypto, IDBConnection $dbConnection) {
 		$this->crypto = $crypto;
 		$this->dbConnection = $dbConnection;

@@ -49,12 +49,6 @@ class Profile implements ISettings {
 
 	/**
 	 * Profile constructor.
-	 *
-	 * @param IConfig $config
-	 * @param IGroupManager $groupManager
-	 * @param IUserSession $userSession
-	 * @param IFactory $lfactory
-	 * @param LocaleHelper $localeHelper
 	 */
 	public function __construct(
 		IConfig $config,

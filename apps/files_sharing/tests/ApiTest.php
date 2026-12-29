@@ -90,7 +90,6 @@ class ApiTest extends TestCase {
 	}
 
 	/**
-	 * @param array $data
 	 * @return \OCP\IRequest
 	 */
 	private function createRequest(array $data) {

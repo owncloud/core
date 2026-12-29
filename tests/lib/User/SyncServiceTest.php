@@ -496,10 +496,6 @@ class SyncServiceTest extends TestCase {
 
 	/**
 	 * @dataProvider providesSyncQuota
-	 * @param $backendProvidesQuota
-	 * @param $backendQuota
-	 * @param $preferencesQuota
-	 * @param $expectedQuota
 	 */
 	public function testSyncQuota($backendProvidesQuota, $backendQuota, $preferencesQuota, $expectedQuota) {
 		/** @var UserInterface | \PHPUnit\Framework\MockObject\MockObject $backend */

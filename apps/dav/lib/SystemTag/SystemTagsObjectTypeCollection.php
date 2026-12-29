@@ -70,11 +70,6 @@ class SystemTagsObjectTypeCollection implements ICollection {
 	 * Constructor
 	 *
 	 * @param string $objectType object type
-	 * @param ISystemTagManager $tagManager
-	 * @param ISystemTagObjectMapper $tagMapper
-	 * @param IUserSession $userSession
-	 * @param IGroupManager $groupManager
-	 * @param IRootFolder $fileRoot
 	 */
 	public function __construct(
 		$objectType,

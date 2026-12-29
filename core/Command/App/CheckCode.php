@@ -191,7 +191,6 @@ class CheckCode extends Command {
 
 	/**
 	 * @param string $appId
-	 * @param $output
 	 */
 	private function analyseUpdateFile($appId, OutputInterface $output) {
 		$appPath = $this->appManager->getAppPath($appId);

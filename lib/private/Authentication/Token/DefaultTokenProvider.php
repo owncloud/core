@@ -47,13 +47,6 @@ class DefaultTokenProvider implements IProvider {
 	/** @var ITimeFactory $time */
 	private $time;
 
-	/**
-	 * @param DefaultTokenMapper $mapper
-	 * @param ICrypto $crypto
-	 * @param IConfig $config
-	 * @param ILogger $logger
-	 * @param ITimeFactory $time
-	 */
 	public function __construct(DefaultTokenMapper $mapper, ICrypto $crypto, IConfig $config, ILogger $logger, ITimeFactory $time) {
 		$this->mapper = $mapper;
 		$this->crypto = $crypto;
@@ -105,8 +98,6 @@ class DefaultTokenProvider implements IProvider {
 
 	/**
 	 * Save the updated token
-	 *
-	 * @param IToken $token
 	 */
 	public function updateToken(IToken $token) {
 		if (!($token instanceof DefaultToken)) {
@@ -119,7 +110,6 @@ class DefaultTokenProvider implements IProvider {
 	 * Update token activity timestamp
 	 *
 	 * @throws InvalidTokenException
-	 * @param IToken $token
 	 */
 	public function updateTokenActivity(IToken $token) {
 		if (!($token instanceof DefaultToken)) {
@@ -144,7 +134,6 @@ class DefaultTokenProvider implements IProvider {
 	 * The provider may limit the number of result rows in case of an abuse
 	 * where a high number of (session) tokens is generated
 	 *
-	 * @param IUser $user
 	 * @return IToken[]
 	 */
 	public function getTokenByUser(IUser $user) {
@@ -167,7 +156,6 @@ class DefaultTokenProvider implements IProvider {
 	}
 
 	/**
-	 * @param IToken $savedToken
 	 * @param string $tokenId session token
 	 * @throws InvalidTokenException
 	 * @throws PasswordlessTokenException
@@ -184,7 +172,6 @@ class DefaultTokenProvider implements IProvider {
 	/**
 	 * Encrypt and set the password of the given token
 	 *
-	 * @param IToken $token
 	 * @param string $tokenId
 	 * @param string $password
 	 * @throws InvalidTokenException
@@ -214,7 +201,6 @@ class DefaultTokenProvider implements IProvider {
 	/**
 	 * Invalidate (delete) the given token
 	 *
-	 * @param IUser $user
 	 * @param int $id
 	 */
 	public function invalidateTokenById(IUser $user, $id) {

@@ -38,8 +38,6 @@ class SQLiteMigrator extends Migrator {
 	}
 
 	/**
-	 * @param Schema $targetSchema
-	 * @param \Doctrine\DBAL\Connection $connection
 	 * @return \Doctrine\DBAL\Schema\SchemaDiff
 	 */
 	protected function getDiff(Schema $targetSchema, \Doctrine\DBAL\Connection $connection) {
@@ -57,9 +55,6 @@ class SQLiteMigrator extends Migrator {
 		return parent::getDiff($targetSchema, $connection);
 	}
 
-	/**
-	 * @param \Doctrine\DBAL\Connection $connection
-	 */
 	private function registerAdditionalMappings(\Doctrine\DBAL\Connection $connection) {
 		$platform = $connection->getDatabasePlatform();
 		$platform->registerDoctrineTypeMapping('tinyint unsigned', 'integer');

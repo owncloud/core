@@ -42,8 +42,6 @@ class MetaFile extends File implements ICopySource, IFileNode, IProvidesAddition
 
 	/**
 	 * MetaFolder constructor.
-	 *
-	 * @param \OCP\Files\File $file
 	 */
 	public function __construct(\OCP\Files\File $file) {
 		$this->file = $file;

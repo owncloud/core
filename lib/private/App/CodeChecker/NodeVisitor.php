@@ -46,9 +46,6 @@ class NodeVisitor extends NodeVisitorAbstract {
 	/** @var string[] */
 	protected $errorMessages;
 
-	/**
-	 * @param ICheck $list
-	 */
 	public function __construct(ICheck $list) {
 		$this->list = $list;
 

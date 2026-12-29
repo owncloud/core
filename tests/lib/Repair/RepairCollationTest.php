@@ -18,7 +18,6 @@ use Test\TestCase;
 
 class TestCollationRepair extends Collation {
 	/**
-	 * @param IDBConnection $connection
 	 * @return string[]
 	 */
 	public function getAllNonUTF8BinTables(IDBConnection $connection) {

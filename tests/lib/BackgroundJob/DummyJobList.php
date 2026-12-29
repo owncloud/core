@@ -53,7 +53,6 @@ class DummyJobList extends \OC\BackgroundJob\JobList {
 	/**
 	 * check if a job is in the list
 	 *
-	 * @param $job
 	 * @param mixed $argument
 	 * @return bool
 	 */

@@ -68,7 +68,6 @@ class MetaStorage {
 
 	/**
 	 * @param string $dataDir Absolute path to the data-directory
-	 * @param FileHelper $fileHelper
 	 */
 	public function __construct(string $dataDir, FileHelper $fileHelper) {
 		$this->dataDir = $dataDir;
@@ -80,7 +79,6 @@ class MetaStorage {
 	 * after every modification of a file to store some metadata.
 	 *
 	 * @param string $currentFileName Path relative to the current user's home
-	 * @param string $uid
 	 * @param bool $minor if true increases minor version, otherwise major
 	 * @return bool
 	 * @throws \Exception
@@ -117,7 +115,6 @@ class MetaStorage {
 	/**
 	 * Get a metadata file for a non-conncurent version of file.
 	 *
-	 * @param FileInfo $versionFile
 	 * @return array metadata
 	 * @throws \Exception
 	 */
@@ -133,7 +130,6 @@ class MetaStorage {
 	 * Get a metadata file for a current file.
 	 *
 	 * @param string $currentFileName Path relative to the current user's home
-	 * @param string $uid
 	 * @return array metadata
 	 * @throws \Exception
 	 */
@@ -148,10 +144,6 @@ class MetaStorage {
 	 *
 	 * After a version was created by making a copy before modification the
 	 * current metadata becomes the metadata of the new version.
-	 *
-	 * @param string $currentFileName
-	 * @param FileInfo $versionFile
-	 * @param string $uid
 	 */
 	public function copyCurrentToVersion(string $currentFileName, FileInfo $versionFile, string $uid) {
 		$currentMetaFile = $this->pathToAbsDiskPath($uid, "/files_versions/$currentFileName" . MetaStorage::CURRENT_FILE_PREFIX . MetaStorage::VERSION_FILE_EXT);
@@ -190,10 +182,6 @@ class MetaStorage {
 	/**
 	 * After a version is restored, the version's metadata is also restored
 	 * and becomes the current metadata of the file.
-	 *
-	 * @param string $currentFileName
-	 * @param FileInfo $restoreVersionFile
-	 * @param string $uid
 	 */
 	public function restore(string $currentFileName, FileInfo $restoreVersionFile, string $uid) {
 		// NOTE: restoring a version just copies the contents to new current version, it does not affect past version
@@ -219,13 +207,6 @@ class MetaStorage {
 		$this->writeMetaFile($metadata, $currentMetaFile);
 	}
 
-	/**
-	 * @param string $op
-	 * @param string $src
-	 * @param string $srcOwnerUid
-	 * @param string $dst
-	 * @param string $dstOwnerUid
-	 */
 	public function renameOrCopy(string $op, string $src, string $srcOwnerUid, string $dst, string $dstOwnerUid) {
 		if ($op !== 'copy' && $op !== 'rename') {
 			throw new \InvalidArgumentException('Only move/rename and copy are supported');
@@ -243,11 +224,6 @@ class MetaStorage {
 	 * Copy all meta data files from a given folder to a destination folder
 	 * recursively. This method presumes that the folder structure in the
 	 * destination folder has already been created.
-	 *
-	 * @param string $src
-	 * @param string $srcOwnerUid
-	 * @param string $dst
-	 * @param string $dstOwnerUid
 	 */
 	public function copyRecursiveMetaDataFiles(string $src, string $srcOwnerUid, string $dst, string $dstOwnerUid) {
 		$absSrc = self::pathToAbsDiskPath($srcOwnerUid, $src);
@@ -290,7 +266,6 @@ class MetaStorage {
 	 * Get the incremented version tag for a new version, which is
 	 * latest version +0.1 or new major version.
 	 *
-	 * @param string $oldVersionTag
 	 * @param bool $minor if true increases minor version, otherwise major
 	 * @return string
 	 */
@@ -328,8 +303,6 @@ class MetaStorage {
 	}
 
 	/**
-	 * @param array $metadata
-	 * @param string $diskPath
 	 * @return int|false
 	 */
 	private function writeMetaFile(array $metadata, string $diskPath) {
@@ -338,7 +311,6 @@ class MetaStorage {
 	}
 
 	/**
-	 * @param string $diskPath
 	 * @return array metadata
 	 */
 	private function readMetaFile(string $diskPath) {

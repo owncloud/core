@@ -52,8 +52,6 @@ class OcsController extends \OCP\AppFramework\OCSController {
 	 * OccController constructor.
 	 *
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IUserSession $userSession
 	 */
 	public function __construct(
 		$appName,

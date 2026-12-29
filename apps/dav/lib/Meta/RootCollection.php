@@ -34,8 +34,6 @@ class RootCollection extends Collection {
 
 	/**
 	 * RootCollection constructor.
-	 *
-	 * @param IRootFolder $rootFolder
 	 */
 	public function __construct(IRootFolder $rootFolder) {
 		$this->rootFolder = $rootFolder;

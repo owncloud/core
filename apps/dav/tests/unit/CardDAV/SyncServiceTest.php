@@ -370,8 +370,6 @@ class SyncServiceTest extends TestCase {
 	}
 
 	/**
-	 * @param $backend
-	 * @param $response
 	 * @param \OCP\ILogger|null $logger
 	 * @param \PHPUnit\Framework\MockObject\Rule\InvocationOrder|null $downloadRule
 	 * @return SyncService|\PHPUnit\Framework\MockObject\MockObject

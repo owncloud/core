@@ -33,9 +33,6 @@ class GroupPrincipalBackend implements BackendInterface {
 	/** @var IGroupManager */
 	private $groupManager;
 
-	/**
-	 * @param IGroupManager $IGroupManager
-	 */
 	public function __construct(IGroupManager $IGroupManager) {
 		$this->groupManager = $IGroupManager;
 	}
@@ -142,7 +139,6 @@ class GroupPrincipalBackend implements BackendInterface {
 
 	/**
 	 * @param string $path
-	 * @param PropPatch $propPatch
 	 * @return int
 	 */
 	public function updatePrincipal($path, PropPatch $propPatch) {
@@ -151,7 +147,6 @@ class GroupPrincipalBackend implements BackendInterface {
 
 	/**
 	 * @param string $prefixPath
-	 * @param array $searchProperties
 	 * @param string $test
 	 * @return array
 	 */

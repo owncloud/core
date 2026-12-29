@@ -66,12 +66,6 @@ class URLGenerator implements IURLGenerator {
 	/** @var EnvironmentHelper */
 	private $environmentHelper;
 
-	/**
-	 * @param IConfig $config
-	 * @param ICacheFactory $cacheFactory
-	 * @param IRouter $router
-	 * @param EnvironmentHelper $environmentHelper
-	 */
 	public function __construct(
 		IConfig $config,
 		ICacheFactory $cacheFactory,

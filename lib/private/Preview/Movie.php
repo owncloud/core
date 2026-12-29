@@ -84,7 +84,6 @@ class Movie implements IProvider2 {
 	}
 
 	/**
-	 * @param $absPath
 	 * @return bool|string
 	 */
 	private function extractMp4CoverArtwork($absPath) {
@@ -159,8 +158,6 @@ class Movie implements IProvider2 {
 	}
 
 	/**
-	 * @param $absPath
-	 * @param $second
 	 * @return bool|string
 	 */
 	private function generateFromMovie($absPath, $second) {

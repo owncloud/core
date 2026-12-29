@@ -102,7 +102,6 @@ class TagsPlugin extends \Sabre\DAV\ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {
@@ -197,8 +196,6 @@ class TagsPlugin extends \Sabre\DAV\ServerPlugin {
 	 * Adds tags and favorites properties to the response,
 	 * if requested.
 	 *
-	 * @param PropFind $propFind
-	 * @param \Sabre\DAV\INode $node
 	 * @return void
 	 */
 	public function handleGetProperties(
@@ -261,7 +258,6 @@ class TagsPlugin extends \Sabre\DAV\ServerPlugin {
 	 * Updates tags and favorites properties, if applicable.
 	 *
 	 * @param string $path
-	 * @param PropPatch $propPatch
 	 *
 	 * @return void
 	 */

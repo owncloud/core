@@ -66,14 +66,6 @@ class Activity implements IExtension {
 	/** @var \OCA\Files\ActivityHelper */
 	protected $helper;
 
-	/**
-	 * @param IFactory $languageFactory
-	 * @param IURLGenerator $URLGenerator
-	 * @param IManager $activityManager
-	 * @param ActivityHelper $helper
-	 * @param IDBConnection $connection
-	 * @param IConfig $config
-	 */
 	public function __construct(IFactory $languageFactory, IURLGenerator $URLGenerator, IManager $activityManager, ActivityHelper $helper, IDBConnection $connection, IConfig $config) {
 		$this->languageFactory = $languageFactory;
 		$this->URLGenerator = $URLGenerator;
@@ -172,8 +164,6 @@ class Activity implements IExtension {
 
 	/**
 	 * @param string $text
-	 * @param IL10N $l
-	 * @param array $params
 	 * @return string|false
 	 */
 	protected function translateLong($text, IL10N $l, array $params) {
@@ -215,8 +205,6 @@ class Activity implements IExtension {
 
 	/**
 	 * @param string $text
-	 * @param IL10N $l
-	 * @param array $params
 	 * @return string|false
 	 */
 	protected function translateShort($text, IL10N $l, array $params) {

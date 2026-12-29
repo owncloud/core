@@ -45,7 +45,6 @@ class ManagerEvent extends Event {
 	 * DispatcherEvent constructor.
 	 *
 	 * @param string $event
-	 * @param ISystemTag $tag
 	 * @param ISystemTag $beforeTag
 	 * @since 9.0.0
 	 */

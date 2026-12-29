@@ -52,11 +52,6 @@ class TwoFactorChallengeController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param Manager $twoFactorManager
-	 * @param IUserSession $userSession
-	 * @param ISession $session
-	 * @param IURLGenerator $urlGenerator
 	 */
 	public function __construct(
 		$appName,

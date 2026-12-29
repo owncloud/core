@@ -40,9 +40,6 @@ class MaintenancePlugin extends ServerPlugin {
 	 */
 	private $server;
 
-	/**
-	 * @param IConfig $config
-	 */
 	public function __construct(IConfig $config = null) {
 		$this->config = $config;
 		if ($config === null) {
@@ -58,7 +55,6 @@ class MaintenancePlugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {

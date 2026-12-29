@@ -41,8 +41,6 @@ class RootCollection extends AbstractPrincipalCollection {
 	 * collection, override $principalPrefix
 	 *
 	 *
-	 * @param BackendInterface $principalBackend
-	 * @param IUserSession $userSession
 	 * @param string $principalPrefix
 	 */
 	public function __construct(BackendInterface $principalBackend, IUserSession $userSession, $principalPrefix = 'principals') {
@@ -57,7 +55,6 @@ class RootCollection extends AbstractPrincipalCollection {
 	 * at least contain a uri item. Other properties may or may not be
 	 * supplied by the authentication backend.
 	 *
-	 * @param array $principalInfo
 	 * @return TrashBinHome
 	 * @throws NotAuthenticated
 	 */

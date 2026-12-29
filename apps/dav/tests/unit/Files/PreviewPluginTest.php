@@ -101,8 +101,6 @@ class PreviewPluginTest extends TestCase {
 	}
 
 	/**
-	 * @param $expectedExceptionClass
-	 * @param $exception
 	 * @throws Forbidden
 	 * @throws FileLocked
 	 * @throws NotAuthenticated

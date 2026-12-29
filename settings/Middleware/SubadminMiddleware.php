@@ -43,7 +43,6 @@ class SubadminMiddleware extends Middleware {
 	protected $reflector;
 
 	/**
-	 * @param ControllerMethodReflector $reflector
 	 * @param bool $isSubAdmin
 	 */
 	public function __construct(
@@ -72,7 +71,6 @@ class SubadminMiddleware extends Middleware {
 	 * Return 403 page in case of an exception
 	 * @param \OCP\AppFramework\Controller $controller
 	 * @param string $methodName
-	 * @param \Exception $exception
 	 * @return TemplateResponse
 	 * @throws \Exception
 	 */

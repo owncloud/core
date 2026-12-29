@@ -37,8 +37,6 @@ class PasswordLoginForbidden extends NotAuthenticated {
 	 * This method allows the exception to include additional information
 	 * into the WebDAV error response
 	 *
-	 * @param Server $server
-	 * @param DOMElement $errorNode
 	 * @return void
 	 */
 	public function serialize(Server $server, DOMElement $errorNode) {

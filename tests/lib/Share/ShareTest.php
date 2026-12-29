@@ -916,8 +916,6 @@ class ShareTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider checkPasswordProtectedShareDataProvider
-	 * @param $expected
-	 * @param $item
 	 */
 	public function testCheckPasswordProtectedShare($expected, $item) {
 		\OC::$server->getSession()->set('public_link_authenticated', '100');

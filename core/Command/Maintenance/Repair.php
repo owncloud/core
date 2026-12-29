@@ -52,12 +52,6 @@ class Repair extends Command {
 	/** @var OutputInterface $output */
 	private $output;
 
-	/**
-	 * @param \OC\Repair $repair
-	 * @param IConfig $config
-	 * @param EventDispatcherInterface $dispatcher
-	 * @param IAppManager $appManager
-	 */
 	public function __construct(
 		\OC\Repair $repair,
 		IConfig $config,
@@ -190,7 +184,6 @@ class Repair extends Command {
 	}
 
 	/**
-	 * @param OutputInterface $output
 	 * @@return IRepairStep[]
 	 */
 	public function getAppsRepairSteps(OutputInterface $output) {
@@ -216,9 +209,6 @@ class Repair extends Command {
 		return $steps;
 	}
 
-	/**
-	 * @param OutputInterface $output
-	 */
 	protected function initializeProgressBar(OutputInterface $output) {
 		$this->progress = new ProgressBar($output);
 		$this->output = $output;

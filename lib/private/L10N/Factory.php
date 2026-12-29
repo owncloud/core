@@ -68,9 +68,6 @@ class Factory implements IFactory {
 	protected $serverRoot;
 
 	/**
-	 * @param IConfig $config
-	 * @param IRequest $request
-	 * @param IThemeService $themeService
 	 * @param IUserSession|null $userSession
 	 * @param string $serverRoot
 	 */

@@ -50,11 +50,6 @@ class Application {
 	/** @var SymfonyApplication  */
 	private $application;
 
-	/**
-	 * @param IConfig $config
-	 * @param EventDispatcherInterface $dispatcher
-	 * @param IRequest $request
-	 */
 	public function __construct(IConfig $config, EventDispatcherInterface $dispatcher, IRequest $request) {
 		$defaults = new OC_Defaults;
 		$this->config = $config;
@@ -64,8 +59,6 @@ class Application {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @throws \Exception
 	 */
 	public function loadCommands(InputInterface $input, OutputInterface $output) {
@@ -151,8 +144,6 @@ class Application {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @return int
 	 * @throws \Exception
 	 */

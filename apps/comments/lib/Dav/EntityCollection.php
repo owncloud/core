@@ -50,11 +50,6 @@ class EntityCollection extends RootCollection implements IProperties {
 	/**
 	 * @param string $id
 	 * @param string $name
-	 * @param ICommentsManager $commentsManager
-	 * @param IUserManager $userManager
-	 * @param IUserSession $userSession
-	 * @param EventDispatcherInterface $dispatcher
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		$id,

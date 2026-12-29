@@ -288,10 +288,6 @@ class UserTest extends TestCase {
 
 	/**
 	 * @dataProvider providesAdminOrSubAdmin
-	 * @param $isAdmin
-	 * @param $isSubAdmin
-	 * @param $expected
-	 * @param $implements
 	 */
 	public function testAdminSubadminCanChangeDisplayName($isAdmin, $isSubAdmin, $expected, $implements) {
 		$this->config->method('getSystemValue')
@@ -413,8 +409,6 @@ class UserTest extends TestCase {
 	/**
 	 * @dataProvider provideNullorFalseData
 	 * @param $user
-	 * @param $backendinstance
-	 * @param $setDisplayName
 	 */
 	public function testCanChangeDisplayNameWhenNullSession($getUser, $backendinstance, $setDisplayName) {
 		$this->sessionUser->method('getUser')
@@ -561,8 +555,6 @@ class UserTest extends TestCase {
 
 	/**
 	 * @dataProvider setTermsData
-	 * @param array $terms
-	 * @param array $expected
 	 */
 	public function testSettingAccountTerms(array $terms, array $expected) {
 		$account = $this->getMockBuilder(Account::class)->getMock();

@@ -35,10 +35,6 @@ class RestoreDefaultRowFormat extends Command {
 	/** @var IDBConnection */
 	private $connection;
 
-	/**
-	 * @param IConfig $config
-	 * @param IDBConnection $connection
-	 */
 	public function __construct(IConfig $config, IDBConnection $connection) {
 		$this->config = $config;
 		$this->connection = $connection;

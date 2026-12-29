@@ -93,9 +93,6 @@ class APITest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider dataProviderTestOneResult
-	 *
-	 * @param $statusCode
-	 * @param $succeeded
 	 */
 	public function testOneResult($statusCode, $succeeded) {
 		// Setup some data arrays
@@ -145,9 +142,6 @@ class APITest extends \Test\TestCase {
 	 * @dataProvider dataProviderTestMergeResponses
 	 *
 	 * Test the merging of multiple responses
-	 * @param $statusCode1
-	 * @param $statusCode2
-	 * @param $succeeded
 	 */
 	public function testMultipleMergeResponses($shipped1, $statusCode1, $shipped2, $statusCode2, $succeeded) {
 		// Tests that app responses are merged correctly

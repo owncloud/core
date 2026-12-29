@@ -29,15 +29,11 @@ class Notifier implements INotifier {
 	/** @var \OCP\L10N\IFactory */
 	protected $factory;
 
-	/**
-	 * @param \OCP\L10N\IFactory $factory
-	 */
 	public function __construct(\OCP\L10N\IFactory $factory) {
 		$this->factory = $factory;
 	}
 
 	/**
-	 * @param INotification $notification
 	 * @param string $languageCode The code of the language that should be used to prepare the notification
 	 * @return INotification
 	 */

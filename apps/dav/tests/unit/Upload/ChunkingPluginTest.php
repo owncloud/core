@@ -179,8 +179,6 @@ class ChunkingPluginTest extends TestCase {
 
 	/**
 	 * @dataProvider expectedAndActualSizeData
-	 * @param $expectedSize
-	 * @param $actualSize
 	 */
 	public function testVerifySizeFordifferentTypes($expectedSize, $actualSize) {
 		$reflector = new \ReflectionClass($this->plugin);

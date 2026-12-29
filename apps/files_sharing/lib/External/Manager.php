@@ -76,11 +76,6 @@ class Manager {
 	private $eventDispatcher;
 
 	/**
-	 * @param \OCP\IDBConnection $connection
-	 * @param \OC\Files\Mount\Manager $mountManager
-	 * @param \OCP\Files\Storage\IStorageFactory $storageLoader
-	 * @param IManager $notificationManager
-	 * @param EventDispatcherInterface $eventDispatcher
 	 * @param string $uid
 	 */
 	public function __construct(
@@ -399,7 +394,6 @@ class Manager {
 	}
 
 	/**
-	 * @param $mountPoint
 	 * @return bool
 	 *
 	 * @throws NoUserException
@@ -448,8 +442,6 @@ class Manager {
 
 	/**
 	 * remove re-shares from share table and mapping in the federated_reshares table
-	 *
-	 * @param $mountPointId
 	 */
 	protected function removeReShares($mountPointId) {
 		$selectQuery = $this->connection->getQueryBuilder();

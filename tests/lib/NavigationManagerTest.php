@@ -74,9 +74,6 @@ class NavigationManagerTest extends TestCase {
 
 	/**
 	 * @dataProvider addArrayData
-	 *
-	 * @param array $entry
-	 * @param array $expectedEntry
 	 */
 	public function testAddArray(array $entry, array $expectedEntry): void {
 		$this->assertEmpty($this->navigationManager->getAll(), 'Expected no navigation entry exists');
@@ -92,9 +89,6 @@ class NavigationManagerTest extends TestCase {
 
 	/**
 	 * @dataProvider addArrayData
-	 *
-	 * @param array $entry
-	 * @param array $expectedEntry
 	 */
 	public function testAddClosure(array $entry, array $expectedEntry): void {
 		global $testAddClosureNumberOfCalls;

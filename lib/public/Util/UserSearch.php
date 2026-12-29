@@ -40,7 +40,6 @@ class UserSearch {
 	/**
 	 * UserSearch constructor.
 	 *
-	 * @param IConfig $config
 	 * @since 10.0.8
 	 */
 	public function __construct(IConfig $config) {

@@ -38,9 +38,6 @@ class Notifier implements INotifier {
 
 	/**
 	 * Notifier constructor.
-	 *
-	 * @param IManager $notificationManager
-	 * @param IFactory $l10NFactory
 	 */
 	public function __construct(IManager $notificationManager, IFactory $l10NFactory) {
 		$this->notificationManager = $notificationManager;
@@ -49,7 +46,6 @@ class Notifier implements INotifier {
 	}
 
 	/**
-	 * @param INotification $notification
 	 * @param string $languageCode The code of the language that should be used to prepare the notification
 	 * @return INotification
 	 * @throws \InvalidArgumentException When the notification was not prepared by a notifier
@@ -81,7 +77,6 @@ class Notifier implements INotifier {
 	/**
 	 * Remove the notification and prevent rendering, when the update is installed
 	 *
-	 * @param INotification $notification
 	 * @param string $installedVersion
 	 * @throws \InvalidArgumentException When the update is already installed
 	 */

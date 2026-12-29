@@ -97,22 +97,6 @@ class Manager implements IManager {
 
 	/**
 	 * Manager constructor.
-	 *
-	 * @param ILogger $logger
-	 * @param IConfig $config
-	 * @param ISecureRandom $secureRandom
-	 * @param IHasher $hasher
-	 * @param IMountManager $mountManager
-	 * @param IGroupManager $groupManager
-	 * @param IL10N $l
-	 * @param IProviderFactory $factory
-	 * @param IUserManager $userManager
-	 * @param IRootFolder $rootFolder
-	 * @param EventDispatcher $eventDispatcher
-	 * @param View $view
-	 * @param IDBConnection $connection
-	 * @param ActivityIManager $activityManager
-	 * @param IUserSession $userSession
 	 */
 	public function __construct(
 		ILogger $logger,
@@ -248,7 +232,6 @@ class Manager implements IManager {
 	/**
 	 * Check for generic requirements before creating a share
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @throws \InvalidArgumentException
 	 * @throws GenericShareException
 	 */
@@ -533,7 +516,6 @@ class Manager implements IManager {
 	/**
 	 * Check for pre share requirements for user shares
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @throws \Exception
 	 */
 	protected function userCreateChecks(\OCP\Share\IShare $share) {
@@ -592,7 +574,6 @@ class Manager implements IManager {
 	/**
 	 * Check for pre share requirements for group shares
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @throws \Exception
 	 */
 	protected function groupCreateChecks(\OCP\Share\IShare $share) {
@@ -634,7 +615,6 @@ class Manager implements IManager {
 	/**
 	 * Check for pre share requirements for link shares
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @throws \Exception
 	 */
 	protected function linkCreateChecks(\OCP\Share\IShare $share) {
@@ -663,8 +643,6 @@ class Manager implements IManager {
 	 * See: https://github.com/owncloud/core/issues/22295
 	 *
 	 * FIXME: Remove once multiple link shares can be properly displayed
-	 *
-	 * @param \OCP\Share\IShare $share
 	 */
 	protected function setLinkParent(\OCP\Share\IShare $share) {
 		// No sense in checking if the method is not there.
@@ -701,7 +679,6 @@ class Manager implements IManager {
 	/**
 	 * Check if the user that is sharing can actually share
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @throws \Exception
 	 */
 	protected function canShare(\OCP\Share\IShare $share) {
@@ -717,7 +694,6 @@ class Manager implements IManager {
 	/**
 	 * Share a path
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @return Share The share object
 	 * @throws \Exception
 	 * @throws GenericShareException
@@ -875,7 +851,6 @@ class Manager implements IManager {
 	 * NotFoundException would be thrown when finalTarget does not exist in the file
 	 * system
 	 *
-	 * @param IShare $share
 	 * @param string $oldOwner
 	 * @param string $newOwner
 	 * @param string $finalTarget
@@ -974,7 +949,6 @@ class Manager implements IManager {
 	/**
 	 * Update a share
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @param Boolean $skipExpirationValidation defaults to false
 	 * @return \OCP\Share\IShare The share object
 	 * @throws \InvalidArgumentException
@@ -1117,7 +1091,6 @@ class Manager implements IManager {
 	 * Delete all the children of this share
 	 * FIXME: remove once https://github.com/owncloud/core/pull/21660 is in
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @return \OCP\Share\IShare[] List of deleted shares
 	 */
 	protected function deleteChildren(\OCP\Share\IShare $share) {
@@ -1171,7 +1144,6 @@ class Manager implements IManager {
 	/**
 	 * Delete a share
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @throws ShareNotFound
 	 * @throws \InvalidArgumentException
 	 */
@@ -1216,7 +1188,6 @@ class Manager implements IManager {
 	 * the users in a groups deletes that share. But the provider should
 	 * handle this.
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @param string $recipientId
 	 */
 	public function deleteFromSelf(\OCP\Share\IShare $share, $recipientId) {
@@ -1490,8 +1461,6 @@ class Manager implements IManager {
 	/**
 	 * Get all the shares for a given path
 	 *
-	 * @param \OCP\Files\Node $path
-	 *
 	 * @return IShare[]
 	 */
 	public function getSharesByPath(\OCP\Files\Node $path) {
@@ -1620,7 +1589,6 @@ class Manager implements IManager {
 	 * 'share.afterpasswordcheck' is dispatched after successful password verifications
 	 * 'share.failedpasswordcheck' is dispatched after unsuccessful password verifications
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @param string $password
 	 * @return bool
 	 */
@@ -1710,8 +1678,6 @@ class Manager implements IManager {
 	 * ]
 	 *
 	 * This is required for encryption
-	 *
-	 * @param \OCP\Files\Node $path
 	 */
 	public function getAccessList(\OCP\Files\Node $path) {
 	}
@@ -1986,7 +1952,6 @@ class Manager implements IManager {
 	}
 
 	/**
-	 * @param IShare $share
 	 * @return boolean
 	 */
 	private function isNewShare(IShare $share) {
@@ -2014,8 +1979,6 @@ class Manager implements IManager {
 	 * Check $currentAttributes attribute is a subset of $requiredAttributes.
 	 * Existing attributes cannot be modified
 	 *
-	 * @param IAttributes $requiredAttributes
-	 * @param IAttributes $currentAttributes
 	 * @return boolean ,true if $currentAttributes is super set of $requiredAttributes, else false
 	 */
 	private function strictSubsetOfAttributes(IAttributes $requiredAttributes, IAttributes $currentAttributes) {

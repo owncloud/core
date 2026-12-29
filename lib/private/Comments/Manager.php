@@ -54,11 +54,6 @@ class Manager implements ICommentsManager {
 
 	/**
 	 * Manager constructor.
-	 *
-	 * @param IDBConnection $dbConn
-	 * @param ILogger $logger
-	 * @param IConfig $config
-	 * @param EventDispatcherInterface $dispatcher
 	 */
 	public function __construct(
 		IDBConnection $dbConn,
@@ -76,7 +71,6 @@ class Manager implements ICommentsManager {
 	 * converts data base data into PHP native, proper types as defined by
 	 * IComment interface.
 	 *
-	 * @param array $data
 	 * @return array
 	 */
 	protected function normalizeDatabaseData(array $data) {
@@ -95,7 +89,6 @@ class Manager implements ICommentsManager {
 	 * prepares a comment for an insert or update operation after making sure
 	 * all necessary fields have a value assigned.
 	 *
-	 * @param IComment $comment
 	 * @return IComment returns the same updated IComment instance as provided
 	 *                  by parameter for convenience
 	 * @throws \UnexpectedValueException
@@ -191,8 +184,6 @@ class Manager implements ICommentsManager {
 
 	/**
 	 * run-time caches a comment
-	 *
-	 * @param IComment $comment
 	 */
 	protected function cache(IComment $comment) {
 		$id = $comment->getId();
@@ -373,7 +364,6 @@ class Manager implements ICommentsManager {
 	 *
 	 * @param string $objectType string the object type
 	 * @param int[] $objectIds NodeIDs that may be returned
-	 * @param IUser $user
 	 * @return int[] $unreadCountsForNodes hash table
 	 * @since 10.0.0
 	 */
@@ -530,7 +520,6 @@ class Manager implements ICommentsManager {
 	 * Throws NotFoundException when a comment that is to be updated does not
 	 * exist anymore at this point of time.
 	 *
-	 * @param IComment $comment
 	 * @return bool
 	 * @throws NotFoundException
 	 * @since 9.0.0
@@ -564,7 +553,6 @@ class Manager implements ICommentsManager {
 	/**
 	 * inserts the provided comment in the database
 	 *
-	 * @param IComment $comment
 	 * @return bool
 	 */
 	protected function insert(IComment &$comment) {
@@ -605,7 +593,6 @@ class Manager implements ICommentsManager {
 	/**
 	 * updates a Comment data row
 	 *
-	 * @param IComment $comment
 	 * @return bool
 	 * @throws NotFoundException
 	 */
@@ -701,7 +688,6 @@ class Manager implements ICommentsManager {
 	/**
 	 * deletes the read markers for the specified user
 	 *
-	 * @param \OCP\IUser $user
 	 * @return bool
 	 * @since 9.0.0
 	 */
@@ -726,8 +712,6 @@ class Manager implements ICommentsManager {
 	 *
 	 * @param string $objectType
 	 * @param string $objectId
-	 * @param \DateTime $dateTime
-	 * @param IUser $user
 	 * @since 9.0.0
 	 */
 	public function setReadMark($objectType, $objectId, \DateTime $dateTime, IUser $user) {
@@ -772,7 +756,6 @@ class Manager implements ICommentsManager {
 	 *
 	 * @param string $objectType
 	 * @param string $objectId
-	 * @param IUser $user
 	 * @return \DateTime|null
 	 * @since 9.0.0
 	 */

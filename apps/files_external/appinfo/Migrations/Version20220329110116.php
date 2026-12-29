@@ -27,9 +27,6 @@ class Version20220329110116 implements ISimpleMigration {
 		$this->logger = $logger;
 		$this->config = $config;
 	}
-	/**
-	 * @param IOutput $out
-	 */
 	public function run(IOutput $out) {
 		if (!$this->config->getSystemValue('installed', false)) {
 			// Skip the migration for new installations -> nothing to migrate

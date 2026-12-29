@@ -44,12 +44,6 @@ class VerifierTest extends TestCase {
 
 	/**
 	 * @dataProvider provider
-	 * @param bool $isSignedUrl
-	 * @param bool $isUrlValid
-	 * @param string $method
-	 * @param string $url
-	 * @param bool $expired
-	 * @param array $trustedDomains
 	 */
 	public function testSignedUrl(bool $isSignedUrl, bool $isUrlValid, string $method, string $url, bool $expired = false, array $trustedDomains = ['cloud.example.net']): void {
 		$r = new Request($method, $url);

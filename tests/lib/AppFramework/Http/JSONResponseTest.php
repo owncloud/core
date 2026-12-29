@@ -76,7 +76,6 @@ class JSONResponseTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider renderDataProvider
-	 * @param array $input
 	 * @param string $expected
 	 */
 	public function testRender(array $input, $expected) {

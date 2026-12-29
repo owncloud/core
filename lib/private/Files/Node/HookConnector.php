@@ -44,9 +44,6 @@ class HookConnector {
 
 	/**
 	 * HookConnector constructor.
-	 *
-	 * @param Root $root
-	 * @param View $view
 	 */
 	public function __construct(Root $root, View $view) {
 		$this->root = $root;

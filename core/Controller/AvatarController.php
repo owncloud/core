@@ -73,14 +73,6 @@ class AvatarController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IAvatarManager $avatarManager
-	 * @param File $cache
-	 * @param IL10N $l10n
-	 * @param IUserManager $userManager
-	 * @param IUserSession $userSession
-	 * @param IRootFolder $rootFolder
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		$appName,

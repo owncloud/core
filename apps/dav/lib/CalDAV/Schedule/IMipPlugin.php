@@ -58,7 +58,6 @@ class IMipPlugin extends SabreIMipPlugin {
 	/**
 	 * Event handler for the 'schedule' event.
 	 *
-	 * @param ITip\Message $iTipMessage
 	 * @return void
 	 */
 	public function schedule(ITip\Message $iTipMessage) {

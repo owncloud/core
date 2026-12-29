@@ -136,7 +136,6 @@ class MySQL extends AbstractDatabase {
 	}
 
 	/**
-	 * @param $username
 	 * @param IDBConnection $connection
 	 */
 	private function createSpecificUser($username, $connection) {

@@ -29,8 +29,6 @@ use Test\TestCase;
 class SystemPrincipalBackendTest extends TestCase {
 	/**
 	 * @dataProvider providesPrefix
-	 * @param $expected
-	 * @param $prefix
 	 */
 	public function testGetPrincipalsByPrefix($expected, $prefix) {
 		$backend = new SystemPrincipalBackend();
@@ -55,8 +53,6 @@ class SystemPrincipalBackendTest extends TestCase {
 
 	/**
 	 * @dataProvider providesPath
-	 * @param $expected
-	 * @param $path
 	 */
 	public function testGetPrincipalByPath($expected, $path) {
 		$backend = new SystemPrincipalBackend();

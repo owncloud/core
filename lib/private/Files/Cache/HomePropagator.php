@@ -26,9 +26,6 @@ use OCP\IDBConnection;
 class HomePropagator extends Propagator {
 	private $ignoredBaseFolders;
 
-	/**
-	 * @param \OC\Files\Storage\Storage $storage
-	 */
 	public function __construct(\OC\Files\Storage\Storage $storage, IDBConnection $connection) {
 		parent::__construct($storage, $connection);
 		$this->ignoredBaseFolders = ['files_encryption', 'thumbnails'];

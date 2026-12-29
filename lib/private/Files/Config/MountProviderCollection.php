@@ -61,10 +61,6 @@ class MountProviderCollection implements IMountProviderCollection, Emitter {
 	 */
 	private $mountCache;
 
-	/**
-	 * @param \OCP\Files\Storage\IStorageFactory $loader
-	 * @param IUserMountCache $mountCache
-	 */
 	public function __construct(IStorageFactory $loader, IUserMountCache $mountCache) {
 		$this->loader = $loader;
 		$this->mountCache = $mountCache;
@@ -73,7 +69,6 @@ class MountProviderCollection implements IMountProviderCollection, Emitter {
 	/**
 	 * Get all configured mount points for the user
 	 *
-	 * @param \OCP\IUser $user
 	 * @return \OCP\Files\Mount\IMountPoint[]
 	 */
 	public function getMountsForUser(IUser $user) {
@@ -122,7 +117,6 @@ class MountProviderCollection implements IMountProviderCollection, Emitter {
 	/**
 	 * Get the configured home mount for this user
 	 *
-	 * @param \OCP\IUser $user
 	 * @return \OCP\Files\Mount\IMountPoint
 	 * @since 9.1.0
 	 */
@@ -140,8 +134,6 @@ class MountProviderCollection implements IMountProviderCollection, Emitter {
 
 	/**
 	 * Add a provider for mount points
-	 *
-	 * @param \OCP\Files\Config\IMountProvider $provider
 	 */
 	public function registerProvider(IMountProvider $provider) {
 		$this->providers[] = $provider;
@@ -151,7 +143,6 @@ class MountProviderCollection implements IMountProviderCollection, Emitter {
 	/**
 	 * Add a provider for home mount points
 	 *
-	 * @param \OCP\Files\Config\IHomeMountProvider $provider
 	 * @since 9.1.0
 	 */
 	public function registerHomeProvider(IHomeMountProvider $provider) {
@@ -162,7 +153,6 @@ class MountProviderCollection implements IMountProviderCollection, Emitter {
 	/**
 	 * Cache mounts for user
 	 *
-	 * @param IUser $user
 	 * @param IMountPoint[] $mountPoints
 	 */
 	public function registerMounts(IUser $user, array $mountPoints) {

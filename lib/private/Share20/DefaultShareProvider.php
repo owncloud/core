@@ -64,11 +64,6 @@ class DefaultShareProvider implements IShareProvider {
 
 	/**
 	 * DefaultShareProvider constructor.
-	 *
-	 * @param IDBConnection $connection
-	 * @param IUserManager $userManager
-	 * @param IGroupManager $groupManager
-	 * @param IRootFolder $rootFolder
 	 */
 	public function __construct(
 		IDBConnection $connection,
@@ -94,7 +89,6 @@ class DefaultShareProvider implements IShareProvider {
 	/**
 	 * Share a path
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @return \OCP\Share\IShare The share object
 	 * @throws ShareNotFound
 	 * @throws InvalidArgumentException if the share validation failed
@@ -200,7 +194,6 @@ class DefaultShareProvider implements IShareProvider {
 	/**
 	 * Update a share
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @return \OCP\Share\IShare The share object
 	 * @throws InvalidArgumentException if the share validation failed
 	 */
@@ -292,7 +285,6 @@ class DefaultShareProvider implements IShareProvider {
 	 * Get all children of this share
 	 * FIXME: remove once https://github.com/owncloud/core/pull/21660 is in
 	 *
-	 * @param \OCP\Share\IShare $parent
 	 * @return \OCP\Share\IShare[]
 	 */
 	public function getChildren(\OCP\Share\IShare $parent) {
@@ -329,8 +321,6 @@ class DefaultShareProvider implements IShareProvider {
 
 	/**
 	 * Delete a share
-	 *
-	 * @param \OCP\Share\IShare $share
 	 */
 	public function delete(\OCP\Share\IShare $share) {
 		$qb = $this->dbConn->getQueryBuilder();
@@ -352,7 +342,6 @@ class DefaultShareProvider implements IShareProvider {
 	 * Unshare a share from the recipient. If this is a group share
 	 * this means we need a special entry in the share db.
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @param string $recipient UserId of recipient
 	 * @throws BackendError
 	 * @throws ProviderException
@@ -613,7 +602,6 @@ class DefaultShareProvider implements IShareProvider {
 	/**
 	 * Get shares for a given path
 	 *
-	 * @param \OCP\Files\Node $path
 	 * @return \OCP\Share\IShare[]
 	 */
 	public function getSharesByPath(Node $path) {
@@ -1305,7 +1293,6 @@ class DefaultShareProvider implements IShareProvider {
 	/**
 	 * Load from database format (JSON string) to IAttributes
 	 *
-	 * @param IShare $share
 	 * @param string|null $data
 	 * @return IShare modified share
 	 */

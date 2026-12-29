@@ -86,9 +86,6 @@ class File extends Node implements IFile, IFileNode {
 
 	/**
 	 * Handles metadata updates for the target storage (mtime, propagation)
-	 *
-	 * @param Storage $targetStorage
-	 * @param $targetInternalPath
 	 */
 	private function handleMetadataUpdate(\OC\Files\Storage\Storage $targetStorage, $targetInternalPath) {
 		// since we skipped the view we need to scan and emit the hooks ourselves
@@ -646,8 +643,6 @@ class File extends Node implements IFile, IFileNode {
 	/**
 	 * will return true if checksum was not provided in request
 	 *
-	 * @param Storage $storage
-	 * @param $path
 	 * @return bool
 	 */
 	private static function isChecksumValid(Request $request, Storage $storage, $path) {
@@ -679,8 +674,6 @@ class File extends Node implements IFile, IFileNode {
 
 	/**
 	 * Convert the given exception to a SabreException instance
-	 *
-	 * @param \Exception $e
 	 *
 	 * @throws \Sabre\DAV\Exception
 	 */

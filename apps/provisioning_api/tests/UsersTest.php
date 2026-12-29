@@ -1223,8 +1223,6 @@ class UsersTest extends OriginalTest {
 
 	/**
 	 * @dataProvider providesQuota
-	 * @param $expectedQuotaValueOnSetQuota
-	 * @param $valueInRequest
 	 */
 	public function testEditUserAdminUserEditChangeValidQuota($expectedQuotaValueOnSetQuota, $valueInRequest): void {
 		$loggedInUser = $this->createMock(IUser::class);
