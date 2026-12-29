@@ -5,7 +5,7 @@
     "Change server..." : "Byt server...",
     "Invalid Federated Cloud ID" : "Ogiltigt federerat moln-ID",
     "Sharing %s failed, because this item is already shared with %s" : "Delning %s misslyckades därför att objektet redan är delat med %s",
-    "Not allowed to create a federated share with the same user" : "Ej tillåtet att skapa en federerad delning med samma användare",
+    "Not allowed to create a federated share with the same user" : "Det är inte tillåtet att skapa en federerad delning med samma användare",
     "File is already shared with %s" : "Filen är redan delad med %s",
     "Sharing %s failed, could not find %s, maybe the server is currently unreachable." : "Det gick inte att dela %s eftersom %s inte hittades. Servern kanske inte kan nås just nu.",
     "Federated Sharing failed: %s" : "Federerad delning misslyckades: %s",
