@@ -117,7 +117,7 @@ OC.L10N.register(
     "Available for" : "Tillgänglig för",
     "Add storage" : "Lägg till lagring",
     "Advanced settings" : "Avancerade inställningar",
-    "Delete" : "Radera",
+    "Delete" : "Ta bort",
     "Allow users to mount external storage" : "Tillåt användare att montera extern lagring",
     "Allow users to mount the following external storage" : "Tillåt användare att montera följande externa lagring",
     "Allow sharing on user-mounted external storages" : "Tillåt delning på externt lagringsutrymme som monterats av användare"

@@ -26,7 +26,7 @@ OC.L10N.register(
     "%s (invisible)" : "%s (osynlig)",
     "%s (static)" : "%s (statisk)",
     "No files in here" : "Inga filer kunde hittas",
-    "No entries found in this folder" : "nga Filer hittades i denna mapp",
+    "No entries found in this folder" : "Inga poster hittades i den här mappen",
     "Name" : "Namn",
     "Size" : "Storlek",
     "Modified" : "Ändrad"

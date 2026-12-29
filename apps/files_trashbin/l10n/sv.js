@@ -5,7 +5,7 @@ OC.L10N.register(
     "Couldn't restore %s" : "Kunde inte återställa %s",
     "Deleted files" : "Raderade filer",
     "Restore" : "Återskapa",
-    "Delete" : "Radera",
+    "Delete" : "Ta bort",
     "Delete permanently" : "Radera permanent",
     "Error" : "Fel",
     "This operation is forbidden" : "Denna operation är förbjuden",
