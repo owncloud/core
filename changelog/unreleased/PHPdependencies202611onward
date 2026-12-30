@@ -1,5 +1,7 @@
 Change: Update PHP dependencies
 
+Do not merge. This is a PR to run full-ci acceptance tests.
+
 The following have been updated:
 
  * composer/semver (3.5.2 to 3.6.2)
