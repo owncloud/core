@@ -29,7 +29,7 @@ OC.L10N.register(
     "Your Federated Cloud ID:" : "Ditt federerade moln-ID:",
     "Share it:" : "Dela detta:",
     "Add to your website" : "Lägg till på din hemsida",
-    "Share with me via ownCloud" : "Dela med mig via Owncloud",
+    "Share with me via ownCloud" : "Dela med mig via ownCloud",
     "HTML Code:" : "HTML-kod:",
     "Nothing to configure." : "Inget att konfigurera."
 },

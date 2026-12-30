@@ -100,7 +100,7 @@
     "Share API is disabled" : "Delnings-API:t är inaktiverat",
     "Wrong share ID, share doesn't exist" : "Fel delningsid, delning existerar inte",
     "Share points to a node not available" : "Delningen pekar på en nod som inte är tillgänglig",
-    "Could not delete share" : "Det gick inte att ta bort delningen",
+    "Could not delete share" : "Kunde inte ta bort delning",
     "Please specify a file or folder path" : "Vänligen ange en fil eller sökväg till mapp",
     "Wrong path, file/folder doesn't exist" : "Felaktig sökväg, fil/mapp existerar inte",
     "Invalid date, date format must be YYYY-MM-DD" : "Ogiltigt datum, datumformat måste vara YYYY-MM-DD",

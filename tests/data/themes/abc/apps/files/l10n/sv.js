@@ -56,7 +56,7 @@ OC.L10N.register(
     "{newName} already exists" : "{newName} finns redan",
     "Could not rename \"{fileName}\", it does not exist any more" : "Kan inte döpa om \"{fileName}\", filen finns inte längre",
     "The name \"{targetName}\" is already used in the folder \"{dir}\". Please choose a different name." : "Namnet \"{targetName}\" används redan i mappen \"{dir}\". Välj ett annat namn.",
-    "The file \"{fileName}\" is locked and can not be renamed." : "Filen \"{fileName}\" är låst och dess namn kan inte ändras.",
+    "The file \"{fileName}\" is locked and can not be renamed." : "Filen ”{fileName}” är låst och dess namn kan inte ändras.",
     "Could not rename \"{fileName}\"" : "Kan inte döpa om \"{fileName}\"",
     "Could not create file \"{file}\"" : "Kan inte skapa fil \"{fileName}\"",
     "Could not create file \"{file}\" because it already exists" : "Kan inte skapa fil \"{file}\" därför att den redan finns",
