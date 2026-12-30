@@ -31,7 +31,7 @@ use Sabre\HTTP\Request;
 use Sabre\HTTP\Response;
 use Test\TestCase;
 
-class PluginTest extends TestCase {
+class PublishingTest extends TestCase {
 	/** @var PublishPlugin */
 	private $plugin;
 	/** @var Server */
@@ -77,7 +77,7 @@ class PluginTest extends TestCase {
 		// setup request
 		$request = new Request('POST', '');
 		$request->addHeader('Content-Type', 'application/xml');
-		$request->setUrl('cal1');
+		$request->setUrl('/cal1');
 		$request->setBody('<o:publish-calendar xmlns:o="http://calendarserver.org/ns/"/>');
 		$response = new Response();
 		$this->plugin->httpPost($request, $response);
@@ -89,7 +89,7 @@ class PluginTest extends TestCase {
 		// setup request
 		$request = new Request('POST', '');
 		$request->addHeader('Content-Type', 'application/xml');
-		$request->setUrl('cal1');
+		$request->setUrl('/cal1');
 		$request->setBody('<o:unpublish-calendar xmlns:o="http://calendarserver.org/ns/"/>');
 		$response = new Response();
 		$this->plugin->httpPost($request, $response);
