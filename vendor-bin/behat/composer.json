@@ -6,7 +6,12 @@
                 "PKSA-csyb-yc4p-mnbs": "Arbitrary file include via unvalidated input passed to Carbon::setLocale",
                 "PKSA-f7y1-63y2-26n7": "isoFormat() and translatedFormat() take quadratic time in the length of the format string",
                 "PKSA-f9j7-4qg7-xnh7": "AbstractAggregateConnection::write() Re-Parses Its Buffer",
-                "PKSA-b567-hr8h-6y87": "Quadratic-time regex in MONITOR event parsing"
+                "PKSA-b567-hr8h-6y87": "Quadratic-time regex in MONITOR event parsing",
+                "PKSA-b3p7-s4gx-q5h5": "Quadratic CPU time in Carbon::translateTimeString() when parsing long localized dates and durations",
+                "PKSA-nd2j-dhbc-377c": "CarbonInterval::createFromFormat() takes quadratic time in format/interval length",
+                "PKSA-hqv4-17sz-1xjt": "TLS settings not applied to discovered cluster and replication nodes",
+                "PKSA-9dc3-9gw5-3ypy": "String client options can be called as PHP functions",
+                "PKSA-b9nx-czcm-7mvn": "Unread replies on persistent connections can leak or spoof responses across requests"
             }
         },
         "platform": {
