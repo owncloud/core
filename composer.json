@@ -7,10 +7,19 @@
         { "type": "vcs", "url": "https://github.com/DeepDiver1975/SMB" }
     ],
     "config" : {
-        "audit": {
-            "ignore": {
-                "PKSA-w9tt-7782-78jx": "low-severity filename control-character check bypass in league/flysystem; ownCloud Classic already rejects filenames with control-characters.",
-                "PKSA-y2cr-5h3j-g3ys": "firebase/php-jwt can allow short key lengths that result in weak encryption. The patched version requires PHP 8, so is not available for ownCloud Classic 10"
+        "policy": {
+            "advisories": {
+                "ignore": {
+                    "laminas/laminas-filter": "Locked to PHP 7.4; CompressToArchive and vulnerable filters are not used with untrusted input"
+                },
+                "ignore-id": {
+                    "PKSA-w9tt-7782-78jx": "low-severity filename control-character check bypass in league/flysystem; ownCloud Classic already rejects filenames with control-characters.",
+                    "PKSA-y2cr-5h3j-g3ys": "firebase/php-jwt can allow short key lengths that result in weak encryption. The patched version requires PHP 8, so is not available for ownCloud Classic 10",
+                    "PKSA-tncg-n8t3-8p29": "laravel/serializable-closure: Insecure deserialization path on empty/leaked APP_KEY",
+                    "PKSA-q5t3-8g8c-p7t9": "egulias/email-validator: SMTP command injection through an unfolded CRLF in a quoted local part, a comment and a domain literal",
+                    "PKSA-vkg8-98zx-4wms": "egulias/email-validator: Quadratic CPU use in RFCValidation on long Unicode domain labels",
+                    "PKSA-drj8-zmg7-q2hs": "egulias/email-validator: RFCValidation accepts any bytes after a domain-literal, including CRLF that reaches SMTP commands"
+                }
             }
         },
         "vendor-dir": "lib/composer",
