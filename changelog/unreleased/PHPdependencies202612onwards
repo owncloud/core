@@ -4,19 +4,32 @@ The following have been updated:
 
  * composer/semver (3.6.0 to 3.6.2)
 
- * guzzlehttp/guzzle (7.16.1 to 7.17.2)
+ * dg/composer-cleaner (v2.2.2 to v2.2.3)
 
- * guzzlehttp/promises (2.6.0 => 2.6.2)
+ * guzzlehttp/guzzle (7.16.1 to 7.19.2)
 
- * guzzlehttp/psr7 (2.13.3 to 2.13.7)
+ * guzzlehttp/promises (2.6.0 => 2.6.5)
+
+ * guzzlehttp/psr7 (2.13.3 to 2.13.9)
 
  * mikey179/vfsstream (v1.6.12 to v1.6.13)
 
- * phpseclib/phpseclib (3.0.58 to 3.0.59)
+ * pear/pear-core-minimal (v1.10.18 to v1.10.19)
 
- * rhukster/dom-sanitizer (1.0.20 to 1.0.21)
+ * phpseclib/phpseclib (3.0.58 to 3.0.60)
 
- * symfony/routing (v5.4.56 to v5.4.57)
+ * rhukster/dom-sanitizer (1.0.20 to 1.0.24)
+
+ * sabre/event (5.1.9 to 5.1.10)
+
+ * sabre/http (5.1.13 to 5.1.14)
+
+ * sabre/uri (2.3.4 to 2.3.8)
+
+ * symfony/routing (v5.4.56 to v5.4.59)
+
+ * symfony/string (v5.4.47 to v5.4.59)
 
 https://github.com/owncloud/core/pull/42003
 https://github.com/owncloud/core/pull/42025
+https://github.com/owncloud/core/pull/42036
