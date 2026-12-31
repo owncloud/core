@@ -295,7 +295,7 @@ OC.L10N.register(
     "We recommend to enable system cron as any other cron method has possible performance and reliability implications." : "Vi rekommenderar att system-cron aktiveras eftersom andra cron-metoder kan påverka prestanda och tillförlitlighet.",
     "It was not possible to execute the cronjob via CLI. The following technical errors have appeared:" : "Det gick inte att köra cron-jobbet via CLI. Följande tekniska fel har uppstått:",
     "Please double check the <a target=\"_blank\" rel=\"noreferrer\" href=\"%s\">installation guides ↗</a>, and check for any errors or warnings in the <a href=\"#log-section\">log</a>." : "Var god dubbelkontrollera <a target=\"_blank\" rel=\"noreferrer\" href=\"%s\"> installationsguiden ↗</a>, och kontrollera efter några fel eller varningar i <a href=\"#log-section\"> logfilen</a>.",
-    "All checks passed." : "Alla kontroller lyckades!",
+    "All checks passed." : "Alla kontroller godkändes.",
     "System Status" : "Systemstatus",
     "Tips & tricks" : "Tips & tricks",
     "How to do backups" : "Hur man skapar säkerhetskopior",

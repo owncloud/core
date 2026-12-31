@@ -23,8 +23,8 @@
     "%s (restricted)" : "%s (จำกัดสิทธิ์)",
     "%s (invisible)" : "%s (ซ่อนไว้)",
     "%s (static)" : "%s (คงที่)",
-    "No files in here" : "ไม่มีไฟล์ใดๆ ในที่นี้",
-    "No entries found in this folder" : "ไม่พบรายการใดๆ ในโฟลเดอร์นี้",
+    "No files in here" : "ไม่มีไฟล์ใด ๆ ในที่นี้",
+    "No entries found in this folder" : "ไม่พบรายการใด ๆ ในโฟลเดอร์นี้",
     "Name" : "ชื่อ",
     "Size" : "ขนาด",
     "Modified" : "แก้ไขเมื่อ"
