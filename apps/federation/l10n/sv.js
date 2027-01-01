@@ -2,7 +2,7 @@ OC.L10N.register(
     "federation",
     {
     "Server added to the list of trusted ownClouds" : "Servern är tillagd till listan över pålitliga ownCloud-servrar",
-    "Server is already in the list of trusted servers." : "Servern finns redan i listan",
+    "Server is already in the list of trusted servers." : "Servern finns redan i listan.",
     "No ownCloud server found" : "Ingen ownCloud-server kunde hittas",
     "Could not add server" : "Kunde inte lägga till server",
     "Federation" : "Federerad delning",

@@ -75,7 +75,7 @@
         "christophwurst/id3parser": "^0.1.4",
         "composer/semver": "^3.4",
         "deepdiver/zipstreamer": "^3.0",
-        "dg/composer-cleaner": "^2.2",
+        "dg/composer-cleaner": "^2.3",
         "doctrine/dbal": "^3.10",
         "firebase/php-jwt": "^7.0",
         "google/apiclient": "^2.19",
