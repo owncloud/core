@@ -240,7 +240,6 @@ class Storage {
 
 	/**
 	 * Called after the file is written to create meta-data for the current file
-	 * @param string $filename
 	 * @throws \Exception
 	 */
 	public static function postStore(string $filename) {

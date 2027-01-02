@@ -165,8 +165,6 @@ interface ISystemTagManager {
 	/**
 	 * Verify if users of group can use static tags
 	 *
-	 * @param ISystemTag $tag
-	 * @param IUser $user
 	 * @return bool, true if user of group can use static tags, else false
 	 * @since 10.0.11
 	 */

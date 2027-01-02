@@ -34,10 +34,6 @@ class Enable extends Command {
 	/** @var IManager */
 	protected $encryptionManager;
 
-	/**
-	 * @param IConfig $config
-	 * @param IManager $encryptionManager
-	 */
 	public function __construct(IConfig $config, IManager $encryptionManager) {
 		parent::__construct();
 

@@ -153,9 +153,6 @@ class Request implements ArrayAccess, Countable, IRequest {
 			$this->query = $qs;
 		}
 	}
-	/**
-	 * @param array $parameters
-	 */
 	public function setUrlParameters(array $parameters): void {
 		$this->items['urlParams'] = $parameters;
 		$this->items['parameters'] = \array_merge(
@@ -291,7 +288,6 @@ class Request implements ArrayAccess, Countable, IRequest {
 	 *
 	 * This method returns null if the header did not exist.
 	 *
-	 * @param string $name
 	 * @return string|null
 	 */
 	public function getHeader(string $name): ?string {

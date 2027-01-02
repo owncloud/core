@@ -61,9 +61,6 @@ class CommentsPlugin extends ServerPlugin {
 
 	/**
 	 * Comments plugin
-	 *
-	 * @param ICommentsManager $commentsManager
-	 * @param IUserSession $userSession
 	 */
 	public function __construct(ICommentsManager $commentsManager, IUserSession $userSession) {
 		$this->commentsManager = $commentsManager;
@@ -78,7 +75,6 @@ class CommentsPlugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param Server $server
 	 * @return void
 	 */
 	public function initialize(Server $server) {

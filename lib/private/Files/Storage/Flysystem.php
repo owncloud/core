@@ -46,8 +46,6 @@ abstract class Flysystem extends Common {
 
 	/**
 	 * Initialize the storage backend with a flysystem adapter
-	 *
-	 * @param \League\Flysystem\AdapterInterface $adapter
 	 */
 	protected function buildFlySystem(AdapterInterface $adapter) {
 		$this->flysystem = new Filesystem($adapter);

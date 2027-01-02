@@ -649,8 +649,6 @@ class AuthTest extends TestCase {
 
 	/**
 	 * @dataProvider providesHeaders
-	 * @param $expectedHeader
-	 * @param $requestWith
 	 */
 	public function testChallenge($expectedHeader, $requestWith) {
 		$request = $this->createMock(RequestInterface::class);

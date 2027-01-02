@@ -82,7 +82,6 @@ interface IShare {
 	/**
 	 * Set the node of the file/folder that is shared
 	 *
-	 * @param Node $node
 	 * @return \OCP\Share\IShare The modified object
 	 * @since 9.0.0
 	 */
@@ -195,7 +194,6 @@ interface IShare {
 	/**
 	 * Set share attributes
 	 *
-	 * @param IAttributes $attributes
 	 * @since 10.2.0
 	 * @return IShare The modified object
 	 */
@@ -318,7 +316,6 @@ interface IShare {
 	/**
 	 * Set the time this share was created
 	 *
-	 * @param \DateTime $shareTime
 	 * @return \OCP\Share\IShare The modified object
 	 * @since 9.0.0
 	 */

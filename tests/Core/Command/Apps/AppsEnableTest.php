@@ -43,8 +43,6 @@ class AppsEnableTest extends TestCase {
 
 	/**
 	 * @dataProvider providesAppIds
-	 * @param $appId
-	 * @param $expectedOutput
 	 * @param string|null $group
 	 */
 	public function testCommandInput($appId, $expectedOutput, $group = null) {

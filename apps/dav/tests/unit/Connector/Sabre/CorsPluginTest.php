@@ -258,11 +258,6 @@ class CorsPluginTest extends TestCase {
 
 	/**
 	 * @dataProvider optionsCases
-	 * @param $allowedDomains
-	 * @param $hasUser
-	 * @param $requestHeaders
-	 * @param $expectedStatus
-	 * @param array $expectedHeaders
 	 * @param bool $expectDavHeaders
 	 */
 	public function testOptionsHeaders($allowedDomains, $hasUser, $requestHeaders, $expectedStatus, array $expectedHeaders, $expectDavHeaders = false) {
@@ -305,8 +300,6 @@ class CorsPluginTest extends TestCase {
 
 	/**
 	 * @dataProvider providesOriginUrls
-	 * @param $expectedValue
-	 * @param $url
 	 */
 	public function testExtensionRequests($expectedValue, $url) {
 		$plugin = new CorsPlugin($this->createMock(IUserSession::class));

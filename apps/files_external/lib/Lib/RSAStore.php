@@ -64,10 +64,6 @@ class RSAStore {
 		self::$rsaStore = $rsaStore;
 	}
 
-	/**
-	 * @param ICredentialsManager $credentialsManager
-	 * @param IConfig $config
-	 */
 	public function __construct(ICredentialsManager $credentialsManager, IConfig $config) {
 		$this->credentialsManager = $credentialsManager;
 		$this->config = $config;

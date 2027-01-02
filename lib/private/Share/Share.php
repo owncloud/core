@@ -727,7 +727,6 @@ class Share extends Constants {
 	 * @param string $shareWith User or group the item is being shared with
 	 * @param int $permissions CRUDS
 	 * @param string $itemSourceName
-	 * @param \DateTime $expirationDate
 	 * @param bool $passwordChanged
 	 * @return boolean|string Returns true on success or false on failure, Returns token on success for links
 	 * @throws \OC\HintException when the share type is remote and the shareWith is invalid
@@ -1556,7 +1555,6 @@ class Share extends Constants {
 	/**
 	 * Retrieve the owner of a connection
 	 *
-	 * @param IDBConnection $connection
 	 * @param int $shareId
 	 * @throws \Exception
 	 * @return string uid of share owner
@@ -1581,9 +1579,6 @@ class Share extends Constants {
 	/**
 	 * Set password for a public link share
 	 *
-	 * @param IUserSession $userSession
-	 * @param IDBConnection $connection
-	 * @param IConfig $config
 	 * @param int $shareId
 	 * @param string $password
 	 * @throws \Exception
@@ -2664,7 +2659,6 @@ class Share extends Constants {
 
 	/**
 	 *
-	 * @param array $shareData
 	 * @return mixed false in case of a failure or the id of the new share
 	 */
 	private static function insertShare(array $shareData) {
@@ -2711,7 +2705,6 @@ class Share extends Constants {
 	/**
 	 * In case a password protected link is not yet authenticated this function will return false
 	 *
-	 * @param array $linkItem
 	 * @return boolean
 	 */
 	public static function checkPasswordProtectedShare(array $linkItem) {
@@ -3041,7 +3034,6 @@ class Share extends Constants {
 	}
 
 	/**
-	 * @param IConfig $config
 	 * @return bool
 	 */
 	public static function enforcePassword(IConfig $config) {
@@ -3097,7 +3089,6 @@ class Share extends Constants {
 	}
 
 	/**
-	 * @param $user
 	 * @return Group[]
 	 */
 	private static function getGroupsForUser($user) {
@@ -3108,7 +3099,6 @@ class Share extends Constants {
 	}
 
 	/**
-	 * @param $group
 	 * @return mixed
 	 */
 	private static function usersInGroup($group) {

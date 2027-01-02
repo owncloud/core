@@ -55,7 +55,6 @@ class UserGlobalStoragesController extends StoragesController {
 	 * @param IRequest $request request object
 	 * @param IL10N $l10n l10n service
 	 * @param IUserGlobalStoragesService $userGlobalStoragesService storage service
-	 * @param IUserSession $userSession
 	 */
 	public function __construct(
 		$AppName,
@@ -195,8 +194,6 @@ class UserGlobalStoragesController extends StoragesController {
 
 	/**
 	 * Remove sensitive data from a IStorageConfig before returning it to the user
-	 *
-	 * @param IStorageConfig $storage
 	 */
 	protected function sanitizeStorage(IStorageConfig $storage) {
 		$storage->setBackendOptions([]);

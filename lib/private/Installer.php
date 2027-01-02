@@ -477,7 +477,6 @@ class Installer {
 	 *
 	 * @param string $appId
 	 * @param string $appDir the verified app folder
-	 * @param array $integrityResult
 	 */
 	private static function storeVerificationResult($appId, $appDir, array $integrityResult) {
 		// We can't trust the parsed info.xml file as it may have been tampered
@@ -669,9 +668,6 @@ class Installer {
 		return $info['id'];
 	}
 
-	/**
-	 * @param $script
-	 */
 	private static function includeAppScript($script) {
 		if (\file_exists($script)) {
 			include $script;

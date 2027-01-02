@@ -32,7 +32,6 @@ trait MoveFromCacheTrait {
 	 * store meta data for a file or folder
 	 *
 	 * @param string $file
-	 * @param array $data
 	 *
 	 * @return int file id
 	 * @throws \RuntimeException
@@ -42,7 +41,6 @@ trait MoveFromCacheTrait {
 	/**
 	 * Move a file or folder in the cache
 	 *
-	 * @param \OCP\Files\Cache\ICache $sourceCache
 	 * @param string $sourcePath
 	 * @param string $targetPath
 	 */
@@ -57,8 +55,6 @@ trait MoveFromCacheTrait {
 	/**
 	 * Copy a file or folder in the cache
 	 *
-	 * @param \OCP\Files\Cache\ICache $sourceCache
-	 * @param ICacheEntry $sourceEntry
 	 * @param string $targetPath
 	 */
 	public function copyFromCache(ICache $sourceCache, ICacheEntry $sourceEntry, $targetPath) {

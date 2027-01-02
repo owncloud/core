@@ -46,8 +46,6 @@ class RouterTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider providesWebRoot
-	 * @param $expectedBase
-	 * @param $webRoot
 	 */
 	public function testWebRootSetup($expectedBase, $webRoot) {
 		$router = new Router($this->l, $webRoot);

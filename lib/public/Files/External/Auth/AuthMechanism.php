@@ -109,7 +109,6 @@ abstract class AuthMechanism implements \JsonSerializable {
 	/**
 	 * Check if parameters are satisfied in a IStorageConfig
 	 *
-	 * @param IStorageConfig $storage
 	 * @return bool
 	 * @since 10.0
 	 */

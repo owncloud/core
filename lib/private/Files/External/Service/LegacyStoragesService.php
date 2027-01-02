@@ -39,9 +39,6 @@ class LegacyStoragesService {
 	 */
 	private $legacyUtil;
 
-	/**
-	 * @param IStoragesBackendService $backendService
-	 */
 	public function __construct(IStoragesBackendService $backendService) {
 		$this->backendService = $backendService;
 		$this->legacyUtil = new LegacyUtil();

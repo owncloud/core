@@ -92,7 +92,6 @@ class LocaleHelper {
 	/**
 	 * Get available languages split to the current, common and the rest
 	 *
-	 * @param IFactory $langFactory
 	 * @param string $activeLangCode
 	 *
 	 * @return array

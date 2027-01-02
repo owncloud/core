@@ -36,7 +36,6 @@ class Delete extends Command {
 	private $userManager;
 
 	/**
-	 * @param IUserManager $userManager
 	 * @param IRootFolder $rootFolder
 	 */
 	public function __construct(IUserManager $userManager) {

@@ -408,7 +408,6 @@ class View {
 	}
 
 	/**
-	 * @param $handle
 	 * @return mixed
 	 */
 	public function readdir($handle) {

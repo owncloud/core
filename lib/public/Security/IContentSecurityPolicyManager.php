@@ -43,7 +43,6 @@ interface IContentSecurityPolicyManager {
 	 * Do think twice before adding whitelisting resources. Please do also note
 	 * that it is not possible to use the `disallowXYZ` functions.
 	 *
-	 * @param EmptyContentSecurityPolicy $policy
 	 * @since 9.0.0
 	 */
 	public function addDefaultPolicy(EmptyContentSecurityPolicy $policy);

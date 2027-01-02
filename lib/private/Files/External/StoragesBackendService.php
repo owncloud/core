@@ -51,9 +51,6 @@ class StoragesBackendService implements IStoragesBackendService {
 	/** @var IAuthMechanismProvider[] */
 	private $authMechanismProviders = [];
 
-	/**
-	 * @param StoragesBackendChecker $storagesBackendChecker
-	 */
 	public function __construct(
 		StoragesBackendChecker $storagesBackendChecker
 	) {
@@ -64,7 +61,6 @@ class StoragesBackendService implements IStoragesBackendService {
 	 * Register a backend provider
 	 *
 	 * @since 9.1.0
-	 * @param IBackendProvider $provider
 	 */
 	public function registerBackendProvider(IBackendProvider $provider) {
 		$this->backendProviders[] = $provider;
@@ -81,7 +77,6 @@ class StoragesBackendService implements IStoragesBackendService {
 	 * Register an auth mechanism provider
 	 *
 	 * @since 9.1.0
-	 * @param IAuthMechanismProvider $provider
 	 */
 	public function registerAuthMechanismProvider(IAuthMechanismProvider $provider) {
 		$this->authMechanismProviders[] = $provider;
@@ -98,7 +93,6 @@ class StoragesBackendService implements IStoragesBackendService {
 	 * Register a backend
 	 *
 	 * @deprecated 9.1.0 use registerBackendProvider()
-	 * @param Backend $backend
 	 */
 	public function registerBackend(Backend $backend) {
 		if (!$this->isAllowedUserBackend($backend)) {
@@ -125,7 +119,6 @@ class StoragesBackendService implements IStoragesBackendService {
 	 * Register an authentication mechanism
 	 *
 	 * @deprecated 9.1.0 use registerAuthMechanismProvider()
-	 * @param AuthMechanism $authMech
 	 */
 	public function registerAuthMechanism(AuthMechanism $authMech) {
 		if (!$this->isAllowedAuthMechanism($authMech)) {
@@ -233,7 +226,6 @@ class StoragesBackendService implements IStoragesBackendService {
 	/**
 	 * Check a backend if a user is allowed to mount it
 	 *
-	 * @param Backend $backend
 	 * @return bool
 	 */
 	protected function isAllowedUserBackend(Backend $backend) {
@@ -242,7 +234,6 @@ class StoragesBackendService implements IStoragesBackendService {
 
 	/**
 	 * Checks if the admin is allowed to mount the backend
-	 * @param Backend $backend
 	 * @return bool
 	 */
 	protected function isAllowedAdminBackend(Backend $backend) {
@@ -252,7 +243,6 @@ class StoragesBackendService implements IStoragesBackendService {
 	/**
 	 * Check an authentication mechanism if a user is allowed to use it
 	 *
-	 * @param AuthMechanism $authMechanism
 	 * @return bool
 	 */
 	protected function isAllowedAuthMechanism(AuthMechanism $authMechanism) {

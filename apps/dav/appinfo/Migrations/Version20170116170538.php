@@ -29,10 +29,6 @@ use OCP\Migration\ISchemaMigration;
  * Add fileid field to this table if needed
  */
 class Version20170116170538 implements ISchemaMigration {
-	/**
-	 * @param Schema $schema
-	 * @param string $prefix
-	 */
 	private function createPropertiesTable(Schema $schema, string $prefix): void {
 		$table = $schema->createTable("{$prefix}properties");
 		$table->addColumn('id', 'integer', [
@@ -58,10 +54,6 @@ class Version20170116170538 implements ISchemaMigration {
 		$table->addIndex(['fileid'], 'fileid_index');
 	}
 
-	/**
-	 * @param Schema $schema
-	 * @param array $options
-	 */
 	public function changeSchema(Schema $schema, array $options): void {
 		$prefix = $options['tablePrefix'];
 

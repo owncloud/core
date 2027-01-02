@@ -79,13 +79,6 @@ class Hooks {
 	/**
 	 * Hooks constructor.
 	 *
-	 * @param IRootFolder $rootFolder
-	 * @param IURLGenerator $urlGenerator
-	 * @param EventDispatcher $eventDispatcher
-	 * @param \OCP\Share\IManager $shareManager
-	 * @param NotificationPublisher $notificationPublisher
-	 * @param ActivityManager $activityManager
-	 * @param SharingAllowlist $sharingAllowlist
 	 * @param IUserSession|null $userSession
 	 */
 	public function __construct(

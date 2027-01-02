@@ -80,7 +80,6 @@ class Tree extends \Sabre\DAV\Tree {
 	 *
 	 * @param string $sourcePath
 	 * @param string $destinationPath
-	 * @param int $depth
 	 */
 	public function copy($sourcePath, $destinationPath, int $depth = \Sabre\DAV\Server::DEPTH_INFINITY): void {
 		$sourceNode = $this->getNodeForPath($sourcePath);
@@ -116,7 +115,6 @@ class Tree extends \Sabre\DAV\Tree {
 	}
 
 	/**
-	 * @param string $treePath
 	 * @return string
 	 */
 	private function treePathToHookPath(string $treePath) {

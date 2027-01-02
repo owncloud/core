@@ -50,7 +50,6 @@ class AppEnabledPlugin extends ServerPlugin {
 
 	/**
 	 * @param string $app
-	 * @param \OCP\App\IAppManager $appManager
 	 */
 	public function __construct($app, IAppManager $appManager) {
 		$this->app = $app;
@@ -65,7 +64,6 @@ class AppEnabledPlugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {

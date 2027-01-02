@@ -74,7 +74,6 @@ class OC_Mount_Config extends \OC\Files\External\LegacyUtil {
 	/**
 	 * Returns a dependency missing message
 	 *
-	 * @param \OCP\IL10N $l
 	 * @param string $module
 	 * @param string $backend
 	 * @return string

@@ -38,7 +38,6 @@ interface IManager {
 	/**
 	 * Create a Share
 	 *
-	 * @param IShare $share
 	 * @return IShare The share object
 	 * @throws GenericShareException If $share requirements do not match
 	 * @since 9.0.0
@@ -50,7 +49,6 @@ interface IManager {
 	 * The target of the share can't be changed this way: use moveShare
 	 * The share can't be removed this way (permission 0): use deleteShare
 	 *
-	 * @param IShare $share
 	 * @param Boolean $skipExpirationValidation
 	 * @return IShare The share object
 	 * @throws \InvalidArgumentException If $share is a link share or the $recipient does not match
@@ -62,7 +60,6 @@ interface IManager {
 	/**
 	 * Delete a share
 	 *
-	 * @param IShare $share
 	 * @throws ShareNotFound
 	 * @since 9.0.0
 	 */
@@ -74,7 +71,6 @@ interface IManager {
 	 * the users in a groups deletes that share. But the provider should
 	 * handle this.
 	 *
-	 * @param IShare $share
 	 * @param string $recipientId
 	 * @since 9.0.0
 	 */
@@ -84,7 +80,6 @@ interface IManager {
 	 * Move the share as a recipient of the share.
 	 * This is updating the share target. So where the recipient has the share mounted.
 	 *
-	 * @param IShare $share
 	 * @param string $recipientId
 	 * @return IShare
 	 * @throws \InvalidArgumentException If $share is a link share or the $recipient does not match
@@ -122,7 +117,6 @@ interface IManager {
 	/**
 	 * Transfer shares from oldOwner to newOwner. Both old and new owners are uid
 	 *
-	 * @param IShare $share
 	 * @param string $oldOwner - is the previous owner of the share, the uid string
 	 * @param string $newOwner - is the new owner of the share, the uid string
 	 * @param string $finalTarget - is the target folder where share has to be moved
@@ -185,7 +179,6 @@ interface IManager {
 	/**
 	 * Get shares for a given path
 	 *
-	 * @param Node $path
 	 * @return \OCP\Share\IShare[]
 	 * @since 10.6.0
 	 */
@@ -230,7 +223,6 @@ interface IManager {
 	/**
 	 * Verify the password of a public share
 	 *
-	 * @param IShare $share
 	 * @param string $password
 	 * @return bool
 	 * @since 9.0.0
@@ -400,7 +392,6 @@ interface IManager {
 	/**
 	 * Updates the share entry of the given recipient
 	 *
-	 * @param IShare $share
 	 * @param string $recipientId
 	 * @throws \InvalidArgumentException If $share is a link share or the $recipient does not match
 	 * @since 10.0.9

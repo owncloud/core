@@ -50,8 +50,6 @@ class ThemeService implements IThemeService {
 	 * ThemeService constructor.
 	 *
 	 * @param string $themeName
-	 * @param IAppManager $appManager
-	 * @param EnvironmentHelper $environmentHelper
 	 */
 	public function __construct(
 		$themeName,

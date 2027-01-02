@@ -54,8 +54,6 @@ class CapabilitiesManager {
 	 * capabilities are actually requested
 	 *
 	 * $callable has to return an instance of OCP\Capabilities\ICapability
-	 *
-	 * @param \Closure $callable
 	 */
 	public function registerCapability(\Closure $callable) {
 		\array_push($this->capabilities, $callable);

@@ -37,7 +37,6 @@ class RootCollection extends AbstractPrincipalCollection {
 	 * at least contain a uri item. Other properties may or may not be
 	 * supplied by the authentication backend.
 	 *
-	 * @param array $principalInfo
 	 * @return INode
 	 */
 	public function getChildForPrincipal(array $principalInfo) {

@@ -56,8 +56,6 @@ class RemoteOcsController extends OCSController {
 	 * RemoteOcsController constructor.
 	 *
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param Manager $externalManager
 	 * @param IConfig config
 	 * @param ILogger $loggar
 	 * @param string $uid

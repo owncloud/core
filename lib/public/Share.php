@@ -406,7 +406,6 @@ class Share extends \OC\Share\Constants {
 	/**
 	 * In case a password protected link is not yet authenticated this function will return false
 	 *
-	 * @param array $linkItem
 	 * @return bool
 	 * @since 7.0.0
 	 */

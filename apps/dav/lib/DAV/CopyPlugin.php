@@ -47,9 +47,6 @@ class CopyPlugin extends ServerPlugin {
 	/** @var Server */
 	private $server;
 
-	/**
-	 * @param Server $server
-	 */
 	public function initialize(Server $server) {
 		$this->server = $server;
 		$server->on('method:COPY', [$this, 'httpCopy'], 90);
@@ -58,8 +55,6 @@ class CopyPlugin extends ServerPlugin {
 	/**
 	 * WebDAV HTTP COPY method
 	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return bool
 	 * @throws Forbidden
 	 */

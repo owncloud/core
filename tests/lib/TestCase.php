@@ -168,9 +168,6 @@ abstract class TestCase extends BaseTestCase {
 	/**
 	 * Allows us to test private methods/properties
 	 *
-	 * @param $object
-	 * @param $methodName
-	 * @param array $parameters
 	 * @return mixed
 	 */
 	protected static function invokePrivate($object, $methodName, array $parameters = []): mixed {
@@ -268,8 +265,6 @@ abstract class TestCase extends BaseTestCase {
 
 	/**
 	 * Remove all entries from the share table
-	 *
-	 * @param IQueryBuilder $queryBuilder
 	 */
 	protected static function tearDownAfterClassCleanShares(IQueryBuilder $queryBuilder) {
 		$queryBuilder->delete('share')
@@ -278,8 +273,6 @@ abstract class TestCase extends BaseTestCase {
 
 	/**
 	 * Remove all entries from the storages table
-	 *
-	 * @param IQueryBuilder $queryBuilder
 	 */
 	protected static function tearDownAfterClassCleanStorages(IQueryBuilder $queryBuilder) {
 		$queryBuilder->delete('storages')
@@ -288,8 +281,6 @@ abstract class TestCase extends BaseTestCase {
 
 	/**
 	 * Remove all entries from the filecache table
-	 *
-	 * @param IQueryBuilder $queryBuilder
 	 */
 	protected static function tearDownAfterClassCleanFileCache(IQueryBuilder $queryBuilder) {
 		$queryBuilder->delete('filecache')
@@ -496,8 +487,6 @@ abstract class TestCase extends BaseTestCase {
 	 * Takes a string that might be formatted with new-lines and indented with spaces or tabs.
 	 * Returns a one-line string without the new-lines or indenting.
 	 * The returned string has equivalent functionality as HTML.
-	 *
-	 * @param string $inputHtml
 	 *
 	 * @return string
 	 */

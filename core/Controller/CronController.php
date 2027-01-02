@@ -40,10 +40,6 @@ class CronController extends Controller {
 	 * CronController constructor.
 	 *
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IConfig $config
-	 * @param ILogger $logger
-	 * @param IJobList $jobList
 	 */
 	public function __construct(
 		$appName,

@@ -44,7 +44,6 @@ interface IPreview {
 	 * $callable has to return an instance of \OCP\Preview\IProvider
 	 *
 	 * @param string $mimeTypeRegex Regex with the mime types that are supported by this provider
-	 * @param \Closure $callable
 	 * @return void
 	 * @since 8.1.0
 	 */
@@ -86,7 +85,6 @@ interface IPreview {
 	/**
 	 * Check if a preview can be generated for a file
 	 *
-	 * @param \OCP\Files\FileInfo $file
 	 * @return bool
 	 * @since 8.0.0
 	 */

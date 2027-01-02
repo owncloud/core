@@ -55,9 +55,6 @@ class DisableExtraThemes implements IRepairStep {
 		return 'Disable extra themes';
 	}
 
-	/**
-	 * @param IOutput $out
-	 */
 	public function run(IOutput $out) {
 		$enabledThemes = $this->getEnabledAppThemes();
 

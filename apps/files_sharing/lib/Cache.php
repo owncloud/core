@@ -59,8 +59,6 @@ class Cache extends CacheJail {
 
 	/**
 	 * @param \OCA\Files_Sharing\SharedStorage $storage
-	 * @param IStorage $sourceStorage
-	 * @param ICacheEntry $sourceRootInfo
 	 */
 	public function __construct($storage, IStorage $sourceStorage, ICacheEntry $sourceRootInfo) {
 		$this->storage = $storage;

@@ -59,13 +59,6 @@ class Setup {
 	/** @var ISecureRandom */
 	protected $random;
 
-	/**
-	 * @param IConfig $config
-	 * @param IniGetWrapper $iniWrapper
-	 * @param \OC_Defaults $defaults
-	 * @param ILogger $logger
-	 * @param ISecureRandom $random
-	 */
 	public function __construct(
 		IConfig $config,
 		IniGetWrapper $iniWrapper,
@@ -93,7 +86,6 @@ class Setup {
 	/**
 	 * Wrapper around the "class_exists" PHP function to be able to mock it
 	 *
-	 * @param string $name
 	 * @return bool
 	 */
 	protected function IsClassExisting(string $name): bool {
@@ -103,7 +95,6 @@ class Setup {
 	/**
 	 * Wrapper around the "is_callable" PHP function to be able to mock it
 	 *
-	 * @param string $name
 	 * @return bool
 	 */
 	protected function is_callable(string $name): bool {
@@ -122,7 +113,6 @@ class Setup {
 	/**
 	 * Get the available and supported databases of this instance
 	 *
-	 * @param bool $allowAllDatabases
 	 * @return array
 	 * @throws Exception
 	 */

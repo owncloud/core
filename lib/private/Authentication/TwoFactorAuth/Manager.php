@@ -56,14 +56,6 @@ class Manager {
 	/** @var ILogger */
 	private $logger;
 
-	/**
-	 * @param AppManager $appManager
-	 * @param ISession $session
-	 * @param IGroupManager $groupManager
-	 * @param IConfig $config
-	 * @param IRequest $request
-	 * @param ILogger $logger
-	 */
 	public function __construct(AppManager $appManager, ISession $session, IGroupManager $groupManager, IConfig $config, IRequest $request, ILogger $logger) {
 		$this->appManager = $appManager;
 		$this->session = $session;
@@ -76,7 +68,6 @@ class Manager {
 	/**
 	 * Determine whether the user must provide a second factor challenge
 	 *
-	 * @param IUser $user
 	 * @return boolean
 	 */
 	public function isTwoFactorAuthenticated(IUser $user) {
@@ -105,8 +96,6 @@ class Manager {
 
 	/**
 	 * Disable 2FA checks for the given user
-	 *
-	 * @param IUser $user
 	 */
 	public function disableTwoFactorAuthentication(IUser $user) {
 		$this->config->setUserValue($user->getUID(), 'core', 'two_factor_auth_disabled', 1);
@@ -114,8 +103,6 @@ class Manager {
 
 	/**
 	 * Enable all 2FA checks for the given user
-	 *
-	 * @param IUser $user
 	 */
 	public function enableTwoFactorAuthentication(IUser $user) {
 		$this->config->deleteUserValue($user->getUID(), 'core', 'two_factor_auth_disabled');
@@ -124,7 +111,6 @@ class Manager {
 	/**
 	 * Get a 2FA provider by its ID
 	 *
-	 * @param IUser $user
 	 * @param string $challengeProviderId
 	 * @return IProvider|null
 	 */
@@ -136,7 +122,6 @@ class Manager {
 	/**
 	 * Get the list of 2FA providers for the given user
 	 *
-	 * @param IUser $user
 	 * @return IProvider[]
 	 */
 	public function getProviders(IUser $user) {
@@ -189,7 +174,6 @@ class Manager {
 	 * Verify the given challenge
 	 *
 	 * @param string $providerId
-	 * @param IUser $user
 	 * @param string $challenge
 	 * @return boolean
 	 */
@@ -222,8 +206,6 @@ class Manager {
 
 	/**
 	 * Prepare the 2FA login (set session value)
-	 *
-	 * @param IUser $user
 	 */
 	public function prepareTwoFactorLogin(IUser $user) {
 		$this->session->set(self::SESSION_UID_KEY, $user->getUID());

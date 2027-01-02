@@ -759,7 +759,6 @@ class SMB extends StorageAdapter {
 	 * if smb.logging.enable is set to true in the config will log a leave line
 	 * with the given function, the return value or the exception
 	 *
-	 * @param $function
 	 * @param mixed $result an exception will be logged and then returned
 	 * @return mixed
 	 */

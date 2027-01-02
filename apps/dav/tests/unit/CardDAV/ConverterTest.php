@@ -98,8 +98,6 @@ class ConverterTest extends TestCase {
 
 	/**
 	 * @dataProvider providesNames
-	 * @param $expected
-	 * @param $fullName
 	 */
 	public function testNameSplitter($expected, $fullName) {
 		$converter = new Converter();
@@ -117,9 +115,6 @@ class ConverterTest extends TestCase {
 	}
 
 	/**
-	 * @param $displayName
-	 * @param $eMailAddress
-	 * @param $cloudId
 	 * @return IUser | PHPUnit\Framework\MockObject\MockObject
 	 */
 	protected function getUserMock($displayName, $eMailAddress, $cloudId) {

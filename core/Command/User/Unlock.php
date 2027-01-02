@@ -31,9 +31,6 @@ class Unlock extends Command {
 	/** @var AccountLockout */
 	protected $accountLockout;
 
-	/**
-	 * @param AccountLockout $accountLockout
-	 */
 	public function __construct(AccountLockout $accountLockout) {
 		$this->accountLockout = $accountLockout;
 		parent::__construct();

@@ -40,7 +40,6 @@ class MountProvider implements IMountProvider {
 	private $managerProvider;
 
 	/**
-	 * @param \OCP\IDBConnection $connection
 	 * @param callable $managerProvider due to setup order we need a callable that return the manager instead of the manager itself
 	 */
 	public function __construct(IDBConnection $connection, callable $managerProvider) {

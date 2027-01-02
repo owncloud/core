@@ -47,9 +47,7 @@ class Option extends Config {
 	}
 
 	/**
-	 * @param IStorageConfig $mount
 	 * @param string $key
-	 * @param OutputInterface $output
 	 */
 	protected function getOption(IStorageConfig $mount, $key, OutputInterface $output) {
 		$value = $mount->getMountOption($key);
@@ -60,10 +58,8 @@ class Option extends Config {
 	}
 
 	/**
-	 * @param IStorageConfig $mount
 	 * @param string $key
 	 * @param string $value
-	 * @param OutputInterface $output
 	 */
 	protected function setOption(IStorageConfig $mount, $key, $value, OutputInterface $output) {
 		$decoded = \json_decode($value, true);

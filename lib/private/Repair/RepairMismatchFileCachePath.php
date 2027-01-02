@@ -61,9 +61,6 @@ class RepairMismatchFileCachePath implements IRepairStep {
 	/** @var IConfig */
 	protected $config;
 
-	/**
-	 * @param \OCP\IDBConnection $connection
-	 */
 	public function __construct(
 		IDBConnection $connection,
 		IMimeTypeLoader $mimeLoader,
@@ -287,7 +284,6 @@ class RepairMismatchFileCachePath implements IRepairStep {
 	 * Repair all entries for which the parent entry exists but the path
 	 * value doesn't match the parent's path.
 	 *
-	 * @param IOutput $out
 	 * @param int|null $storageNumericId storage to fix or null for all
 	 * @return int[] storage numeric ids that were targets to a move and needs further fixing
 	 */
@@ -544,8 +540,6 @@ class RepairMismatchFileCachePath implements IRepairStep {
 	 * The purpose of this function is to let execute the run method
 	 * irrespective of version. For example when triggered from files:scan
 	 * this repair step shouldn't be blocked.
-	 *
-	 * @param IOutput $out
 	 */
 	public function doRepair(IOutput $out) {
 		$this->dirMimeTypeId = $this->mimeLoader->getId('httpd/unix-directory');

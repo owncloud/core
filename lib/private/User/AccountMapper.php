@@ -44,8 +44,6 @@ class AccountMapper extends Mapper {
 
 	/**
 	 * Delegate to term mapper to avoid needing to inject term mapper
-	 * @param $account_id
-	 * @param array $terms
 	 */
 	public function setTermsForAccount($account_id, array $terms) {
 		$this->termMapper->setTermsForAccount($account_id, $terms);
@@ -53,7 +51,6 @@ class AccountMapper extends Mapper {
 
 	/**
 	 * Delegate to term mapper to avoid needing to inject term mapper
-	 * @param $account_id
 	 * @return AccountTerm[] $terms
 	 */
 	public function findByAccountId($account_id) {

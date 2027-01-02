@@ -60,12 +60,6 @@ class Capabilities implements ICapability {
 
 	/**
 	 * Capabilities constructor.
-	 *
-	 * @param IConfig $config
-	 * @param UserSearch $userSearch
-	 * @param IL10N $l10n
-	 * @param SharingAllowlist $sharingAllowlist
-	 * @param IUserSession $userSession
 	 */
 	public function __construct(
 		IManager $shareManager,

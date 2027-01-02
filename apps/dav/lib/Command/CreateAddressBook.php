@@ -35,10 +35,6 @@ class CreateAddressBook extends Command {
 	/** @var CardDavBackend */
 	private $cardDavBackend;
 
-	/**
-	 * @param IUserManager $userManager
-	 * @param CardDavBackend $cardDavBackend
-	 */
 	public function __construct(
 		IUserManager $userManager,
 		CardDavBackend $cardDavBackend

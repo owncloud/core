@@ -47,7 +47,6 @@ class AutorenamePlugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {
@@ -56,8 +55,6 @@ class AutorenamePlugin extends ServerPlugin {
 	}
 
 	/**
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return bool|void
 	 * @throws \Sabre\DAV\Exception\BadRequest
 	 * @throws \Sabre\DAV\Exception\Conflict

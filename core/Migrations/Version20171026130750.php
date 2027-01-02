@@ -10,9 +10,6 @@ use OCP\Migration\IOutput;
  * another to keep the same behaviour between versions
  */
 class Version20171026130750 implements ISimpleMigration {
-	/**
-	 * @param IOutput $out
-	 */
 	public function run(IOutput $out) {
 		$config = \OC::$server->getConfig();
 		$shareWithGroupMemberStatus = $config->getAppValue('core', 'shareapi_only_share_with_group_members', null);

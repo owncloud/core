@@ -60,8 +60,6 @@ class SessionCredentials extends AuthMechanism {
 
 	/**
 	 * Hook listener on post login
-	 *
-	 * @param array $params
 	 */
 	public function authenticate(array $params) {
 		$this->session->set('password::sessioncredentials/credentials', $this->crypto->encrypt(\json_encode($params)));

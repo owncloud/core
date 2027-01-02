@@ -267,8 +267,6 @@ EOD;
 
 	/**
 	 * @dataProvider providesCalendarData
-	 * @param $initialCalendar
-	 * @param $updatedCalendar
 	 * @throws \Sabre\DAV\Exception
 	 * @throws \Sabre\DAV\Exception\BadRequest
 	 */
@@ -568,7 +566,6 @@ EOS;
 
 	/**
 	 * @dataProvider providesSchedulingData
-	 * @param $objectData
 	 */
 	public function testScheduling($objectData) {
 		$this->backend->createSchedulingObject(self::UNIT_TEST_USER, 'Sample Schedule', $objectData);

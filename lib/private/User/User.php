@@ -98,8 +98,6 @@ class User implements IUser {
 	/**
 	 * User constructor.
 	 *
-	 * @param Account $account
-	 * @param AccountMapper $mapper
 	 * @param null $emitter
 	 * @param IConfig|null $config
 	 * @param null $urlGenerator

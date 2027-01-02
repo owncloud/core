@@ -67,12 +67,6 @@ class OcmMiddleware {
 
 	/**
 	 * constructor.
-	 *
-	 * @param FederatedShareProvider $federatedShareProvider
-	 * @param IAppManager $appManager
-	 * @param IUserManager $userManager
-	 * @param AddressHandler $addressHandler
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		FederatedShareProvider $federatedShareProvider,
@@ -144,8 +138,6 @@ class OcmMiddleware {
 	}
 
 	/**
-	 * @param IShare $share
-	 *
 	 * @return void
 	 *
 	 * @throws BadRequestException
@@ -158,9 +150,6 @@ class OcmMiddleware {
 	}
 
 	/**
-	 * @param Address $user1
-	 * @param Address $user2
-	 *
 	 * @return void
 	 *
 	 * @throws ForbiddenException

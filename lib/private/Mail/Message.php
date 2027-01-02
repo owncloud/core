@@ -194,7 +194,6 @@ class Message {
 	/**
 	 * Set the HTML body of this message. Consider also sending a plain-text body instead of only an HTML one.
 	 *
-	 * @param string $body
 	 * @return $this
 	 */
 	public function setHtmlBody(string $body): Message {

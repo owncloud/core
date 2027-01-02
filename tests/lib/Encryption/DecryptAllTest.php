@@ -726,8 +726,6 @@ class DecryptAllTest extends TestCase {
 
 	/**
 	 * This method is added for objectStore, as objectStore cannot preserve fileid.
-	 * @param View $view
-	 * @param $path
 	 */
 	private function markTestSkippedIfStorageHasOwnVersioning(View $view, $path) {
 		list($storage, $internalPath) = $view->resolvePath($path);

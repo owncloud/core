@@ -42,7 +42,6 @@ class DummyGetResponsePlugin extends \Sabre\DAV\ServerPlugin {
 	protected $server;
 
 	/**
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {
@@ -51,8 +50,6 @@ class DummyGetResponsePlugin extends \Sabre\DAV\ServerPlugin {
 	}
 
 	/**
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return false
 	 */
 	public function httpGet(RequestInterface $request, ResponseInterface $response) {

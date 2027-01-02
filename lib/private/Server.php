@@ -144,7 +144,6 @@ class Server extends ServerContainer implements IServerContainer, IServiceLoader
 
 	/**
 	 * @param string $webRoot
-	 * @param \OC\Config $config
 	 */
 	public function __construct($webRoot, \OC\Config $config) {
 		parent::__construct();
@@ -1183,9 +1182,6 @@ class Server extends ServerContainer implements IServerContainer, IServiceLoader
 		return $userSession->getSession();
 	}
 
-	/**
-	 * @param ISession $session
-	 */
 	public function setSession(ISession $session) {
 		$userSession = $this->getUserSession();
 		if ($userSession === null) {

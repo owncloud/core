@@ -35,9 +35,6 @@ class ListApps extends Base {
 	/** @var IAppManager */
 	protected $manager;
 
-	/**
-	 * @param IAppManager $manager
-	 */
 	public function __construct(IAppManager $manager) {
 		parent::__construct();
 		$this->manager = $manager;
@@ -166,8 +163,6 @@ class ListApps extends Base {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @param array $items
 	 */
 	protected function writeAppList(InputInterface $input, OutputInterface $output, $items) {

@@ -63,12 +63,6 @@ class OCSAuthAPIController extends OCSController {
 	 * OCSAuthAPI constructor.
 	 *
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param ISecureRandom $secureRandom
-	 * @param IJobList $jobList
-	 * @param TrustedServers $trustedServers
-	 * @param DbHandler $dbHandler
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		$appName,
@@ -178,8 +172,6 @@ class OCSAuthAPIController extends OCSController {
 
 	/**
 	 * @note method is public for testing purposes
-	 * @param string|null $url
-	 * @param string|null $token
 	 * @return bool
 	 * @throws Exception
 	 */

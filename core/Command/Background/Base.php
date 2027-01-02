@@ -44,9 +44,6 @@ abstract class Base extends Command {
 	*/
 	protected $config;
 
-	/**
-	* @param \OCP\IConfig $config
-	*/
 	public function __construct(IConfig $config) {
 		$this->config = $config;
 		parent::__construct();
@@ -64,8 +61,6 @@ abstract class Base extends Command {
 	 * The mode to set is specified by the concrete subclass by implementing the
 	 * getMode() function.
 	 *
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @return int
 	 */
 	protected function execute(InputInterface $input, OutputInterface $output): int {

@@ -55,14 +55,6 @@ class Listener {
 
 	/**
 	 * Listener constructor.
-	 *
-	 * @param IGroupManager $groupManager
-	 * @param IManager $activityManager
-	 * @param IUserSession $session
-	 * @param ISystemTagManager $tagManager
-	 * @param IAppManager $appManager
-	 * @param IMountProviderCollection $mountCollection
-	 * @param IRootFolder $rootFolder
 	 */
 	public function __construct(
 		IGroupManager $groupManager,
@@ -82,9 +74,6 @@ class Listener {
 		$this->rootFolder = $rootFolder;
 	}
 
-	/**
-	 * @param ManagerEvent $event
-	 */
 	public function event(ManagerEvent $event) {
 		$actor = $this->session->getUser();
 		if ($actor instanceof IUser) {
@@ -126,9 +115,6 @@ class Listener {
 		}
 	}
 
-	/**
-	 * @param MapperEvent $event
-	 */
 	public function mapperEvent(MapperEvent $event) {
 		$tagIds = $event->getTags();
 		if ($event->getObjectType() !== 'files' ||empty($tagIds)
@@ -218,7 +204,6 @@ class Listener {
 	}
 
 	/**
-	 * @param ISystemTag $tag
 	 * @return string
 	 */
 	protected function prepareTagAsParameter(ISystemTag $tag) {

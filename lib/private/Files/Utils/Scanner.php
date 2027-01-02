@@ -79,7 +79,6 @@ class Scanner extends PublicEmitter {
 	/**
 	 * @param string $user
 	 * @param \OCP\IDBConnection $db
-	 * @param ILogger $logger
 	 */
 	public function __construct($user, $db, ILogger $logger) {
 		$this->logger = $logger;

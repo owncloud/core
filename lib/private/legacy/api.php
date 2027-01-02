@@ -517,7 +517,6 @@ class OC_API {
 	}
 
 	/**
-	 * @param \OCP\IRequest $request
 	 * @return bool
 	 */
 	protected static function isV2(\OCP\IRequest $request) {

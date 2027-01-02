@@ -65,9 +65,6 @@ class ResetTokenBackgroundJob extends TimedJob {
 		$this->timeFactory = new TimeFactory();
 	}
 
-	/**
-	 * @param $argument
-	 */
 	protected function run($argument) {
 		// Delete old tokens after 2 days
 		if ($this->timeFactory->getTime() - $this->config->getAppValue('core', 'updater.secret.created', $this->timeFactory->getTime()) >= 172800) {

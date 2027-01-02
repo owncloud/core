@@ -39,17 +39,12 @@ class CleanupPersistentFileLocks extends TimedJob {
 
 	/**
 	 * CleanupPersistentFileLocks constructor.
-	 *
-	 * @param LockMapper $lockMapper
 	 */
 	public function __construct(LockMapper $lockMapper) {
 		$this->interval = $this->defaultIntervalMin * 60;
 		$this->lockMapper = $lockMapper;
 	}
 
-	/**
-	 * @param $argument
-	 */
 	public function run($argument) {
 		$this->lockMapper->cleanup();
 	}

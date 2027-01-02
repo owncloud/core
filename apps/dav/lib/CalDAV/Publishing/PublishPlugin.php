@@ -60,9 +60,6 @@ class PublishPlugin extends ServerPlugin {
 
 	/**
 	 * PublishPlugin constructor.
-	 *
-	 * @param IConfig $config
-	 * @param IURLGenerator $urlGenerator
 	 */
 	public function __construct(IConfig $config, IURLGenerator $urlGenerator) {
 		$this->config = $config;
@@ -101,8 +98,6 @@ class PublishPlugin extends ServerPlugin {
 	 * addPlugin is called.
 	 *
 	 * This method should set up the required event subscriptions.
-	 *
-	 * @param Server $server
 	 */
 	public function initialize(Server $server) {
 		$this->server = $server;
@@ -131,9 +126,6 @@ class PublishPlugin extends ServerPlugin {
 
 	/**
 	 * We intercept this to handle POST requests on calendars.
-	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 *
 	 * @return null|bool
 	 */

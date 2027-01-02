@@ -50,10 +50,6 @@ class SystemTagsByIdCollection implements ICollection {
 
 	/**
 	 * SystemTagsByIdCollection constructor.
-	 *
-	 * @param ISystemTagManager $tagManager
-	 * @param IUserSession $userSession
-	 * @param IGroupManager $groupManager
 	 */
 	public function __construct(
 		ISystemTagManager $tagManager,
@@ -179,8 +175,6 @@ class SystemTagsByIdCollection implements ICollection {
 
 	/**
 	 * Create a sabre node for the given system tag
-	 *
-	 * @param ISystemTag $tag
 	 *
 	 * @return SystemTagNode
 	 */

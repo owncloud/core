@@ -42,9 +42,6 @@ class LegalSettingsController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IL10N $l10n
-	 * @param IConfig $config
 	 */
 	public function __construct(
 		$appName,

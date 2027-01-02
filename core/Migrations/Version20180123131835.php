@@ -9,9 +9,6 @@ use OCP\Migration\IOutput;
  * read & write and write-only links
  */
 class Version20180123131835 implements ISimpleMigration {
-	/**
-	 * @param IOutput $out
-	 */
 	public function run(IOutput $out) {
 		$config = \OC::$server->getConfig();
 		$enforceLinks = $config->getAppValue('core', 'shareapi_enforce_links_password', null);

@@ -38,7 +38,6 @@ interface IRepairStep {
 	 * Run repair step.
 	 * Must throw exception on error.
 	 *
-	 * @param IOutput $output
 	 * @throws \Exception in case of failure
 	 * @since 9.1.0
 	 */

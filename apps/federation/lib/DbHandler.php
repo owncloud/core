@@ -45,10 +45,6 @@ class DbHandler {
 	/** @var string  */
 	private $dbTable = 'trusted_servers';
 
-	/**
-	 * @param IDBConnection $connection
-	 * @param IL10N $il10n
-	 */
 	public function __construct(
 		IDBConnection $connection,
 		IL10N $il10n
@@ -311,8 +307,6 @@ class DbHandler {
 	}
 
 	/**
-	 * @param $username
-	 * @param $password
 	 * @return bool
 	 */
 	public function auth($username, $password) {

@@ -46,11 +46,6 @@ class SettingsPageController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param ISettingsManager $settingsManager
-	 * @param IURLGenerator $urlGenerator
-	 * @param IGroupManager $groupManager
-	 * @param IUserSession $userSession
 	 */
 	public function __construct(
 		$appName,

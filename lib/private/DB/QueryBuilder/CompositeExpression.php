@@ -30,8 +30,6 @@ class CompositeExpression implements ICompositeExpression, \Countable {
 
 	/**
 	 * Constructor.
-	 *
-	 * @param \Doctrine\DBAL\Query\Expression\CompositeExpression $compositeExpression
 	 */
 	public function __construct(\Doctrine\DBAL\Query\Expression\CompositeExpression $compositeExpression) {
 		$this->compositeExpression = $compositeExpression;
@@ -39,8 +37,6 @@ class CompositeExpression implements ICompositeExpression, \Countable {
 
 	/**
 	 * Adds multiple parts to composite expression.
-	 *
-	 * @param array $parts
 	 *
 	 * @return \OCP\DB\QueryBuilder\ICompositeExpression
 	 */

@@ -30,7 +30,6 @@ abstract class Session implements ArrayAccess, ISession {
 	protected bool $sessionClosed = false;
 
 	/**
-	 * @param mixed $offset
 	 * @return bool
 	 */
 	public function offsetExists(mixed $offset): bool {
@@ -38,24 +37,16 @@ abstract class Session implements ArrayAccess, ISession {
 	}
 
 	/**
-	 * @param mixed $offset
 	 * @return mixed
 	 */
 	public function offsetGet(mixed $offset): mixed {
 		return $this->get($offset);
 	}
 
-	/**
-	 * @param mixed $offset
-	 * @param mixed $value
-	 */
 	public function offsetSet(mixed $offset, mixed $value): void {
 		$this->set($offset, $value);
 	}
 
-	/**
-	 * @param mixed $offset
-	 */
 	public function offsetUnset(mixed $offset): void {
 		$this->remove($offset);
 	}

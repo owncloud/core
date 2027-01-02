@@ -35,8 +35,6 @@ class Mapper {
 
 	/**
 	 * Mapper constructor.
-	 *
-	 * @param IUser $user
 	 */
 	public function __construct(IUser $user) {
 		$this->user = $user;

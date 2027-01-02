@@ -44,9 +44,6 @@ class SharedFolder extends Collection implements IACL, IPublicSharedNode {
 
 	/**
 	 * SharedFolder constructor.
-	 *
-	 * @param Folder $folder
-	 * @param IShare $share
 	 */
 	public function __construct(Folder $folder, IShare $share) {
 		$this->folder = $folder;

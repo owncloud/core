@@ -61,9 +61,6 @@ class Updater implements IUpdater {
 	 */
 	protected $cache;
 
-	/**
-	 * @param \OC\Files\Storage\Storage $storage
-	 */
 	public function __construct(\OC\Files\Storage\Storage $storage) {
 		$this->storage = $storage;
 		$this->propagator = $storage->getPropagator();
@@ -171,7 +168,6 @@ class Updater implements IUpdater {
 	/**
 	 * Rename a file or folder in the cache and update the size, etag and mtime of the parent folders
 	 *
-	 * @param IStorage $sourceStorage
 	 * @param string $source
 	 * @param string $target
 	 */

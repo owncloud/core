@@ -68,12 +68,6 @@ class RequestSharedSecret extends Job {
 
 	/**
 	 * RequestSharedSecret constructor.
-	 *
-	 * @param IClient $httpClient
-	 * @param IURLGenerator $urlGenerator
-	 * @param IJobList $jobList
-	 * @param TrustedServers $trustedServers
-	 * @param DbHandler $dbHandler
 	 */
 	public function __construct(
 		IClient $httpClient = null,
@@ -106,7 +100,6 @@ class RequestSharedSecret extends Job {
 	 * run the job, then remove it from the joblist
 	 *
 	 * @param JobList $jobList
-	 * @param ILogger $logger
 	 */
 	public function execute($jobList, ILogger $logger = null) {
 		$target = $this->argument['url'];

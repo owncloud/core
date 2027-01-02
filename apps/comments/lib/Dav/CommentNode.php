@@ -60,12 +60,6 @@ class CommentNode implements \Sabre\DAV\INode, \Sabre\DAV\IProperties {
 
 	/**
 	 * CommentNode constructor.
-	 *
-	 * @param ICommentsManager $commentsManager
-	 * @param IComment $comment
-	 * @param IUserManager $userManager
-	 * @param IUserSession $userSession
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		ICommentsManager $commentsManager,
@@ -168,7 +162,6 @@ class CommentNode implements \Sabre\DAV\INode, \Sabre\DAV\IProperties {
 	/**
 	 * update the comment's message
 	 *
-	 * @param $propertyValue
 	 * @return bool
 	 * @throws BadRequest
 	 * @throws Forbidden
@@ -198,7 +191,6 @@ class CommentNode implements \Sabre\DAV\INode, \Sabre\DAV\IProperties {
 	 * To update specific properties, call the 'handle' method on this object.
 	 * Read the PropPatch documentation for more information.
 	 *
-	 * @param PropPatch $propPatch
 	 * @return void
 	 */
 	public function propPatch(PropPatch $propPatch) {

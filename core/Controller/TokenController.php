@@ -52,11 +52,8 @@ class TokenController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
 	 * @param Manager $userManager
 	 * @param DefaultTokenProvider $tokenProvider
-	 * @param ISecureRandom $secureRandom
-	 * @param AccountLockout $accountLockout
 	 */
 	public function __construct($appName, IRequest $request, UserManager $userManager, IProvider $tokenProvider, TwoFactorAuthManager $twoFactorAuthManager, ISecureRandom $secureRandom, AccountLockout $accountLockout) {
 		parent::__construct($appName, $request);

@@ -35,9 +35,6 @@ class SetConfig extends Base {
 	/** * @var IConfig */
 	protected $config;
 
-	/**
-	 * @param IConfig $config
-	 */
 	public function __construct(IConfig $config) {
 		parent::__construct();
 		$this->config = $config;

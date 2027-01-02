@@ -70,7 +70,6 @@ abstract class StoragesController extends Controller {
 	 * @param IRequest $request request object
 	 * @param IL10N $l10n l10n service
 	 * @param IStoragesService $storagesService storage service
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		$AppName,

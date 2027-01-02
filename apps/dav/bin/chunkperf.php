@@ -26,7 +26,6 @@ if ($argc !== 6) {
 
 /**
  * @param \Sabre\DAV\Client $client
- * @param $uploadUrl
  * @return mixed
  */
 function request($client, $method, $uploadUrl, $data = null, $headers = []) {

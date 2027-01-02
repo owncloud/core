@@ -31,9 +31,6 @@ class Enable extends Command {
 	/** @var IUserManager */
 	protected $userManager;
 
-	/**
-	 * @param IUserManager $userManager
-	 */
 	public function __construct(IUserManager $userManager) {
 		$this->userManager = $userManager;
 		parent::__construct();

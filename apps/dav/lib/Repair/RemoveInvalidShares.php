@@ -43,10 +43,6 @@ class RemoveInvalidShares implements IRepairStep {
 
 	/**
 	 * RemoveInvalidShares constructor.
-	 *
-	 * @param IDBConnection $connection
-	 * @param Principal $principalBackend
-	 * @param GroupPrincipalBackend $groupPrincipalBackend
 	 */
 	public function __construct(
 		IDBConnection $connection,
@@ -72,7 +68,6 @@ class RemoveInvalidShares implements IRepairStep {
 	 * Run repair step.
 	 * Must throw exception on error.
 	 *
-	 * @param IOutput $output
 	 * @throws \Exception in case of failure
 	 * @since 9.1.0
 	 */

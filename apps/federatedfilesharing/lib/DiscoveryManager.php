@@ -45,10 +45,6 @@ class DiscoveryManager {
 	/** @var bool */
 	public $underTest = false;
 
-	/**
-	 * @param ICacheFactory $cacheFactory
-	 * @param IClientService $clientService
-	 */
 	public function __construct(
 		ICacheFactory $cacheFactory,
 		IClientService $clientService
@@ -167,8 +163,6 @@ class DiscoveryManager {
 
 	/**
 	 * Send GET request and return decoded body of response on success
-	 *
-	 * @param $url
 	 *
 	 * @return array
 	 */

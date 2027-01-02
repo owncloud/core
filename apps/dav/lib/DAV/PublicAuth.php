@@ -59,8 +59,6 @@ class PublicAuth implements BackendInterface {
 	 *
 	 * principals/users/[username]
 	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return array
 	 */
 	public function check(RequestInterface $request, ResponseInterface $response) {
@@ -77,7 +75,6 @@ class PublicAuth implements BackendInterface {
 	}
 
 	/**
-	 * @param RequestInterface $request
 	 * @return bool
 	 */
 	private function isRequestPublic(RequestInterface $request) {

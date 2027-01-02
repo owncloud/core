@@ -51,8 +51,6 @@ class LogSettingsController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IConfig $config
 	 */
 	public function __construct(
 		$appName,

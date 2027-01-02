@@ -198,7 +198,6 @@ class LockoutMapper {
 	}
 
 	/**
-	 * @param IQueryBuilder $qb
 	 * @return int number of rows affected, 0 if the table is not there yet
 	 */
 	private function executeStatement(IQueryBuilder $qb) {

@@ -164,7 +164,6 @@ class Share20OcsController extends OCSController {
 	/**
 	 * Convert an IShare to an array for OCS output
 	 *
-	 * @param IShare $share
 	 * @param bool $received whether it's formatting received shares
 	 * @return array
 	 * @throws NotFoundException In case the node can't be resolved.
@@ -992,8 +991,6 @@ class Share20OcsController extends OCSController {
 	}
 
 	/**
-	 * @param $id
-	 * @param $state
 	 * @return Result
 	 * @throws LockedException
 	 * @throws NotFoundException
@@ -1118,7 +1115,6 @@ class Share20OcsController extends OCSController {
 	/**
 	 * Check session user is owner or sharer of the share
 	 *
-	 * @param IShare $share
 	 * @return bool
 	 */
 	protected function canChangeShare(IShare $share) {
@@ -1132,7 +1128,6 @@ class Share20OcsController extends OCSController {
 	}
 
 	/**
-	 * @param IShare $share
 	 * @return bool
 	 */
 	protected function canAccessShare(IShare $share) {
@@ -1170,8 +1165,6 @@ class Share20OcsController extends OCSController {
 	 * Make sure that the passed date is valid ISO 8601
 	 * So YYYY-MM-DD
 	 * If not throw an exception
-	 *
-	 * @param string $expireDate
 	 *
 	 * @return \DateTime
 	 *@throws Exception
@@ -1230,7 +1223,6 @@ class Share20OcsController extends OCSController {
 	}
 
 	/**
-	 * @param IShare $share
 	 * @param string[][] $formattedShareAttributes
 	 * @return IShare modified share
 	 */

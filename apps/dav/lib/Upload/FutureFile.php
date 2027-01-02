@@ -57,7 +57,6 @@ class FutureFile implements \Sabre\DAV\IFile {
 	}
 
 	/**
-	 * @param Directory $root
 	 * @param string $name
 	 */
 	public function __construct(Directory $root, $name) {

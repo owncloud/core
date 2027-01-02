@@ -35,8 +35,6 @@ use Sabre\DAV\Server;
  */
 class FileCustomPropertiesPlugin extends Plugin {
 	/**
-	 * @param Server $server
-	 *
 	 * @return void
 	 */
 	public function initialize(Server $server) {

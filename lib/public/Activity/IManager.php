@@ -62,7 +62,6 @@ interface IManager {
 	 *  - setAffectedUser()
 	 *  - setSubject()
 	 *
-	 * @param IEvent $event
 	 * @return void
 	 * @since 8.2.0
 	 */
@@ -91,7 +90,6 @@ interface IManager {
 	 *
 	 * $callable has to return an instance of \OCP\Activity\IConsumer
 	 *
-	 * @param \Closure $callable
 	 * @return void
 	 * @since 6.0.0
 	 */
@@ -103,7 +101,6 @@ interface IManager {
 	 *
 	 * $callable has to return an instance of \OCP\Activity\IExtension
 	 *
-	 * @param \Closure $callable
 	 * @return void
 	 * @since 8.0.0
 	 */

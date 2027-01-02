@@ -62,10 +62,6 @@ class PreviewManager implements IPreview {
 
 	/**
 	 * Constructor
-	 *
-	 * @param IConfig $config
-	 * @param IRootFolder $rootFolder
-	 * @param IUserSession $userSession
 	 */
 	public function __construct(IConfig $config, IRootFolder $rootFolder, IUserSession $userSession) {
 		$this->config = $config;
@@ -80,7 +76,6 @@ class PreviewManager implements IPreview {
 	 * $callable has to return an instance of \OCP\Preview\IProvider
 	 *
 	 * @param string $mimeTypeRegex Regex with the mime types that are supported by this provider
-	 * @param \Closure $callable
 	 * @return void
 	 */
 	public function registerProvider($mimeTypeRegex, \Closure $callable) {
@@ -191,7 +186,6 @@ class PreviewManager implements IPreview {
 	/**
 	 * Check if a preview can be generated for a file
 	 *
-	 * @param \OCP\Files\FileInfo $file
 	 * @return bool
 	 */
 	public function isAvailable(\OCP\Files\FileInfo $file) {

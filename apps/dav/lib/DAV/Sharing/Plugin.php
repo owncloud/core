@@ -43,9 +43,6 @@ class Plugin extends ServerPlugin {
 
 	/**
 	 * Plugin constructor.
-	 *
-	 * @param Auth $authBackEnd
-	 * @param IRequest $request
 	 */
 	public function __construct(Auth $authBackEnd, IRequest $request) {
 		$this->auth = $authBackEnd;
@@ -91,7 +88,6 @@ class Plugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param Server $server
 	 * @return void
 	 */
 	public function initialize(Server $server) {
@@ -106,8 +102,6 @@ class Plugin extends ServerPlugin {
 	/**
 	 * We intercept this to handle POST requests on a dav resource.
 	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return null|false
 	 */
 	public function httpPost(RequestInterface $request, ResponseInterface $response) {
@@ -179,8 +173,6 @@ class Plugin extends ServerPlugin {
 	 *
 	 * This allows us to inject any properties early.
 	 *
-	 * @param PropFind $propFind
-	 * @param INode $node
 	 * @return void
 	 */
 	public function propFind(PropFind $propFind, INode $node) {

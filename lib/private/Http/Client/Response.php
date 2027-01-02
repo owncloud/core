@@ -40,7 +40,6 @@ class Response implements IResponse {
 	private $stream;
 
 	/**
-	 * @param GuzzleResponse $response
 	 * @param bool $stream
 	 */
 	public function __construct(GuzzleResponse $response, $stream = false) {
@@ -65,7 +64,6 @@ class Response implements IResponse {
 	}
 
 	/**
-	 * @param $key
 	 * @return string
 	 */
 	public function getHeader($key) {

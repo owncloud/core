@@ -58,7 +58,6 @@ class CacheJail extends CacheWrapper {
 	}
 
 	/**
-	 * @param string $path
 	 * @return null|string the jailed path or null if the path is outside the jail
 	 */
 	protected function getJailedPath(string $path) {
@@ -111,7 +110,6 @@ class CacheJail extends CacheWrapper {
 	 * insert meta data for a new file or folder
 	 *
 	 * @param string $file
-	 * @param array $data
 	 *
 	 * @return int file id
 	 * @throws \RuntimeException
@@ -124,7 +122,6 @@ class CacheJail extends CacheWrapper {
 	 * update the metadata in the cache
 	 *
 	 * @param int $id
-	 * @param array $data
 	 */
 	public function update($id, array $data) {
 		$this->cache->update($id, $data);
@@ -309,7 +306,6 @@ class CacheJail extends CacheWrapper {
 	 *
 	 * Note that this should make sure the entries are removed from the source cache
 	 *
-	 * @param \OCP\Files\Cache\ICache $sourceCache
 	 * @param string $sourcePath
 	 * @param string $targetPath
 	 */

@@ -56,11 +56,6 @@ class PollIncomingShares extends Command {
 
 	/**
 	 * PollIncomingShares constructor.
-	 *
-	 * @param IDBConnection $dbConnection
-	 * @param IUserManager $userManager
-	 * @param MountProvider $externalMountProvider
-	 * @param IStorageFactory $loader
 	 */
 	public function __construct(IDBConnection $dbConnection, IUserManager $userManager, IStorageFactory $loader, Manager $externalManager = null, MountProvider $externalMountProvider = null) {
 		parent::__construct();
@@ -77,9 +72,6 @@ class PollIncomingShares extends Command {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
-	 *
 	 * @return int
 	 */
 	public function execute(InputInterface $input, OutputInterface $output): int {
@@ -139,8 +131,6 @@ class PollIncomingShares extends Command {
 	}
 
 	/**
-	 * @param IStorage $storage
-	 *
 	 * @throws LockedException
 	 * @throws ServerNotAvailableException
 	 * @throws StorageInvalidException

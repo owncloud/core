@@ -1993,11 +1993,6 @@ class UsersControllerTest extends TestCase {
 	 * for itself.
 	 *
 	 * @dataProvider dataforemailaddress
-	 * @param $userName
-	 * @param $userPassword
-	 * @param $loginUser
-	 * @param $setUser
-	 * @param $emailAddress
 	 * @throws Exception
 	 */
 	public function testSetSelfEmailAddress($userName, $userPassword, $loginUser, $setUser, $emailAddress): void {
@@ -2081,8 +2076,6 @@ class UsersControllerTest extends TestCase {
 	 * the success
 	 *
 	 * @dataProvider setDataForSendMail
-	 * @param $id
-	 * @param $mailaddress
 	 */
 	public function testSetEmailAddressSendEmail($id, $mailaddress): void {
 		$appName = "settings";

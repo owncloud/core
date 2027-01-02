@@ -101,9 +101,6 @@ class FilesPlugin extends ServerPlugin {
 	private $request;
 
 	/**
-	 * @param Tree $tree
-	 * @param IConfig $config
-	 * @param IRequest $request
 	 * @param bool $isPublic
 	 * @param bool $downloadAttachment
 	 */
@@ -129,7 +126,6 @@ class FilesPlugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {
@@ -248,8 +244,6 @@ class FilesPlugin extends ServerPlugin {
 
 	/**
 	 * This sets a cookie to be able to recognize the failure of the download
-	 *
-	 * @param \Throwable $ex
 	 */
 	public function handleDownloadFailure(\Throwable $ex) {
 		$queryParams = $this->server->httpRequest->getQueryParameters();
@@ -261,9 +255,6 @@ class FilesPlugin extends ServerPlugin {
 
 	/**
 	 * This sets a cookie to be able to recognize the start of the download
-	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 */
 	public function handleDownloadToken(RequestInterface $request, ResponseInterface $response) {
 		$queryParams = $request->getQueryParameters();
@@ -275,9 +266,6 @@ class FilesPlugin extends ServerPlugin {
 
 	/**
 	 * Add headers to file download
-	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 */
 	public function httpGet(RequestInterface $request, ResponseInterface $response) {
 		// Only handle valid files
@@ -329,8 +317,6 @@ class FilesPlugin extends ServerPlugin {
 	/**
 	 * Adds all ownCloud-specific properties
 	 *
-	 * @param PropFind $propFind
-	 * @param \Sabre\DAV\INode $node
 	 * @return void
 	 */
 	public function handleGetProperties(PropFind $propFind, \Sabre\DAV\INode $node) {
@@ -435,7 +421,6 @@ class FilesPlugin extends ServerPlugin {
 	 * Update ownCloud-specific properties
 	 *
 	 * @param string $path
-	 * @param PropPatch $propPatch
 	 *
 	 * @return void
 	 */
@@ -465,7 +450,6 @@ class FilesPlugin extends ServerPlugin {
 
 	/**
 	 * @param string $filePath
-	 * @param \Sabre\DAV\INode $node
 	 * @throws \Sabre\DAV\Exception\BadRequest
 	 */
 	public function sendFileIdHeader($filePath, \Sabre\DAV\INode $node = null) {
@@ -494,9 +478,6 @@ class FilesPlugin extends ServerPlugin {
 	/**
 	 * This sets a cookie, which content must not be longer than 32 characters and must only contain
 	 * alphanumeric characters if request is successfuk, or -1 if request failed.
-	 *
-	 * @param $secretName
-	 * @param $secretToken
 	 */
 	private function setSecretCookie($secretName, $secretToken) {
 		if ($secretToken === '-1' || (!isset($secretToken[32])

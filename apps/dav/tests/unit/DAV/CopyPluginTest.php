@@ -65,8 +65,6 @@ class CopyPluginTest extends TestCase {
 	/**
 	 * @dataProvider providesSourceAndDestinations
 	 * @param bool $destinationExists
-	 * @param $destinationNode
-	 * @param $sourceNode
 	 */
 	public function testCopyPluginReturnTrue($destinationExists, $destinationNode, $sourceNode) {
 		$this->tree->expects($this->once())->method('getNodeForPath')->willReturn($sourceNode);

@@ -69,7 +69,6 @@ class MetaPlugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {
@@ -83,8 +82,6 @@ class MetaPlugin extends ServerPlugin {
 	/**
 	 * Adds all ownCloud-specific properties
 	 *
-	 * @param PropFind $propFind
-	 * @param \Sabre\DAV\INode $node
 	 * @return void
 	 */
 	public function handleGetProperties(PropFind $propFind, INode $node) {

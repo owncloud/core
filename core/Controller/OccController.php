@@ -56,10 +56,6 @@ class OccController extends Controller {
 	 * OccController constructor.
 	 *
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IConfig $config
-	 * @param Application $console
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		$appName,
@@ -137,8 +133,6 @@ class OccController extends Controller {
 
 	/**
 	 * Check if command is allowed and has a valid security token
-	 * @param $command
-	 * @param $token
 	 */
 	protected function validateRequest($command, $token) {
 		$allowedHosts = ['::1', '127.0.0.1', 'localhost'];

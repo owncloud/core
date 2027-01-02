@@ -31,9 +31,6 @@ class Delete extends Command {
 	/** @var IGroupManager */
 	protected $groupManager;
 
-	/**
-	 * @param IGroupManager $groupManager
-	 */
 	public function __construct(IGroupManager $groupManager) {
 		$this->groupManager = $groupManager;
 		parent::__construct();

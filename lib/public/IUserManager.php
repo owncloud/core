@@ -151,14 +151,12 @@ interface IUserManager {
 	public function countUsers();
 
 	/**
-	 * @param \Closure $callback
 	 * @param string $search
 	 * @since 9.0.0
 	 */
 	public function callForAllUsers(\Closure $callback, $search = '');
 
 	/**
-	 * @param \Closure $callback
 	 * @param string $search
 	 * @param boolean $onlySeen
 	 * @param int $limit
@@ -176,7 +174,6 @@ interface IUserManager {
 	public function countSeenUsers();
 
 	/**
-	 * @param \Closure $callback
 	 * @since 10.0
 	 */
 	public function callForSeenUsers(\Closure $callback);

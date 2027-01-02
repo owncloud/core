@@ -38,8 +38,6 @@ class AvatarTest extends TestCase {
 
 	/**
 	 * @dataProvider providesUserIds
-	 * @param $expectedPath
-	 * @param $userId
 	 */
 	public function testPathBuilding($expectedPath, $userId): void {
 		$this->user->method('getUID')->willReturn($userId);

@@ -40,10 +40,6 @@ class OldGroupMembershipShares implements IRepairStep {
 	 */
 	protected $memberships;
 
-	/**
-	 * @param IDBConnection $connection
-	 * @param IGroupManager $groupManager
-	 */
 	public function __construct(IDBConnection $connection, IGroupManager $groupManager) {
 		$this->connection = $connection;
 		$this->groupManager = $groupManager;

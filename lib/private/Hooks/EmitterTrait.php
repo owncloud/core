@@ -31,7 +31,6 @@ trait EmitterTrait {
 	/**
 	 * @param string $scope
 	 * @param string $method
-	 * @param callable $callback
 	 */
 	public function listen($scope, $method, callable $callback) {
 		$eventName = $scope . '::' . $method;

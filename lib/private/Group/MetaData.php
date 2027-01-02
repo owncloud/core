@@ -49,8 +49,6 @@ class MetaData {
 	/**
 	 * @param string $user the uid of the current user
 	 * @param bool $isAdmin whether the current users is an admin
-	 * @param \OCP\IGroupManager $groupManager
-	 * @param IUserSession $userSession
 	 */
 	public function __construct(
 		$user,
@@ -154,7 +152,6 @@ class MetaData {
 
 	/**
 	 * creates an array containing the group meta data
-	 * @param \OCP\IGroup $group
 	 * @param string $userSearch
 	 * @return array with the keys 'id', 'name' and 'usercount'
 	 */

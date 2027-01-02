@@ -82,7 +82,6 @@ class JobListTest extends TestCase {
 
 	/**
 	 * @dataProvider argumentProvider
-	 * @param $argument
 	 */
 	public function testAddRemove($argument) {
 		$this->timeFactory->method('getTime')->willReturn(164419800);
@@ -105,7 +104,6 @@ class JobListTest extends TestCase {
 
 	/**
 	 * @dataProvider argumentProvider
-	 * @param $argument
 	 */
 	public function testRemoveDifferentArgument($argument) {
 		$this->timeFactory->method('getTime')->willReturn(164419800);
@@ -127,7 +125,6 @@ class JobListTest extends TestCase {
 
 	/**
 	 * @dataProvider argumentProvider
-	 * @param $argument
 	 */
 	public function testJobIdExists($argument) {
 		$this->timeFactory->method('getTime')->willReturn(164419800);
@@ -143,7 +140,6 @@ class JobListTest extends TestCase {
 
 	/**
 	 * @dataProvider argumentProvider
-	 * @param $argument
 	 */
 	public function testHas($argument) {
 		$this->timeFactory->method('getTime')->willReturn(164419800);
@@ -160,7 +156,6 @@ class JobListTest extends TestCase {
 
 	/**
 	 * @dataProvider argumentProvider
-	 * @param $argument
 	 */
 	public function testHasDifferentArgument($argument) {
 		$this->timeFactory->method('getTime')->willReturn(164419800);
@@ -243,7 +238,6 @@ class JobListTest extends TestCase {
 
 	/**
 	 * @dataProvider argumentProvider
-	 * @param $argument
 	 */
 	public function testGetById($argument) {
 		$this->timeFactory->method('getTime')->willReturn(164419800);

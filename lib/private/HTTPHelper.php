@@ -40,10 +40,6 @@ class HTTPHelper {
 	/** @var IClientService  */
 	private $clientService;
 
-	/**
-	 * @param IConfig $config
-	 * @param IClientService $clientService
-	 */
 	public function __construct(
 		IConfig $config,
 		IClientService $clientService

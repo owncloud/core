@@ -102,8 +102,6 @@ class OracleMigrator extends Migrator {
 	}
 
 	/**
-	 * @param Schema $targetSchema
-	 * @param \Doctrine\DBAL\Connection $connection
 	 * @return \Doctrine\DBAL\Schema\SchemaDiff
 	 */
 	protected function getDiff(Schema $targetSchema, \Doctrine\DBAL\Connection $connection) {
@@ -204,7 +202,6 @@ class OracleMigrator extends Migrator {
 	}
 
 	/**
-	 * @param $statement
 	 * @return string
 	 */
 	protected function convertStatementToScript($statement) {

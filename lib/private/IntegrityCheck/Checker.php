@@ -77,13 +77,6 @@ class Checker implements OnDiskHasher {
 	private $logger;
 
 	/**
-	 * @param EnvironmentHelper $environmentHelper
-	 * @param FileAccessHelper $fileAccessHelper
-	 * @param AppLocator $appLocator
-	 * @param IConfig $config
-	 * @param ICacheFactory $cacheFactory
-	 * @param IAppManager $appManager
-	 * @param ITempManager $tempManager
 	 * @param Verifier|null $verifier Injected Verifier for delegation. If null, built lazily.
 	 * @param IClientService|null $clientService HTTP client service for CRL fetching. Required if verifier is null.
 	 * @param ILogger|null $logger Logger for diagnosing CRL fetch failures on the lazily-built verifier.
@@ -228,7 +221,6 @@ class Checker implements OnDiskHasher {
 	 * Returns an array of ['filename' => 'SHA512-hash-of-file'] for all files found
 	 * in the iterator.
 	 *
-	 * @param \RecursiveIteratorIterator $iterator
 	 * @param string $path
 	 * @return array Array of hashes.
 	 */
@@ -389,7 +381,6 @@ class Checker implements OnDiskHasher {
 	 * Stores the results in the app config as well as cache
 	 *
 	 * @param string $scope
-	 * @param array $result
 	 */
 	private function storeResults($scope, array $result) {
 		$resultArray = $this->getResults();
@@ -581,7 +572,6 @@ class Checker implements OnDiskHasher {
 	 * e.g. because the verified app still had to be put in place.
 	 *
 	 * @param string $appId
-	 * @param array $result
 	 */
 	public function storeAppResult($appId, array $result) {
 		$this->storeResults($appId, $result);

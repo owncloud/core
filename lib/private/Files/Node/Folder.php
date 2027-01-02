@@ -103,7 +103,6 @@ class Folder extends Node implements \OCP\Files\Folder {
 
 	/**
 	 * @param string $path
-	 * @param FileInfo $info
 	 * @return File|Folder
 	 */
 	protected function createNode($path, FileInfo $info = null) {

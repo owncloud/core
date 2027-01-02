@@ -450,7 +450,6 @@ class CommentsNodeTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider readCommentProvider
-	 * @param $expected
 	 */
 	public function testGetPropertiesUnreadProperty($creationDT, $readDT, $expected) {
 		$this->comment->expects($this->any())

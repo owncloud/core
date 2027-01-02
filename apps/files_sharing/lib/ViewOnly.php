@@ -65,7 +65,6 @@ class ViewOnly {
 	}
 
 	/**
-	 * @param Folder $dirInfo
 	 * @return bool
 	 * @throws NotFoundException
 	 */
@@ -89,7 +88,6 @@ class ViewOnly {
 	}
 
 	/**
-	 * @param Node $fileInfo
 	 * @return bool
 	 * @throws NotFoundException
 	 */

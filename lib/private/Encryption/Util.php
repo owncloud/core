@@ -76,13 +76,6 @@ class Util {
 	/** @var \OC\Group\Manager $manager */
 	protected $groupManager;
 
-	/**
-	 *
-	 * @param View $rootView
-	 * @param \OC\User\Manager $userManager
-	 * @param \OC\Group\Manager $groupManager
-	 * @param IConfig $config
-	 */
 	public function __construct(
 		View $rootView,
 		\OC\User\Manager $userManager,
@@ -109,7 +102,6 @@ class Util {
 	/**
 	 * read encryption module ID from header
 	 *
-	 * @param array $header
 	 * @return string
 	 * @throws ModuleDoesNotExistsException
 	 */
@@ -135,8 +127,6 @@ class Util {
 	/**
 	 * create header for encrypted file
 	 *
-	 * @param array $headerData
-	 * @param IEncryptionModule $encryptionModule
 	 * @return string
 	 * @throws EncryptionHeaderToLargeException if header has to many arguments
 	 * @throws EncryptionHeaderKeyExistsException if header key is already in use

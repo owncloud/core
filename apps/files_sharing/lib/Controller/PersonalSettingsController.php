@@ -81,8 +81,6 @@ class PersonalSettingsController extends Controller {
 	}
 
 	/**
-	 * @param $key
-	 * @param $value
 	 * @return bool
 	 */
 	private function validateParameter($key, $value) {

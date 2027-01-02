@@ -59,11 +59,6 @@ class DecryptAll {
 
 	/**
 	 * DecryptAll constructor.
-	 *
-	 * @param Manager $encryptionManager
-	 * @param IUserManager $userManager
-	 * @param View $rootView
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		Manager $encryptionManager,
@@ -81,8 +76,6 @@ class DecryptAll {
 	/**
 	 * start to decrypt all files
 	 *
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @param string $user which users data folder should be decrypted, default = all users
 	 * @return bool
 	 * @throws \Exception
@@ -128,7 +121,6 @@ class DecryptAll {
 	/**
 	 * prepare encryption modules to perform the decrypt all function
 	 *
-	 * @param $user
 	 * @return bool
 	 */
 	protected function prepareEncryptionModules($user) {
@@ -208,7 +200,6 @@ class DecryptAll {
 	 * encrypt files from the given user
 	 *
 	 * @param string $uid
-	 * @param ProgressBar $progress
 	 * @param string $userCount
 	 */
 	protected function decryptUsersFiles($uid, ProgressBar $progress, $userCount) {

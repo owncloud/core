@@ -33,7 +33,6 @@ class MemcacheLockingProvider extends AbstractLockingProvider {
 	private $memcache;
 
 	/**
-	 * @param \OCP\IMemcache $memcache
 	 * @param int $ttl
 	 */
 	public function __construct(IMemcache $memcache, $ttl = 3600) {

@@ -62,9 +62,6 @@ class InfoCheckerTest extends TestCase {
 
 	/**
 	 * @dataProvider appInfoData
-	 *
-	 * @param $appId
-	 * @param $expectedErrors
 	 */
 	public function testApps($appId, $expectedErrors) {
 		$infoChecker = $this->getInfoChecker(new InfoParser());

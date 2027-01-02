@@ -81,7 +81,6 @@ class TokenAuthModule implements IAuthModule {
 	}
 
 	/**
-	 * @param IRequest $request
 	 * @return null|IToken
 	 */
 	private function getTokenForAppPassword(IRequest $request, &$token) {
@@ -106,7 +105,6 @@ class TokenAuthModule implements IAuthModule {
 	}
 
 	/**
-	 * @param IRequest $request
 	 * @return null|IToken
 	 * @throws \Exception
 	 */

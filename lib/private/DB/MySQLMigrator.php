@@ -40,8 +40,6 @@ class MySQLMigrator extends Migrator {
 	}
 
 	/**
-	 * @param Schema $targetSchema
-	 * @param \Doctrine\DBAL\Connection $connection
 	 * @return \Doctrine\DBAL\Schema\SchemaDiff
 	 */
 	protected function getDiff(Schema $targetSchema, \Doctrine\DBAL\Connection $connection) {
@@ -77,9 +75,6 @@ class MySQLMigrator extends Migrator {
 		return $schemaDiff;
 	}
 
-	/**
-	 * @param \Doctrine\DBAL\Connection $connection
-	 */
 	private function registerAdditionalMappings(\Doctrine\DBAL\Connection $connection) {
 		$platform = $connection->getDatabasePlatform();
 		$platform->registerDoctrineTypeMapping('enum', 'string');

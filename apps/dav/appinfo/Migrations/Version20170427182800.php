@@ -33,7 +33,6 @@ class Version20170427182800 implements ISchemaMigration {
 	private $prefix;
 
 	/**
-	 * @param Schema $schema
 	 * @param [] $options
 	 */
 	public function changeSchema(Schema $schema, array $options) {

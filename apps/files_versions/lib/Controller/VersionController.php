@@ -40,8 +40,6 @@ class VersionController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		$appName,

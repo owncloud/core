@@ -128,9 +128,6 @@ EOS
 
 	/**
 	 * @dataProvider providesShortView
-	 * @param $options
-	 * @param $expectedResult
-	 * @param $mountOptions
 	 */
 	public function testShortView($options, $expectedResult, $mountOptions) {
 		$l10n = $this->createMock('\OCP\IL10N', null, [], '', false);
@@ -205,9 +202,6 @@ EOS
 
 	/**
 	 * @dataProvider providesLongView
-	 * @param $options
-	 * @param $expectedResult
-	 * @param $mountOptions
 	 */
 	public function testLongView($options, $expectedResult, $mountOptions) {
 		$l10n = $this->createMock('\OCP\IL10N', null, [], '', false);
@@ -278,9 +272,6 @@ EOS
 
 	/**
 	 * @dataProvider providesImportableFormat
-	 * @param $options
-	 * @param $expectedResult
-	 * @param $mountOptions
 	 */
 	public function testImportableFormat($options, $expectedResult, $mountOptions) {
 		$l10n = $this->createMock('\OCP\IL10N', null, [], '', false);

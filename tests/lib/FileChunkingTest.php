@@ -39,9 +39,6 @@ class FileChunkingTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider dataIsComplete
-	 * @param $total
-	 * @param array $present
-	 * @param $expected
 	 */
 	public function testIsComplete($total, array $present, $expected) {
 		$fileChunking = $this->getMockBuilder('\OC_FileChunking')

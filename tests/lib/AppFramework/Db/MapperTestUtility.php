@@ -64,7 +64,6 @@ abstract class MapperTestUtility extends \Test\TestCase {
 
 	/**
 	 * Checks if an array is associative
-	 * @param array $array
 	 * @return bool true if associative
 	 */
 	private function isAssocArray(array $array) {
@@ -73,7 +72,6 @@ abstract class MapperTestUtility extends \Test\TestCase {
 
 	/**
 	 * Returns the correct PDO constant based on the value type
-	 * @param $value
 	 * @return int PDO constant
 	 */
 	private function getPDOType($value) {

@@ -87,8 +87,6 @@ class TrashBinFileTest extends TestCase {
 
 	/**
 	 * @dataProvider providesExceptions
-	 * @param $expectedDavException
-	 * @param $coreException
 	 */
 	public function testDelete($expectedDavException, $coreException) {
 		$this->expectException($expectedDavException);
@@ -97,8 +95,6 @@ class TrashBinFileTest extends TestCase {
 	}
 	/**
 	 * @dataProvider providesExceptions
-	 * @param $expectedDavException
-	 * @param $coreException
 	 */
 	public function testRestore($expectedDavException, $coreException) {
 		$this->expectException($expectedDavException);

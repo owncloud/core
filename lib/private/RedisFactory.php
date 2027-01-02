@@ -34,8 +34,6 @@ class RedisFactory {
 
 	/**
 	 * RedisFactory constructor.
-	 *
-	 * @param SystemConfig $config
 	 */
 	public function __construct(SystemConfig $config) {
 		$this->config = $config;

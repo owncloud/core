@@ -59,19 +59,16 @@ interface IJob {
 	public function setArgument($argument);
 
 	/**
-	 * @param int $lastChecked
 	 * @since 10.11.0
 	 */
 	public function setLastChecked(int $lastChecked): void;
 
 	/**
-	 * @param int $reservedAt
 	 * @since 10.11.0
 	 */
 	public function setReservedAt(int $reservedAt): void;
 
 	/**
-	 * @param int $executionDuration
 	 * @since 10.11.0
 	 */
 	public function setExecutionDuration(int $executionDuration): void;

@@ -66,11 +66,6 @@ class RequestHandlerController extends OCSController {
 	 * Server2Server constructor.
 	 *
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param OcmMiddleware $ocmMiddleware
-	 * @param IUserManager $userManager
-	 * @param AddressHandler $addressHandler
-	 * @param FedShareManager $fedShareManager
 	 */
 	public function __construct(
 		$appName,

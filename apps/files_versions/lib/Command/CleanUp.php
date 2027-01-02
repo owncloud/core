@@ -36,10 +36,6 @@ class CleanUp extends Command {
 	/** @var IRootFolder */
 	protected $rootFolder;
 
-	/**
-	 * @param IRootFolder $rootFolder
-	 * @param IUserManager $userManager
-	 */
 	public function __construct(IRootFolder $rootFolder, IUserManager $userManager) {
 		parent::__construct();
 		$this->userManager = $userManager;

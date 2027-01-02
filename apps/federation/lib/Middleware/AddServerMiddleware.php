@@ -51,7 +51,6 @@ class AddServerMiddleware extends Middleware {
 	 *
 	 * @param \OCP\AppFramework\Controller $controller
 	 * @param string $methodName
-	 * @param \Exception $exception
 	 * @return JSONResponse
 	 */
 	public function afterException($controller, $methodName, \Exception $exception) {

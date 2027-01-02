@@ -49,8 +49,6 @@ class CleanupChunksTest extends TestCase {
 
 	/**
 	 * @dataProvider providesDays
-	 * @param $inputDays
-	 * @param $expectedDays
 	 */
 	public function testCommandInput($inputDays, $expectedDays) {
 		$this->commandTester->execute([

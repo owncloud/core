@@ -64,12 +64,6 @@ class CORSMiddleware extends Middleware {
 	 */
 	private $config;
 
-	/**
-	 * @param IRequest $request
-	 * @param ControllerMethodReflector $reflector
-	 * @param IUserSession $session
-	 * @param IConfig $config
-	 */
 	public function __construct(
 		IRequest $request,
 		ControllerMethodReflector $reflector,

@@ -22,10 +22,6 @@ class TrustStore {
 	private FileAccessHelper $fileAccessHelper;
 	private EnvironmentHelper $environmentHelper;
 
-	/**
-	 * @param FileAccessHelper $fileAccessHelper
-	 * @param EnvironmentHelper $environmentHelper
-	 */
 	public function __construct(
 		FileAccessHelper $fileAccessHelper,
 		EnvironmentHelper $environmentHelper

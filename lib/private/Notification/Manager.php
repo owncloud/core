@@ -224,7 +224,6 @@ class Manager implements IManager {
 	}
 
 	/**
-	 * @param INotification $notification
 	 * @return void
 	 * @throws \InvalidArgumentException When the notification is not valid
 	 * @since 8.2.0
@@ -245,7 +244,6 @@ class Manager implements IManager {
 	}
 
 	/**
-	 * @param INotification $notification
 	 * @param string $languageCode The code of the language that should be used to prepare the notification
 	 * @return INotification
 	 * @throws \InvalidArgumentException When the notification was not prepared by a notifier
@@ -274,7 +272,6 @@ class Manager implements IManager {
 	}
 
 	/**
-	 * @param INotification $notification
 	 * @return void
 	 */
 	public function markProcessed(INotification $notification) {
@@ -286,7 +283,6 @@ class Manager implements IManager {
 	}
 
 	/**
-	 * @param INotification $notification
 	 * @return int
 	 */
 	public function getCount(INotification $notification) {

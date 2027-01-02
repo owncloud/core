@@ -1462,7 +1462,6 @@ class FileTest extends TestCase {
 	 * returns an array of file information filesize, mtime, filetype,  mimetype
 	 *
 	 * @param string $path
-	 * @param View $userView
 	 * @return array
 	 */
 	private function getFileInfos($path = '', View $userView = null) {

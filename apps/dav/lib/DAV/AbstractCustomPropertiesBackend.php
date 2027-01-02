@@ -114,7 +114,6 @@ abstract class AbstractCustomPropertiesBackend implements BackendInterface {
 	 * Returns a list of properties for these nodes
 	 *
 	 * @param string $path path
-	 * @param INode $node
 	 * @param array $requestedProperties requested properties or empty array for "all"
 	 * @return array
 	 * @note The properties list is a list of propertynames the client
@@ -137,7 +136,6 @@ abstract class AbstractCustomPropertiesBackend implements BackendInterface {
 	/**
 	 * Bulk load properties for children
 	 *
-	 * @param INode $node
 	 * @param array $requestedProperties requested properties
 	 *
 	 * @return void
@@ -181,7 +179,6 @@ abstract class AbstractCustomPropertiesBackend implements BackendInterface {
 	 * Fetches properties for a path.
 	 *
 	 * @param string $path
-	 * @param PropFind $propFind
 	 * @return void
 	 */
 	public function propFind($path, PropFind $propFind) {
@@ -216,7 +213,6 @@ abstract class AbstractCustomPropertiesBackend implements BackendInterface {
 	 * Updates properties for a path
 	 *
 	 * @param string $path
-	 * @param PropPatch $propPatch
 	 *
 	 * @return void
 	 */

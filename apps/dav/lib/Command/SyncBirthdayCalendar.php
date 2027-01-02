@@ -37,10 +37,6 @@ class SyncBirthdayCalendar extends Command {
 	/** @var IUserManager */
 	private $userManager;
 
-	/**
-	 * @param IUserManager $userManager
-	 * @param BirthdayService $birthdayService
-	 */
 	public function __construct(IUserManager $userManager, BirthdayService $birthdayService) {
 		parent::__construct();
 		$this->birthdayService = $birthdayService;
@@ -59,9 +55,6 @@ class SyncBirthdayCalendar extends Command {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
-	 *
 	 * @return int 0 if everything went fine, or an exit code
 	 */
 	protected function execute(InputInterface $input, OutputInterface $output): int {

@@ -73,9 +73,6 @@ class Lock extends Entity implements ILock {
 		$this->addType('ownerAccountId', 'integer');
 	}
 
-	/**
-	 * @param $token
-	 */
 	public function setToken($token) {
 		parent::setter('token', [$token]);
 		parent::setter('tokenHash', [\md5($token)]);

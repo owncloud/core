@@ -69,10 +69,6 @@ class UserMountCache implements IUserMountCache {
 
 	/**
 	 * UserMountCache constructor.
-	 *
-	 * @param IDBConnection $connection
-	 * @param IUserManager $userManager
-	 * @param ILogger $logger
 	 */
 	public function __construct(IDBConnection $connection, IUserManager $userManager, ILogger $logger) {
 		$this->connection = $connection;
@@ -211,7 +207,6 @@ class UserMountCache implements IUserMountCache {
 	}
 
 	/**
-	 * @param IUser $user
 	 * @return ICachedMountInfo[]
 	 */
 	public function getMountsForUser(IUser $user) {
@@ -266,7 +261,6 @@ class UserMountCache implements IUserMountCache {
 	}
 
 	/**
-	 * @param $fileId
 	 * @return array
 	 * @throws \OCP\Files\NotFoundException
 	 */
@@ -322,8 +316,6 @@ class UserMountCache implements IUserMountCache {
 
 	/**
 	 * Remove all cached mounts for a user
-	 *
-	 * @param IUser $user
 	 */
 	public function removeUserMounts(IUser $user) {
 		$builder = $this->connection->getQueryBuilder();

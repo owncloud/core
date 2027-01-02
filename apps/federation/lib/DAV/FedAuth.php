@@ -31,8 +31,6 @@ class FedAuth extends AbstractBasic {
 
 	/**
 	 * FedAuth constructor.
-	 *
-	 * @param DbHandler $db
 	 */
 	public function __construct(DbHandler $db) {
 		$this->db = $db;

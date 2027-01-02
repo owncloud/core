@@ -150,7 +150,6 @@ class SecurityMiddlewareTest extends TestCase {
 	/**
 	 * @param string $method
 	 * @param string $test
-	 * @param $status
 	 * @throws ReflectionException
 	 */
 	private function ajaxExceptionStatus($method, $test, $status) {
@@ -456,7 +455,6 @@ class SecurityMiddlewareTest extends TestCase {
 
 	/**
 	 * @dataProvider exceptionProvider
-	 * @param SecurityException $exception
 	 * @throws \Exception
 	 */
 	public function testAfterExceptionReturnsTemplateResponse(SecurityException $exception) {

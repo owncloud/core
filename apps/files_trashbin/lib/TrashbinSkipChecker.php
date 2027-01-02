@@ -45,10 +45,6 @@ class TrashbinSkipChecker {
 	 */
 	private $config;
 
-	/**
-	 * @param ILogger $logger
-	 * @param IConfig $config
-	 */
 	public function __construct(
 		ILogger $logger,
 		IConfig $config

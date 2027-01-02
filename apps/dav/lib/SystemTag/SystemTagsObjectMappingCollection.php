@@ -194,8 +194,6 @@ class SystemTagsObjectMappingCollection implements ICollection {
 	 * Create a sabre node for the mapping of the
 	 * given system tag to the collection's object
 	 *
-	 * @param ISystemTag $tag
-	 *
 	 * @return SystemTagNode
 	 */
 	private function makeNode(ISystemTag $tag) {

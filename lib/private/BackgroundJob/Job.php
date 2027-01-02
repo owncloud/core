@@ -59,7 +59,6 @@ abstract class Job implements IJob {
 
 	/**
 	 * @param JobList $jobList
-	 * @param ILogger $logger
 	 */
 	public function execute($jobList, ILogger $logger = null) {
 		$jobList->setLastRun($this);

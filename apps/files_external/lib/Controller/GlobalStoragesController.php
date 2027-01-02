@@ -44,7 +44,6 @@ class GlobalStoragesController extends StoragesController {
 	 * @param IRequest $request request object
 	 * @param IL10N $l10n l10n service
 	 * @param IGlobalStoragesService $globalStoragesService storage service
-	 * @param ILogger $logger
 	 */
 	public function __construct(
 		$AppName,

@@ -58,22 +58,17 @@ interface IProvider {
 	/**
 	 * Invalidate (delete) the given token
 	 *
-	 * @param IUser $user
 	 * @param int $id
 	 */
 	public function invalidateTokenById(IUser $user, $id);
 
 	/**
 	 * Save the updated token
-	 *
-	 * @param IToken $token
 	 */
 	public function updateToken(IToken $token);
 
 	/**
 	 * Update token activity timestamp
-	 *
-	 * @param IToken $token
 	 */
 	public function updateTokenActivity(IToken $token);
 
@@ -83,7 +78,6 @@ interface IProvider {
 	 * The provider may limit the number of result rows in case of an abuse
 	 * where a high number of (session) tokens is generated
 	 *
-	 * @param IUser $user
 	 * @return IToken[]
 	 */
 	public function getTokenByUser(IUser $user);
@@ -91,7 +85,6 @@ interface IProvider {
 	/**
 	 * Get the (unencrypted) password of the given token
 	 *
-	 * @param IToken $token
 	 * @param string $tokenId
 	 * @throws InvalidTokenException
 	 * @throws PasswordlessTokenException
@@ -102,7 +95,6 @@ interface IProvider {
 	/**
 	 * Encrypt and set the password of the given token
 	 *
-	 * @param IToken $token
 	 * @param string $tokenId
 	 * @param string $password
 	 * @throws InvalidTokenException

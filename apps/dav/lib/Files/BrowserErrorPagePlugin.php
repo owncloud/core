@@ -41,7 +41,6 @@ class BrowserErrorPagePlugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param Server $server
 	 * @return void
 	 */
 	public function initialize(Server $server) {
@@ -50,7 +49,6 @@ class BrowserErrorPagePlugin extends ServerPlugin {
 	}
 
 	/**
-	 * @param IRequest $request
 	 * @return bool
 	 */
 	public static function isBrowserRequest(IRequest $request) {
@@ -66,9 +64,6 @@ class BrowserErrorPagePlugin extends ServerPlugin {
 		]);
 	}
 
-	/**
-	 * @param \Throwable $ex
-	 */
 	public function logException(\Throwable $ex) {
 		if ($ex instanceof Exception) {
 			$httpCode = $ex->getHTTPCode();
@@ -87,7 +82,6 @@ class BrowserErrorPagePlugin extends ServerPlugin {
 
 	/**
 	 * @codeCoverageIgnore
-	 * @param \Throwable $ex
 	 * @return bool|string
 	 */
 	public function generateBody(\Throwable $ex) {

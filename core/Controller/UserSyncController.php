@@ -58,9 +58,6 @@ class UserSyncController extends OCSController {
 	 * UserSyncController constructor.
 	 *
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param SyncService $syncService
-	 * @param IUserManager $userManager
 	 */
 	public function __construct(
 		$appName,

@@ -931,10 +931,6 @@ class ManagerTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider dataGeneralChecks
-	 *
-	 * @param $share
-	 * @param $exceptionMessage
-	 * @param $exception
 	 */
 	public function testGeneralChecks($share, $exceptionMessage, $exception) {
 		$thrown = null;
@@ -1028,11 +1024,6 @@ class ManagerTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider dataShareNotEnoughPermissions
-	 *
-	 * @param $share
-	 * @param $superShareNode
-	 * @param $exceptionMessage
-	 * @param $exception
 	 */
 	public function testShareNotEnoughPermissions($share, $superShareNode, $exceptionMessage, $exception): void {
 		$sharer = $this->createMock(IUser::class);

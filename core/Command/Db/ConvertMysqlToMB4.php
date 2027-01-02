@@ -42,10 +42,6 @@ class ConvertMysqlToMB4 extends Command {
 	/** @var IURLGenerator */
 	private $urlGenerator;
 
-	/**
-	 * @param IConfig $config
-	 * @param IDBConnection $connection
-	 */
 	public function __construct(IConfig $config, IDBConnection $connection, IURLGenerator $urlGenerator) {
 		$this->config = $config;
 		$this->connection = $connection;

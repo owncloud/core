@@ -39,7 +39,6 @@ class AccountCheckException extends Exception {
 	/**
 	 * AccountCheckException constructor.
 	 *
-	 * @param RedirectResponse $redirectResponse
 	 * @param string $message
 	 * @param int $code
 	 * @param \Throwable|null $previous

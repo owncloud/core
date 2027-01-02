@@ -64,7 +64,6 @@ interface IProvider {
 	 *
 	 * @since 9.1.0
 	 *
-	 * @param IUser $user
 	 * @return Template
 	 */
 	public function getTemplate(IUser $user);
@@ -74,7 +73,6 @@ interface IProvider {
 	 *
 	 * @since 9.1.0
 	 *
-	 * @param IUser $user
 	 * @param string $challenge
 	 */
 	public function verifyChallenge(IUser $user, $challenge);
@@ -84,7 +82,6 @@ interface IProvider {
 	 *
 	 * @since 9.1.0
 	 *
-	 * @param IUser $user
 	 * @return boolean
 	 */
 	public function isTwoFactorAuthEnabledForUser(IUser $user);

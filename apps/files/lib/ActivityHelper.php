@@ -31,9 +31,6 @@ class ActivityHelper {
 	/** @var \OCP\ITagManager */
 	protected $tagManager;
 
-	/**
-	 * @param ITagManager $tagManager
-	 */
 	public function __construct(ITagManager $tagManager) {
 		$this->tagManager = $tagManager;
 	}

@@ -217,8 +217,6 @@ class CommentsPropertiesPluginTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider nodeProvider
-	 * @param $node
-	 * @param $expectedSuccessful
 	 */
 	public function testHandleGetPropertiesCorrectNode($node, $expectedSuccessful) {
 		$propFind = $this->getMockBuilder('\Sabre\DAV\PropFind')
@@ -246,9 +244,6 @@ class CommentsPropertiesPluginTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider baseUriProvider
-	 * @param $baseUri
-	 * @param $fid
-	 * @param $expectedHref
 	 */
 	public function testGetCommentsLink($baseUri, $fid, $expectedHref) {
 		$node = $this->getMockBuilder('\OCA\DAV\Connector\Sabre\File')
@@ -275,7 +270,6 @@ class CommentsPropertiesPluginTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider userProvider
-	 * @param $user
 	 */
 	public function testGetUnreadCount($user) {
 		$node = $this->getMockBuilder('\OCA\DAV\Connector\Sabre\File')
@@ -304,7 +298,6 @@ class CommentsPropertiesPluginTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider userProvider
-	 * @param $user
 	 */
 	public function testGetUnreadCountWithZeroUnread($user) {
 		$node = $this->getMockBuilder('\OCA\DAV\Connector\Sabre\File')

@@ -63,16 +63,6 @@ class ServerFactory {
 	/** @var ITimeFactory */
 	private $timeFactory;
 
-	/**
-	 * @param IConfig $config
-	 * @param ILogger $logger
-	 * @param IDBConnection $databaseConnection
-	 * @param IUserSession $userSession
-	 * @param IMountManager $mountManager
-	 * @param ITagManager $tagManager
-	 * @param IRequest $request
-	 * @param ITimeFactory $timeFactory
-	 */
 	public function __construct(
 		IConfig $config,
 		ILogger $logger,
@@ -96,7 +86,6 @@ class ServerFactory {
 	/**
 	 * @param string $baseUri
 	 * @param string $requestUri
-	 * @param BackendInterface $authBackend
 	 * @param callable $viewCallBack callback that should return the view for the dav endpoint
 	 * @param bool $isPublicAccess whether DAV is accessed through a public link
 	 * @return Server

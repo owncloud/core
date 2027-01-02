@@ -240,7 +240,6 @@ class TransferOwnership extends Command {
 	}
 
 	/**
-	 * @param OutputInterface $output
 	 * @throws \Exception
 	 */
 	protected function analyse(OutputInterface $output) {
@@ -301,8 +300,6 @@ class TransferOwnership extends Command {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @return boolean if there were some skipped shares
 	 */
 	private function collectUsersShares(InputInterface $input, OutputInterface $output) {
@@ -380,9 +377,6 @@ class TransferOwnership extends Command {
 		return $skipped > 0;
 	}
 
-	/**
-	 * @param OutputInterface $output
-	 */
 	protected function transfer(OutputInterface $output) {
 		$view = new View();
 		$output->writeln("Transferring files to $this->finalTarget ...");
@@ -404,9 +398,6 @@ class TransferOwnership extends Command {
 		}
 	}
 
-	/**
-	 * @param OutputInterface $output
-	 */
 	private function restoreShares(OutputInterface $output) {
 		$output->writeln("Restoring shares ...");
 		$progress = new ProgressBar($output, \count($this->shares));

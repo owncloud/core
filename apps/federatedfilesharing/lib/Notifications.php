@@ -53,13 +53,6 @@ class Notifications {
 	/** @var IConfig */
 	private $config;
 
-	/**
-	 * @param AddressHandler $addressHandler
-	 * @param IClientService $httpClientService
-	 * @param DiscoveryManager $discoveryManager
-	 * @param IJobList $jobList
-	 * @param IConfig $config
-	 */
 	public function __construct(
 		AddressHandler $addressHandler,
 		IClientService $httpClientService,
@@ -79,9 +72,6 @@ class Notifications {
 	/**
 	 * send server-to-server share to remote server
 	 *
-	 * @param Address $shareWithAddress
-	 * @param Address $ownerAddress
-	 * @param Address $sharedByAddress
 	 * @param string $token
 	 * @param string $name
 	 * @param string $remote_id
@@ -390,12 +380,6 @@ class Notifications {
 	}
 
 	/**
-	 * @param Address $shareWithAddress
-	 * @param Address $ownerAddress
-	 * @param Address $sharedByAddress
-	 * @param $token
-	 * @param $name
-	 * @param $remote_id
 	 * @return bool
 	 * @throws \Exception
 	 */
@@ -428,12 +412,6 @@ class Notifications {
 	}
 
 	/**
-	 * @param Address $shareWithAddress
-	 * @param Address $ownerAddress
-	 * @param Address $sharedByAddress
-	 * @param $token
-	 * @param $name
-	 * @param $remote_id
 	 * @return array|bool
 	 * @throws \Exception
 	 */

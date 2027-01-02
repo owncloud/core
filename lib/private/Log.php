@@ -164,7 +164,6 @@ class Log implements ILogger {
 	 * System is unusable.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 */
 	public function emergency($message, array $context = []) {
@@ -178,7 +177,6 @@ class Log implements ILogger {
 	 * trigger the SMS alerts and wake you up.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 */
 	public function alert($message, array $context = []) {
@@ -191,7 +189,6 @@ class Log implements ILogger {
 	 * Example: Application component unavailable, unexpected exception.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 */
 	public function critical($message, array $context = []) {
@@ -203,7 +200,6 @@ class Log implements ILogger {
 	 * be logged and monitored.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 */
 	public function error($message, array $context = []) {
@@ -217,7 +213,6 @@ class Log implements ILogger {
 	 * that are not necessarily wrong.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 */
 	public function warning($message, array $context = []) {
@@ -228,7 +223,6 @@ class Log implements ILogger {
 	 * Normal but significant events.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 */
 	public function notice($message, array $context = []) {
@@ -241,7 +235,6 @@ class Log implements ILogger {
 	 * Example: User logs in, SQL logs.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 */
 	public function info($message, array $context = []) {
@@ -252,7 +245,6 @@ class Log implements ILogger {
 	 * Detailed debug information.
 	 *
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 */
 	public function debug($message, array $context = []) {
@@ -264,7 +256,6 @@ class Log implements ILogger {
 	 *
 	 * @param mixed $level
 	 * @param string $message
-	 * @param array $context
 	 * @return void
 	 */
 	public function log($level, $message, array $context = []) {
@@ -423,7 +414,6 @@ class Log implements ILogger {
 	 * Logs an exception very detailed
 	 *
 	 * @param \Exception | \Throwable $exception
-	 * @param array $context
 	 * @return void
 	 * @since 8.2.0
 	 */
@@ -456,7 +446,6 @@ class Log implements ILogger {
 	}
 
 	/**
-	 * @param $trace
 	 * @return array|string|string[]|null
 	 */
 	public static function replaceSensitiveData($trace) {

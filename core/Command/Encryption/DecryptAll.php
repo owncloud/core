@@ -58,13 +58,6 @@ class DecryptAll extends Command {
 	/** @var \OC\Encryption\DecryptAll */
 	protected $decryptAll;
 
-	/**
-	 * @param IManager $encryptionManager
-	 * @param IAppManager $appManager
-	 * @param IConfig $config
-	 * @param \OC\Encryption\DecryptAll $decryptAll
-	 * @param QuestionHelper $questionHelper
-	 */
 	public function __construct(
 		IManager $encryptionManager,
 		IAppManager $appManager,

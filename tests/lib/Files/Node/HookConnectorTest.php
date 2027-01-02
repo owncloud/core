@@ -111,7 +111,6 @@ class HookConnectorTest extends TestCase {
 	}
 
 	/**
-	 * @param callable $operation
 	 * @param string $expectedHook
 	 * @dataProvider viewToNodeProvider
 	 */
@@ -155,7 +154,6 @@ class HookConnectorTest extends TestCase {
 	}
 
 	/**
-	 * @param callable $operation
 	 * @param string $expectedHook
 	 * @dataProvider viewToNodeProviderCopyRename
 	 */

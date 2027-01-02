@@ -63,8 +63,6 @@ namespace OCP;
  */
 interface IRequest {
 	/**
-	 * @param string $name
-	 *
 	 * @return string|null
 	 * @since 6.0.0
 	 */

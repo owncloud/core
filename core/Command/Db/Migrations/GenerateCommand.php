@@ -91,9 +91,6 @@ class Version<version> implements ISqlMigration {
 	/** @var IDBConnection */
 	private $connection;
 
-	/**
-	 * @param IDBConnection $connection
-	 */
 	public function __construct(IDBConnection $connection) {
 		$this->connection = $connection;
 
@@ -122,7 +119,6 @@ class Version<version> implements ISqlMigration {
 	}
 
 	/**
-	 * @param MigrationService $ms
 	 * @param string $version
 	 * @param string $kind
 	 * @return string

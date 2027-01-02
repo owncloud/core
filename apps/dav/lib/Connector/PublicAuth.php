@@ -51,11 +51,6 @@ class PublicAuth extends AbstractBasic {
 	/** @var IRequest */
 	private $request;
 
-	/**
-	 * @param IRequest $request
-	 * @param IManager $shareManager
-	 * @param ISession $session
-	 */
 	public function __construct(
 		IRequest $request,
 		IManager $shareManager,

@@ -32,15 +32,6 @@ class Verifier {
 
 	/**
 	 * Verifier constructor.
-	 *
-	 * @param ChainValidator $chainValidator
-	 * @param AlgorithmAllowlist $algorithmAllowlist
-	 * @param ManifestVerifier $manifestVerifier
-	 * @param CrlProvider $crlProvider
-	 * @param AppIdResolver $appIdResolver
-	 * @param IntegrityDiffer $integrityDiffer
-	 * @param OnDiskHasher $onDiskHasher
-	 * @param FileAccessHelper $fileAccessHelper
 	 */
 	public function __construct(
 		ChainValidator $chainValidator,

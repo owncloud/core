@@ -32,9 +32,6 @@ class Output implements IOutput {
 	/** @var string */
 	private $webRoot;
 
-	/**
-	 * @param $webRoot
-	 */
 	public function __construct($webRoot) {
 		$this->webRoot = $webRoot;
 	}

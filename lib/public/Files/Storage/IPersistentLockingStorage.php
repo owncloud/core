@@ -38,7 +38,6 @@ interface IPersistentLockingStorage {
 	 * of exclusive locks.
 	 *
 	 * @param string $internalPath
-	 * @param array $lockInfo
 	 * @return ILock newly created lock
 	 * @since 10.1.0
 	 */
@@ -46,7 +45,6 @@ interface IPersistentLockingStorage {
 
 	/**
 	 * @param string $internalPath storage internal path to query
-	 * @param array $lockInfo
 	 * @return bool true if the lock was deleted, false if no such lock existed
 	 * @since 10.1.0
 	 */

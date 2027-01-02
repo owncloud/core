@@ -52,11 +52,6 @@ class AuthSettingsController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IProvider $tokenProvider
-	 * @param IUserManager $userManager
-	 * @param ISession $session
-	 * @param ISecureRandom $random
 	 * @param string $uid
 	 */
 	public function __construct(

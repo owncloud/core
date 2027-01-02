@@ -33,9 +33,6 @@ class Apps {
 	/** @var \OCP\App\IAppManager */
 	private $appManager;
 
-	/**
-	 * @param \OCP\App\IAppManager $appManager
-	 */
 	public function __construct(\OCP\App\IAppManager $appManager) {
 		$this->appManager = $appManager;
 	}

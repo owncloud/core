@@ -42,9 +42,6 @@ class Db implements IDb {
 	 */
 	protected $connection;
 
-	/**
-	 * @param IDBConnection $connection
-	 */
 	public function __construct(IDBConnection $connection) {
 		$this->connection = $connection;
 	}

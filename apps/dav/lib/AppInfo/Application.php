@@ -35,8 +35,6 @@ use Symfony\Component\EventDispatcher\GenericEvent;
 class Application extends App {
 	/**
 	 * Application constructor.
-	 *
-	 * @param array $urlParams
 	 */
 	public function __construct(array $urlParams= []) {
 		parent::__construct('dav', $urlParams);
@@ -48,7 +46,6 @@ class Application extends App {
 	}
 
 	/**
-	 * @param IManager $contactsManager
 	 * @param string $userID
 	 */
 	public function setupContactsProvider(IManager $contactsManager, $userID) {

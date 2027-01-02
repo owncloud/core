@@ -153,7 +153,6 @@ interface IEncryptionModule {
 	/**
 	 * Initial encryption of all files
 	 *
-	 * @param InputInterface $input
 	 * @param OutputInterface $output write some status information to the terminal during encryption
 	 * @since 8.2.0
 	 */
@@ -162,7 +161,6 @@ interface IEncryptionModule {
 	/**
 	 * prepare encryption module to decrypt all files
 	 *
-	 * @param InputInterface $input
 	 * @param OutputInterface $output write some status information to the terminal during encryption
 	 * @param $user (optional) for which the files should be decrypted, default = all users
 	 * @return bool return false on failure or if it isn't supported by the module

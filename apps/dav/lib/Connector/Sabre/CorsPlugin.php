@@ -52,9 +52,6 @@ class CorsPlugin extends ServerPlugin {
 	 */
 	private $alreadyExecuted = false;
 
-	/**
-	 * @param IUserSession $userSession
-	 */
 	public function __construct(IUserSession $userSession) {
 		$this->userSession = $userSession;
 	}
@@ -89,7 +86,6 @@ class CorsPlugin extends ServerPlugin {
 	 *
 	 * This method should set up the required event subscriptions.
 	 *
-	 * @param \Sabre\DAV\Server $server
 	 * @return void
 	 */
 	public function initialize(\Sabre\DAV\Server $server) {
@@ -118,8 +114,6 @@ class CorsPlugin extends ServerPlugin {
 	/**
 	 * This method sets the cors headers for all requests
 	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return void
 	 */
 	public function setCorsHeaders(RequestInterface $request, ResponseInterface $response) {
@@ -145,9 +139,6 @@ class CorsPlugin extends ServerPlugin {
 
 	/**
 	 * Handles the OPTIONS request
-	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 *
 	 * @return false|void
 	 * @throws \InvalidArgumentException

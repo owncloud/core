@@ -38,10 +38,6 @@ class ListConfigs extends Base {
 	/** @var IAppConfig */
 	protected $appConfig;
 
-	/**
-	 * @param SystemConfig $systemConfig
-	 * @param IAppConfig $appConfig
-	 */
 	public function __construct(SystemConfig $systemConfig, IAppConfig $appConfig) {
 		parent::__construct();
 		$this->systemConfig = $systemConfig;

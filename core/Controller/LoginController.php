@@ -66,13 +66,6 @@ class LoginController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IUserManager $userManager
-	 * @param IConfig $config
-	 * @param ISession $session
-	 * @param Session $userSession
-	 * @param IURLGenerator $urlGenerator
-	 * @param Manager $twoFactorManager
 	 */
 	public function __construct(
 		$appName,

@@ -48,8 +48,6 @@ abstract class NodeTest extends TestCase {
 	}
 
 	/**
-	 * @param $path
-	 * @param IStorage $storage
 	 * @return Node
 	 */
 	abstract protected function createTestNode($path, IStorage $storage = null);

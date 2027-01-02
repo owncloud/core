@@ -30,9 +30,6 @@ use phpseclib3\File\X509;
 class ChainValidator {
 	private TrustStore $trustStore;
 
-	/**
-	 * @param TrustStore $trustStore
-	 */
 	public function __construct(TrustStore $trustStore) {
 		$this->trustStore = $trustStore;
 	}
@@ -210,8 +207,6 @@ class ChainValidator {
 	/**
 	 * Helper: check if value is in array (simple linear search for strings).
 	 *
-	 * @param array $arr
-	 * @param string $value
 	 * @return bool
 	 */
 	private function arrayContains(array $arr, string $value): bool {

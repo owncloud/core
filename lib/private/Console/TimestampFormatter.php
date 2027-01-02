@@ -32,10 +32,6 @@ class TimestampFormatter implements OutputFormatterInterface {
 	/** @var OutputFormatterInterface  */
 	private $formatter;
 
-	/**
-	 * @param IConfig $config
-	 * @param OutputFormatterInterface $formatter
-	 */
 	public function __construct(IConfig $config, OutputFormatterInterface $formatter) {
 		$this->config = $config;
 		$this->formatter = $formatter;

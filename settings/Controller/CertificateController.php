@@ -47,11 +47,6 @@ class CertificateController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param ICertificateManager $userCertificateManager
-	 * @param ICertificateManager $systemCertificateManager
-	 * @param IL10N $l10n
-	 * @param IAppManager $appManager
 	 */
 	public function __construct(
 		$appName,
@@ -82,7 +77,6 @@ class CertificateController extends Controller {
 	/**
 	 * Add a new root certificate to a trust store
 	 *
-	 * @param ICertificateManager $certificateManager
 	 * @return array
 	 */
 	private function addCertificate(ICertificateManager $certificateManager) {

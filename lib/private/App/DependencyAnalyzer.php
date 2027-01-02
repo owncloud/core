@@ -36,17 +36,12 @@ class DependencyAnalyzer {
 	/** @var array */
 	private $appInfo;
 
-	/**
-	 * @param Platform $platform
-	 * @param \OCP\IL10N $l
-	 */
 	public function __construct(Platform $platform, IL10N $l) {
 		$this->platform = $platform;
 		$this->l = $l;
 	}
 
 	/**
-	 * @param array $app
 	 * @return array of missing dependencies
 	 */
 	public function analyze(array $app) {
@@ -128,7 +123,6 @@ class DependencyAnalyzer {
 	}
 
 	/**
-	 * @param array $dependencies
 	 * @return array
 	 */
 	private function analyzePhpVersion(array $dependencies) {
@@ -155,7 +149,6 @@ class DependencyAnalyzer {
 	}
 
 	/**
-	 * @param array $dependencies
 	 * @return array
 	 */
 	private function analyzeDatabases(array $dependencies) {
@@ -182,7 +175,6 @@ class DependencyAnalyzer {
 	}
 
 	/**
-	 * @param array $dependencies
 	 * @return array
 	 */
 	private function analyzeCommands(array $dependencies) {
@@ -212,7 +204,6 @@ class DependencyAnalyzer {
 	}
 
 	/**
-	 * @param array $dependencies
 	 * @return array
 	 */
 	private function analyzeLibraries(array $dependencies) {
@@ -261,7 +252,6 @@ class DependencyAnalyzer {
 	}
 
 	/**
-	 * @param array $dependencies
 	 * @return array
 	 */
 	private function analyzeOS(array $dependencies) {
@@ -289,8 +279,6 @@ class DependencyAnalyzer {
 	}
 
 	/**
-	 * @param array $dependencies
-	 * @param array $appInfo
 	 * @return array
 	 */
 	private function analyzeOC(array $dependencies, array $appInfo) {
@@ -324,7 +312,6 @@ class DependencyAnalyzer {
 	}
 
 	/**
-	 * @param $element
 	 * @return mixed
 	 */
 	private function getValue($element) {

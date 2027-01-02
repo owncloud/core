@@ -335,8 +335,6 @@ class OC_Defaults {
 
 	/**
 	 * @internal Used for unit tests
-	 *
-	 * @param IConfig $config
 	 */
 	public function setConfig(IConfig $config) {
 		$this->config = $config;

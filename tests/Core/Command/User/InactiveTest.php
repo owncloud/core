@@ -97,10 +97,6 @@ class InactiveTest extends TestCase {
 
 	/**
 	 * @dataProvider validDays
-	 *
-	 * @param $users
-	 * @param $days
-	 * @param $expectedCount
 	 */
 	public function testWithValidDays($users, $days, $expectedCount) {
 		$this->consoleInput->expects($this->once())

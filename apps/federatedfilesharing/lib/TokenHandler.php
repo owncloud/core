@@ -36,8 +36,6 @@ class TokenHandler {
 
 	/**
 	 * TokenHandler constructor.
-	 *
-	 * @param ISecureRandom $secureRandom
 	 */
 	public function __construct(ISecureRandom $secureRandom) {
 		$this->secureRandom = $secureRandom;

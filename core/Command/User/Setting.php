@@ -40,11 +40,6 @@ class Setting extends Base {
 	/** @var IDBConnection */
 	protected $connection;
 
-	/**
-	 * @param IUserManager $userManager
-	 * @param IConfig $config
-	 * @param IDBConnection $connection
-	 */
 	public function __construct(IUserManager $userManager, IConfig $config, IDBConnection $connection) {
 		parent::__construct();
 		$this->userManager = $userManager;

@@ -31,8 +31,6 @@ class Apps implements ISettings {
 
 	/**
 	 * Apps constructor.
-	 *
-	 * @param IConfig $config
 	 */
 	public function __construct(IConfig $config) {
 		$this->config = $config;

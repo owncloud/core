@@ -40,8 +40,6 @@ class MetaFolder extends Collection {
 
 	/**
 	 * MetaFolder constructor.
-	 *
-	 * @param Folder $folder
 	 */
 	public function __construct(Folder $folder) {
 		$this->folder = $folder;

@@ -101,23 +101,6 @@ class UsersController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IUserManager $userManager
-	 * @param IGroupManager $groupManager
-	 * @param Session $userSession
-	 * @param IConfig $config
-	 * @param ISecureRandom $secureRandom
-	 * @param $isAdmin
-	 * @param IL10N $l10n
-	 * @param ILogger $log
-	 * @param \OC_Defaults $defaults
-	 * @param IMailer $mailer
-	 * @param ITimeFactory $timeFactory
-	 * @param $fromMailAddress
-	 * @param IURLGenerator $urlGenerator
-	 * @param IAppManager $appManager
-	 * @param IAvatarManager $avatarManager
-	 * @param EventDispatcherInterface $eventDispatcher
 	 */
 	public function __construct(
 		$appName,
@@ -166,7 +149,6 @@ class UsersController extends Controller {
 	}
 
 	/**
-	 * @param IUser $user
 	 * @param IGroup[]|null $userGroups
 	 * @return array
 	 */
@@ -421,7 +403,6 @@ class UsersController extends Controller {
 	 *
 	 * @param string $username
 	 * @param string $password
-	 * @param array $groups
 	 * @param string $email
 	 * @return DataResponse
 	 */
@@ -622,7 +603,6 @@ class UsersController extends Controller {
 	 * @NoAdminRequired
 	 * @NoSubadminRequired
 	 *
-	 * @param $userId
 	 * @return TemplateResponse
 	 */
 	public function resendToken($userId) {
@@ -678,7 +658,6 @@ class UsersController extends Controller {
 	/**
 	 * @NoAdminRequired
 	 *
-	 * @param $userId
 	 * @return JSONResponse
 	 */
 	public function resendInvitation($userId) {
@@ -745,9 +724,6 @@ class UsersController extends Controller {
 	 * @NoSubadminRequired
 	 * @NoCSRFRequired
 	 *
-	 * @param $token
-	 * @param $userId
-	 * @param $password
 	 * @return JSONResponse
 	 */
 	public function setPassword($token, $userId, $password) {
@@ -825,7 +801,6 @@ class UsersController extends Controller {
 	}
 
 	/**
-	 * @param $userId
 	 * @throws \Exception
 	 */
 	protected function sendNotificationMail($userId) {
@@ -1202,8 +1177,6 @@ class UsersController extends Controller {
 	 * @NoAdminRequired
 	 * @NoSubadminRequired
 	 *
-	 * @param $token
-	 * @param $userId
 	 * @return RedirectResponse
 	 * @throws \Exception
 	 */

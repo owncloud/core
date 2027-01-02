@@ -48,11 +48,6 @@ class MountProvider implements IMountProvider {
 	 */
 	protected $logger;
 
-	/**
-	 * @param \OCP\IConfig $config
-	 * @param IManager $shareManager
-	 * @param ILogger $logger
-	 */
 	public function __construct(IConfig $config, IManager $shareManager, ILogger $logger) {
 		$this->config = $config;
 		$this->shareManager = $shareManager;
@@ -62,8 +57,6 @@ class MountProvider implements IMountProvider {
 	/**
 	 * Get all mountpoints applicable for the user and check for shares where we need to update the etags
 	 *
-	 * @param \OCP\IUser $user
-	 * @param \OCP\Files\Storage\IStorageFactory $storageFactory
 	 * @return \OCP\Files\Mount\IMountPoint[]
 	 */
 	public function getMountsForUser(IUser $user, IStorageFactory $storageFactory) {

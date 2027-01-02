@@ -168,8 +168,6 @@ class ScanTest extends TestCase {
 
 	/**
 	 * @dataProvider userInputData
-	 * @param $input
-	 * @param $expectedOutput
 	 */
 	public function testGroupPaginationForUsers($input, $expectedOutput) {
 		//First we populate the users
@@ -202,7 +200,6 @@ class ScanTest extends TestCase {
 
 	/**
 	 * @dataProvider multipleGroupTest
-	 * @param $input
 	 */
 	public function testMultipleGroups($input) {
 		//Create 10 users in each group

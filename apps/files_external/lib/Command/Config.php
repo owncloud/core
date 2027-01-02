@@ -82,9 +82,7 @@ class Config extends Base {
 	}
 
 	/**
-	 * @param IStorageConfig $mount
 	 * @param string $key
-	 * @param OutputInterface $output
 	 */
 	protected function getOption(IStorageConfig $mount, $key, OutputInterface $output) {
 		if ($key === 'mountpoint' || $key === 'mount_point') {
@@ -99,10 +97,8 @@ class Config extends Base {
 	}
 
 	/**
-	 * @param IStorageConfig $mount
 	 * @param string $key
 	 * @param string $value
-	 * @param OutputInterface $output
 	 */
 	protected function setOption(IStorageConfig $mount, $key, $value, OutputInterface $output) {
 		$decoded = \json_decode($value, true);

@@ -89,7 +89,6 @@ class DefaultTokenMapper extends Mapper {
 	 * The provider may limit the number of result rows in case of an abuse
 	 * where a high number of (session) tokens is generated
 	 *
-	 * @param IUser $user
 	 * @return DefaultToken[]
 	 */
 	public function getTokenByUser(IUser $user) {
@@ -111,7 +110,6 @@ class DefaultTokenMapper extends Mapper {
 	}
 
 	/**
-	 * @param IUser $user
 	 * @param int $id
 	 */
 	public function deleteById(IUser $user, $id) {

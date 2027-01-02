@@ -44,7 +44,6 @@ class ServerContainer extends SimpleContainer {
 
 	/**
 	 * @param string $appName
-	 * @param DIContainer $container
 	 */
 	public function registerAppContainer($appName, DIContainer $container) {
 		$this->appContainers[$appName] = $container;

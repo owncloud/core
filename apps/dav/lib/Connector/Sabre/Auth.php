@@ -66,12 +66,6 @@ class Auth extends AbstractBasic {
 	private $config;
 
 	/**
-	 * @param ISession $session
-	 * @param Session $userSession
-	 * @param IRequest $request
-	 * @param Manager $twoFactorManager
-	 * @param AccountModuleManager $accountModuleManager
-	 * @param IConfig $config
 	 * @param string $principalPrefix
 	 */
 	public function __construct(
@@ -153,8 +147,6 @@ class Auth extends AbstractBasic {
 	}
 
 	/**
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return array
 	 * @throws NotAuthenticated
 	 * @throws ServiceUnavailable
@@ -208,8 +200,6 @@ class Auth extends AbstractBasic {
 	}
 
 	/**
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return array
 	 * @throws NotAuthenticated
 	 * @throws ServiceUnavailable
@@ -281,7 +271,6 @@ class Auth extends AbstractBasic {
 	}
 
 	/**
-	 * @param $user
 	 * @throws ServiceUnavailable
 	 */
 	private function checkAccountModule($user): void {

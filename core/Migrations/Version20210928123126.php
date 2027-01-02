@@ -9,9 +9,6 @@ use OCP\Migration\IOutput;
  * so the behaviour does not change.
  */
 class Version20210928123126 implements ISimpleMigration {
-	/**
-	 * @param IOutput $out
-	 */
 	public function run(IOutput $out) {
 		$value = \OC::$server->getSystemConfig()->getValue('allow_user_to_change_display_name');
 		if ($value !== null) {

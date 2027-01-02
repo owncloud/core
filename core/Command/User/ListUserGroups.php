@@ -35,10 +35,6 @@ class ListUserGroups extends Base {
 	/** @var \OCP\IGroupManager */
 	protected $groupManager;
 
-	/**
-	 * @param IUserManager $userManager
-	 * @param IGroupManager $groupManager
-	 */
 	public function __construct(IUserManager $userManager, IGroupManager $groupManager) {
 		parent::__construct();
 		$this->userManager = $userManager;

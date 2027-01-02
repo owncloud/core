@@ -40,7 +40,6 @@ interface IProvider2 {
 	/**
 	 * Check if a preview can be generated for $path
 	 *
-	 * @param FileInfo $file
 	 * @return bool
 	 * @since 10.0.9
 	 */

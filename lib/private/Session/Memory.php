@@ -54,7 +54,6 @@ class Memory extends Session {
 	}
 
 	/**
-	 * @param string $key
 	 * @return mixed
 	 */
 	public function get(string $key): mixed {

@@ -97,8 +97,6 @@ class Install extends Command {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @param string[] $supportedDatabases
 	 * @return array
 	 */
@@ -172,10 +170,6 @@ class Install extends Command {
 		return $options;
 	}
 
-	/**
-	 * @param OutputInterface $output
-	 * @param $errors
-	 */
 	protected function printErrors(OutputInterface $output, $errors) {
 		foreach ($errors as $error) {
 			if (\is_array($error)) {

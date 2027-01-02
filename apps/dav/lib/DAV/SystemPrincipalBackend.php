@@ -98,7 +98,6 @@ class SystemPrincipalBackend extends AbstractBackend {
 	 * Read the PropPatch documentation for more info and examples.
 	 *
 	 * @param string $path
-	 * @param \Sabre\DAV\PropPatch $propPatch
 	 * @return void
 	 */
 	public function updatePrincipal($path, \Sabre\DAV\PropPatch $propPatch) {
@@ -129,7 +128,6 @@ class SystemPrincipalBackend extends AbstractBackend {
 	 * from working.
 	 *
 	 * @param string $prefixPath
-	 * @param array $searchProperties
 	 * @param string $test
 	 * @return array
 	 */
@@ -179,7 +177,6 @@ class SystemPrincipalBackend extends AbstractBackend {
 	 * The principals should be passed as a list of uri's.
 	 *
 	 * @param string $principal
-	 * @param array $members
 	 * @return void
 	 */
 	public function setGroupMemberSet($principal, array $members) {

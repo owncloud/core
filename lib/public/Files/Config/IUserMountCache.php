@@ -33,7 +33,6 @@ interface IUserMountCache {
 	/**
 	 * Register mounts for a user to the cache
 	 *
-	 * @param IUser $user
 	 * @param IMountPoint[] $mounts
 	 * @since 9.0.0
 	 */
@@ -42,7 +41,6 @@ interface IUserMountCache {
 	/**
 	 * Get all cached mounts for a user
 	 *
-	 * @param IUser $user
 	 * @return ICachedMountInfo[]
 	 * @since 9.0.0
 	 */
@@ -78,7 +76,6 @@ interface IUserMountCache {
 	/**
 	 * Remove all cached mounts for a user
 	 *
-	 * @param IUser $user
 	 * @since 9.0.0
 	 */
 	public function removeUserMounts(IUser $user);

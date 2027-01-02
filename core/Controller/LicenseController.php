@@ -29,9 +29,6 @@ class LicenseController extends Controller {
 	/** @var ILicenseManager */
 	private $licenseManager;
 
-	/**
-	 * @param ILicenseManager $licenseManager
-	 */
 	public function __construct($appName, IRequest $request, ILicenseManager $licenseManager) {
 		parent::__construct($appName, $request);
 		$this->licenseManager = $licenseManager;
@@ -72,7 +69,6 @@ class LicenseController extends Controller {
 
 	/**
 	 * Get the information about the state of the license for the target app.
-	 * @param string $app
 	 * @return JSONResponse
 	 */
 	public function getLicenseMessage(string $app) {

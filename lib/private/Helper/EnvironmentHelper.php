@@ -58,7 +58,6 @@ class EnvironmentHelper {
 
 	/**
 	 * Get the environment variable
-	 * @param $envVar
 	 * @return array|false|string
 	 */
 	public function getEnvVar($envVar) {

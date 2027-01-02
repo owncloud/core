@@ -174,9 +174,6 @@ class StorageConfig implements IStorageConfig {
 		return $this->backend;
 	}
 
-	/**
-	 * @param Backend $backend
-	 */
 	public function setBackend(Backend $backend) {
 		$this->backend= $backend;
 	}
@@ -188,9 +185,6 @@ class StorageConfig implements IStorageConfig {
 		return $this->authMechanism;
 	}
 
-	/**
-	 * @param AuthMechanism $authMechanism
-	 */
 	public function setAuthMechanism(AuthMechanism $authMechanism) {
 		$this->authMechanism = $authMechanism;
 	}

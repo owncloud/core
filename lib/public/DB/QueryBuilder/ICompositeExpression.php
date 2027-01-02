@@ -31,8 +31,6 @@ interface ICompositeExpression {
 	/**
 	 * Adds multiple parts to composite expression.
 	 *
-	 * @param array $parts
-	 *
 	 * @return ICompositeExpression
 	 * @since 8.2.0
 	 */

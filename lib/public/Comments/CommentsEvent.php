@@ -43,7 +43,6 @@ class CommentsEvent extends Event {
 	 * DispatcherEvent constructor.
 	 *
 	 * @param string $event
-	 * @param IComment $comment
 	 * @since 9.0.0
 	 */
 	public function __construct($event, IComment $comment) {

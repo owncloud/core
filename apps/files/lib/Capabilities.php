@@ -39,8 +39,6 @@ class Capabilities implements ICapability {
 
 	/**
 	 * Capabilities constructor.
-	 *
-	 * @param IConfig $config
 	 */
 	public function __construct(IConfig $config) {
 		$this->config = $config;

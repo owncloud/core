@@ -56,10 +56,7 @@ class MigrationService {
 	/**
 	 * MigrationService constructor.
 	 *
-	 * @param $appName
-	 * @param IDBConnection $connection
 	 * @param IOutput|null $output
-	 * @param AppLocator $appLocator
 	 * @param ILogger|null $logger
 	 * @throws \OC\NeedsUpdateException
 	 */
@@ -358,8 +355,6 @@ class MigrationService {
 
 	/**
 	 * Allows to set an IOutput implementation which is used for logging progress and messages
-	 *
-	 * @param IOutput $output
 	 */
 	public function setOutput(IOutput $output) {
 		$this->output = $output;

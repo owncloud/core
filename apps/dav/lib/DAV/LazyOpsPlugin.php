@@ -72,17 +72,12 @@ class LazyOpsPlugin extends ServerPlugin {
 		$this->mapper = $jobStatusMapper;
 	}
 
-	/**
-	 * @param Server $server
-	 */
 	public function initialize(Server $server) {
 		$this->server = $server;
 		$server->on('method:MOVE', [$this, 'httpMove'], 90);
 	}
 
 	/**
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return bool
 	 * @throws Exception\NotAuthenticated
 	 */

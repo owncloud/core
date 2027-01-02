@@ -39,7 +39,6 @@ abstract class ForwardingEmitter extends BasicEmitter {
 	/**
 	 * @param string $scope
 	 * @param string $method
-	 * @param callable $callback
 	 */
 	public function listen($scope, $method, callable $callback) {
 		parent::listen($scope, $method, $callback);
@@ -48,9 +47,6 @@ abstract class ForwardingEmitter extends BasicEmitter {
 		}
 	}
 
-	/**
-	 * @param \OC\Hooks\Emitter $emitter
-	 */
 	protected function forward(Emitter $emitter) {
 		$this->forwardEmitters[] = $emitter;
 

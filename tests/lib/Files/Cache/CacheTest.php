@@ -284,7 +284,6 @@ class CacheTest extends TestCase {
 
 	/**
 	 * @dataProvider putWithAllKindOfQuotesData
-	 * @param $fileName
 	 */
 	public function testPutWithAllKindOfQuotes($fileName) {
 		$this->assertEquals(Cache::NOT_FOUND, $this->cache->get($fileName));

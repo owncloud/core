@@ -1886,7 +1886,6 @@ class ShareesTest extends TestCase {
 	 *
 	 * @param string $searchTerm
 	 * @param string $itemType
-	 * @param array $shareTypes
 	 * @param int $page
 	 * @param int $perPage
 	 * @param bool $shareWithGroupOnly
@@ -2014,7 +2013,6 @@ class ShareesTest extends TestCase {
 	}
 
 	/**
-	 * @param array $ocs
 	 * @param string $message
 	 */
 	protected function assertOCSError(array $ocs, $message) {

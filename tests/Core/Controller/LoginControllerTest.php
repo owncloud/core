@@ -555,8 +555,6 @@ class LoginControllerTest extends TestCase {
 
 	/**
 	 * @dataProvider dataLoginWithInvalidCredentials
-	 * @param $strictLoginCheck
-	 * @param $expectedGetByEmailCalls
 	 */
 	public function testLoginWithInvalidCredentials($strictLoginCheck, $expectedGetByEmailCalls) {
 		$user = 'unknown';

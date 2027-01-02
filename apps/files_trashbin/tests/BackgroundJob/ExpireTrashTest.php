@@ -109,10 +109,6 @@ class ExpireTrashTest extends TestCase {
 	}
 
 	/**
-	 * @param $usersCount
-	 * @param $usersOffset
-	 * @param $usersHaveTrashbin
-	 * @param $expectedEndOffset
 	 * @param
 	 *
 	 * @dataProvider providesExpiryByRetention

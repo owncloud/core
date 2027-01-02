@@ -84,14 +84,6 @@ class OcmController extends Controller {
 	 * OcmController constructor.
 	 *
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param OcmMiddleware $ocmMiddleware
-	 * @param IURLGenerator $urlGenerator
-	 * @param IUserManager $userManager
-	 * @param AddressHandler $addressHandler
-	 * @param FedShareManager $fedShareManager
-	 * @param ILogger $logger
-	 * @param IConfig $config
 	 */
 	public function __construct(
 		$appName,

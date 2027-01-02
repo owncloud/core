@@ -129,7 +129,6 @@ namespace OCP\Contacts {
 		/**
 		 * Registers an address book
 		 *
-		 * @param \OCP\IAddressBook $address_book
 		 * @return void
 		 * @since 6.0.0
 		 */
@@ -138,7 +137,6 @@ namespace OCP\Contacts {
 		/**
 		 * Unregisters an address book
 		 *
-		 * @param \OCP\IAddressBook $address_book
 		 * @return void
 		 * @since 6.0.0
 		 */
@@ -148,7 +146,6 @@ namespace OCP\Contacts {
 		 * In order to improve lazy loading a closure can be registered which will be called in case
 		 * address books are actually requested
 		 *
-		 * @param \Closure $callable
 		 * @return void
 		 * @since 6.0.0
 		 */

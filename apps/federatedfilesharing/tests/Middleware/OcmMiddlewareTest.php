@@ -94,8 +94,6 @@ class OcmMiddlewareTest extends TestCase {
 	/**
 	 * @dataProvider dataTestAssertNotNull
 	 *
-	 * @param $input
-	 * @param $expectedResult
 	 * @throws BadRequestException
 	 */
 	public function testAssertNotNull($input, $expectedResult) {

@@ -103,8 +103,6 @@ class DefaultShareProviderTest extends TestCase {
 	 * @param int $fileSource
 	 * @param string $fileTarget
 	 * @param int $permissions
-	 * @param $token
-	 * @param $expiration
 	 * @return int
 	 */
 	private function addShareToDB(
@@ -3170,10 +3168,6 @@ class DefaultShareProviderTest extends TestCase {
 
 	/**
 	 * @dataProvider dataGroupDeleted
-	 *
-	 * @param $shares
-	 * @param $groupToDelete
-	 * @param $shouldBeDeleted
 	 */
 	public function testGroupDeleted($shares, $groupToDelete, $shouldBeDeleted) {
 		$qb = $this->dbConn->getQueryBuilder();

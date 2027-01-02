@@ -35,9 +35,6 @@ class Manager implements IMountManager {
 	 */
 	private $mounts = [];
 
-	/**
-	 * @param IMountPoint $mount
-	 */
 	public function addMount(IMountPoint $mount) {
 		$this->mounts[$mount->getMountPoint()] = $mount;
 	}

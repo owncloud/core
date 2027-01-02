@@ -34,7 +34,6 @@ class Query implements IQuery, \JsonSerializable {
 	private int $end;
 
 	/**
-	 * @param string $sql
 	 * @param array $params
 	 * @param int $start
 	 */

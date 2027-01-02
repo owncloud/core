@@ -51,12 +51,6 @@ class MailSettingsController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IL10N $l10n
-	 * @param IConfig $config
-	 * @param Session $userSession
-	 * @param \OC_Defaults $defaults
-	 * @param IMailer $mailer
 	 * @param string $defaultMailAddress
 	 */
 	public function __construct(

@@ -33,9 +33,6 @@ class Inactive extends Base {
 	/** @var \OCP\IUserManager */
 	protected $userManager;
 
-	/**
-	 * @param IUserManager $userManager
-	 */
 	public function __construct(IUserManager $userManager) {
 		parent::__construct();
 		$this->userManager = $userManager;

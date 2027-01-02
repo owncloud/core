@@ -33,9 +33,6 @@ class TrustedDomainHelper {
 	/** @var IConfig */
 	private $config;
 
-	/**
-	 * @param IConfig $config
-	 */
 	public function __construct(IConfig $config) {
 		$this->config = $config;
 	}
@@ -74,7 +71,6 @@ class TrustedDomainHelper {
 	 * true.
 	 * This is used to prevent Host Header Poisoning.
 	 *
-	 * @param string $domainWithPort
 	 * @return bool true if the given domain is trusted or if no trusted domains
 	 * have been configured
 	 */

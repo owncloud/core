@@ -64,9 +64,6 @@ class Router implements IRouter {
 	/** @var RequestContext */
 	protected $context;
 
-	/**
-	 * @param ILogger $logger
-	 */
 	public function __construct(ILogger $logger, $baseUrl = null) {
 		$this->logger = $logger;
 		if ($baseUrl === null) {

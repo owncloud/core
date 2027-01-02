@@ -997,7 +997,6 @@ class VersioningTest extends TestCase {
 	 * the correct 'path' and 'name'
 	 *
 	 * @dataProvider getVersionsProvider
-	 * @param string $filepath
 	 */
 	public function testGetVersions(string $filepath, bool $enableMetadata): void {
 		$this->overwriteConfig($enableMetadata);
@@ -1376,7 +1375,6 @@ class VersioningTest extends TestCase {
 	}
 
 	/**
-	 * @param View $view
 	 * @param string $path
 	 * @throws \Exception
 	 */
@@ -1403,10 +1401,6 @@ class VersioningTest extends TestCase {
 		$this->assertGreaterThan(0, \count($versions));
 	}
 
-	/**
-	 * @param string $user
-	 * @param bool $create
-	 */
 	public static function loginHelper(string $user, bool $create = false): void {
 		if ($create) {
 			OC::$server->getUserManager()->createUser($user, $user);

@@ -35,9 +35,6 @@ class Enable extends Command {
 	/** @var IAppManager */
 	protected $manager;
 
-	/**
-	 * @param IAppManager $manager
-	 */
 	public function __construct(IAppManager $manager) {
 		parent::__construct();
 		$this->manager = $manager;

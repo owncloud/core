@@ -50,8 +50,6 @@ class SharingCheckMiddleware extends Middleware {
 
 	/***
 	 * @param string $appName
-	 * @param IConfig $config
-	 * @param IAppManager $appManager
 	 */
 	public function __construct(
 		$appName,
@@ -91,7 +89,6 @@ class SharingCheckMiddleware extends Middleware {
 	 *
 	 * @param \OCP\AppFramework\Controller $controller
 	 * @param string $methodName
-	 * @param \Exception $exception
 	 * @return NotFoundResponse
 	 * @throws \Exception
 	 */

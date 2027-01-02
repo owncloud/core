@@ -56,13 +56,6 @@ class Users {
 	/** @var \OC\Authentication\TwoFactorAuth\Manager */
 	private $twoFactorAuthManager;
 
-	/**
-	 * @param IUserManager $userManager
-	 * @param IGroupManager $groupManager
-	 * @param IUserSession $userSession
-	 * @param ILogger $logger
-	 * @param IConfig $config
-	 */
 	public function __construct(
 		IUserManager $userManager,
 		IGroupManager $groupManager,

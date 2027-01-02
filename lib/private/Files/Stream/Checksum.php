@@ -66,8 +66,6 @@ class Checksum extends Wrapper {
 	}
 
 	/**
-	 * @param $source
-	 * @param $path
 	 * @param $mode the fopen's mode of the source
 	 * @return resource
 	 */
@@ -254,7 +252,6 @@ class Checksum extends Wrapper {
 	}
 
 	/**
-	 * @param $path
 	 * @return array
 	 */
 	public static function getChecksums($path) {

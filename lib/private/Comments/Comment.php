@@ -285,7 +285,6 @@ class Comment implements IComment {
 	/**
 	 * sets the creation date of the comment and returns itself
 	 *
-	 * @param \DateTime $timestamp
 	 * @return IComment
 	 * @since 9.0.0
 	 */

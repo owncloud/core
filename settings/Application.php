@@ -54,9 +54,6 @@ use OCP\Util;
  * @package OC\Settings
  */
 class Application extends App {
-	/**
-	 * @param array $urlParams
-	 */
 	public function __construct(array $urlParams=[]) {
 		parent::__construct('settings', $urlParams);
 

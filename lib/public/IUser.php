@@ -258,7 +258,6 @@ interface IUser {
 	/**
 	 * set the users' search terms
 	 *
-	 * @param array $terms
 	 * @return void
 	 * @throws NotPermittedActionException
 	 * @since 10.0.1

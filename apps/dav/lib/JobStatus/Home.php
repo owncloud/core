@@ -36,7 +36,6 @@ class Home extends Collection {
 	 * Home constructor.
 	 *
 	 * @param array $principalInfo
-	 * @param JobStatusMapper $mapper
 	 */
 	public function __construct($principalInfo, JobStatusMapper $mapper) {
 		$this->principalInfo = $principalInfo;

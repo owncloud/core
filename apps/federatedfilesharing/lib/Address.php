@@ -105,8 +105,6 @@ class Address {
 	/**
 	 * Checks if the user and host is the same with another address
 	 *
-	 * @param Address $address
-	 *
 	 * @return bool
 	 */
 	public function equalTo(Address $address) {

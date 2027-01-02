@@ -95,9 +95,6 @@ class SingleUserTest extends TestCase {
 
 	/**
 	 * @dataProvider stateData
-	 *
-	 * @param $state
-	 * @param $expectedOutput
 	 */
 	public function testState($state, $expectedOutput) {
 		$this->consoleInput

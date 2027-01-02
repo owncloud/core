@@ -31,7 +31,6 @@ class DirMaskTest extends TestCase {
 	private $sourceStorage;
 
 	/**
-	 * @param $mask
 	 * @return DirMask
 	 */
 	private function getStorage($mask) {

@@ -45,8 +45,6 @@ class AppsDisableTest extends TestCase {
 
 	/**
 	 * @dataProvider providesAppIds
-	 * @param $appId
-	 * @param $expectedOutput
 	 */
 	public function testCommandInput($appId, $expectedOutput) {
 		$input = ['app-id' => $appId];

@@ -47,9 +47,6 @@ class ListUsers extends Base {
 		'searchTerms'
 	];
 
-	/**
-	 * @param IUserManager $userManager
-	 */
 	public function __construct(IUserManager $userManager) {
 		parent::__construct();
 		$this->userManager = $userManager;

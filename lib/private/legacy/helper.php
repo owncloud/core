@@ -604,7 +604,6 @@ class OC_Helper {
 	 * This method filters out of the retrieved system path, only valid path directories, if the path is defined. Otherwise
 	 * it returns a defined set of paths.
 	 *
-	 * @param string $path
 	 * @return string|null
 	 */
 	public static function getCleanedPath(string $path = ''): ?string {

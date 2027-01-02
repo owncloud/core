@@ -181,7 +181,6 @@ abstract class Mapper {
 
 	/**
 	 * Checks if an array is associative
-	 * @param array $array
 	 * @return bool true if associative
 	 * @since 8.1.0
 	 */

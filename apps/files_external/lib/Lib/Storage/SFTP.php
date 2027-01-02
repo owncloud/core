@@ -220,7 +220,6 @@ class SFTP extends \OCP\Files\Storage\StorageAdapter {
 	}
 
 	/**
-	 * @param $keys
 	 * @return bool
 	 */
 	protected function writeHostKeys($keys) {

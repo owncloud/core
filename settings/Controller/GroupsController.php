@@ -48,11 +48,7 @@ class GroupsController extends Controller {
 
 	/**
 	 * @param string $appName
-	 * @param IRequest $request
-	 * @param IGroupManager $groupManager
-	 * @param IUserSession $userSession
 	 * @param bool $isAdmin
-	 * @param IL10N $l10n
 	 */
 	public function __construct(
 		$appName,

@@ -187,7 +187,6 @@ interface IComment {
 	/**
 	 * sets the creation date of the comment and returns itself
 	 *
-	 * @param \DateTime $dateTime
 	 * @return IComment
 	 * @since 9.0.0
 	 */

@@ -37,8 +37,6 @@ class PreviewsMountProvider implements IMountProvider {
 
 	/**
 	 * PreviewsMountProvider constructor.
-	 *
-	 * @param IConfig $config
 	 */
 	public function __construct(IConfig $config) {
 		$this->config = $config;
@@ -47,8 +45,6 @@ class PreviewsMountProvider implements IMountProvider {
 	/**
 	 * Get the previews mount for a user
 	 *
-	 * @param IUser $user
-	 * @param IStorageFactory $loader
 	 * @return \OCP\Files\Mount\IMountPoint[]
 	 */
 	public function getMountsForUser(IUser $user, IStorageFactory $loader) {

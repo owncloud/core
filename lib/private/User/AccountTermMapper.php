@@ -32,7 +32,6 @@ class AccountTermMapper extends Mapper {
 
 	/**
 	 * Sets search terms for a given account id, will always be lowercased
-	 * @param $account_id
 	 * @param string[] $terms
 	 */
 	public function setTermsForAccount($account_id, array $terms) {
@@ -49,7 +48,6 @@ class AccountTermMapper extends Mapper {
 
 	/**
 	 * Removes all search terms for a given account id
-	 * @param $account_id
 	 */
 	public function deleteTermsForAccount($account_id) {
 		$qb = $this->db->getQueryBuilder();
@@ -60,7 +58,6 @@ class AccountTermMapper extends Mapper {
 
 	/**
 	 * Retrieves all search terms attached to an account id
-	 * @param $account_id
 	 * @return AccountTerm[] of account search terms
 	 */
 	public function findByAccountId($account_id) {

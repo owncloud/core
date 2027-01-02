@@ -76,8 +76,6 @@ class Invite implements XmlSerializable {
 	 *
 	 * If you wonder why these two structures are so different, I guess a
 	 * valid answer is that the current spec is still a draft.
-	 *
-	 * @param array $users
 	 */
 	public function __construct(array $users, array $organizer = null) {
 		$this->users = $users;
@@ -109,7 +107,6 @@ class Invite implements XmlSerializable {
 	 *
 	 * If you are opening new elements, you must also close them again.
 	 *
-	 * @param Writer $writer
 	 * @return void
 	 */
 	public function xmlSerialize(Writer $writer) {

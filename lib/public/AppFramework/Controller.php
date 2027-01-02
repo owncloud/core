@@ -101,7 +101,6 @@ abstract class Controller {
 	/**
 	 * Parses an HTTP accept header and returns the supported responder type
 	 *
-	 * @param string $acceptHeader
 	 * @return string the responder type
 	 * @since 7.0.0
 	 */
@@ -126,7 +125,6 @@ abstract class Controller {
 	/**
 	 * Registers a formatter for a type
 	 * @param string $format
-	 * @param \Closure $responder
 	 * @since 7.0.0
 	 */
 	protected function registerResponder($format, \Closure $responder) {

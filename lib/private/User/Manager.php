@@ -85,13 +85,6 @@ class Manager extends PublicEmitter implements IUserManager {
 	 */
 	private $userSearch;
 
-	/**
-	 * @param IConfig $config
-	 * @param ILogger $logger
-	 * @param AccountMapper $accountMapper
-	 * @param SyncService $syncService
-	 * @param UserSearch $userSearch
-	 */
 	public function __construct(
 		IConfig $config,
 		ILogger $logger,
@@ -119,7 +112,6 @@ class Manager extends PublicEmitter implements IUserManager {
 	/**
 	 * only used for unit testing
 	 *
-	 * @param AccountMapper $mapper
 	 * @param array $backends
 	 * @param SyncService $syncService
 	 * @return array
@@ -216,7 +208,6 @@ class Manager extends PublicEmitter implements IUserManager {
 	/**
 	 * get or construct the user object
 	 *
-	 * @param Account $account
 	 * @param bool $cacheUser If false the newly created user object will not be cached
 	 * @return \OC\User\User
 	 */
@@ -449,7 +440,6 @@ class Manager extends PublicEmitter implements IUserManager {
 	 * The callback is executed for each user on each backend.
 	 * If the callback returns false no further users will be retrieved.
 	 *
-	 * @param \Closure $callback
 	 * @param string $search
 	 * @param boolean $onlySeen when true only users that have a lastLogin entry
 	 *                in the preferences table will be affected
@@ -470,7 +460,6 @@ class Manager extends PublicEmitter implements IUserManager {
 	}
 
 	/**
-	 * @param \Closure $callback
 	 * @since 10.0
 	 */
 	public function callForSeenUsers(\Closure $callback) {
@@ -478,7 +467,6 @@ class Manager extends PublicEmitter implements IUserManager {
 	}
 
 	/**
-	 * @param \Closure $callback
 	 * @param string $search
 	 * @param boolean $onlySeen when true only users that have a lastLogin entry
 	 *                in the preferences table will be affected

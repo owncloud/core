@@ -142,7 +142,6 @@ class Storage extends Wrapper {
 	 * check if it is a file located in data/user/files only files in the
 	 * 'files' directory should be moved to the trash
 	 *
-	 * @param $path
 	 * @return bool
 	 */
 	protected function shouldMoveToTrash($path) {
@@ -217,11 +216,6 @@ class Storage extends Wrapper {
 	/**
 	 * Retain the encryption keys
 	 *
-	 * @param $filename
-	 * @param $owner
-	 * @param $ownerPath
-	 * @param $timestamp
-	 * @param $sourceStorage
 	 * @return bool
 	 */
 

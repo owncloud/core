@@ -54,7 +54,6 @@ interface ISession {
 	/**
 	 * Get a value from the session
 	 *
-	 * @param string $key
 	 * @return mixed should return null if $key does not exist
 	 * @since 6.0.0
 	 */

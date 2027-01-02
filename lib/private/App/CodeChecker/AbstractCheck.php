@@ -25,9 +25,6 @@ abstract class AbstractCheck implements ICheck {
 	/** @var ICheck */
 	protected $check;
 
-	/**
-	 * @param ICheck $check
-	 */
 	public function __construct(ICheck $check) {
 		$this->check = $check;
 	}

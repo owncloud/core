@@ -34,7 +34,6 @@ interface Emitter {
 	/**
 	 * @param string $scope
 	 * @param string $method
-	 * @param callable $callback
 	 * @return void
 	 */
 	public function listen($scope, $method, callable $callback);

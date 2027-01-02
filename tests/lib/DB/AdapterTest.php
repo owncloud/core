@@ -89,8 +89,6 @@ class AdapterTest extends \Test\TestCase {
 
 	/**
 	 * Helper method to check that a test row does exist in the database
-	 * @param $key
-	 * @param $value
 	 */
 	private function assertRowExists($key, $value) {
 		$query = $this->conn->getQueryBuilder();
@@ -207,7 +205,6 @@ class AdapterTest extends \Test\TestCase {
 	 * tests at the bottom of this class.
 	 *
 	 * @param string $adapterClass
-	 * @param AbstractPlatform $platform
 	 * @param string $table table name including *PREFIX*
 	 * @param array $input column name => value
 	 * @param array $compare columns to compare

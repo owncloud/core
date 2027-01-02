@@ -50,9 +50,6 @@ class Watcher implements IWatcher {
 	 */
 	protected $scanner;
 
-	/**
-	 * @param \OC\Files\Storage\Storage $storage
-	 */
 	public function __construct(\OC\Files\Storage\Storage $storage) {
 		$this->storage = $storage;
 		$this->cache = $storage->getCache();

@@ -38,8 +38,6 @@ class ObjectHomeMountProvider implements IHomeMountProvider {
 
 	/**
 	 * ObjectStoreHomeMountProvider constructor.
-	 *
-	 * @param IConfig $config
 	 */
 	public function __construct(IConfig $config) {
 		$this->config = $config;
@@ -48,8 +46,6 @@ class ObjectHomeMountProvider implements IHomeMountProvider {
 	/**
 	 * Get the cache mount for a user
 	 *
-	 * @param IUser $user
-	 * @param IStorageFactory $loader
 	 * @return \OCP\Files\Mount\IMountPoint[]
 	 */
 	public function getHomeMountForUser(IUser $user, IStorageFactory $loader) {
@@ -66,7 +62,6 @@ class ObjectHomeMountProvider implements IHomeMountProvider {
 	}
 
 	/**
-	 * @param IUser $user
 	 * @return array|null
 	 */
 	private function getSingleBucketObjectStoreConfig(IUser $user) {
@@ -90,7 +85,6 @@ class ObjectHomeMountProvider implements IHomeMountProvider {
 	}
 
 	/**
-	 * @param IUser $user
 	 * @return array|null
 	 */
 	private function getMultiBucketObjectStoreConfig(IUser $user) {

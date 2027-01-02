@@ -148,7 +148,6 @@ class NotificationTest extends TestCase {
 
 	/**
 	 * @dataProvider dataSetDateTime
-	 * @param \DateTime $dateTime
 	 */
 	public function testSetDateTime(\DateTime $dateTime) {
 		$this->assertSame(0, $this->notification->getDateTime()->getTimestamp());

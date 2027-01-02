@@ -28,8 +28,6 @@ use Sabre\DAV\Exception\NotFound;
 class BrowserErrorPagePluginTest extends \Test\TestCase {
 	/**
 	 * @dataProvider providesExceptions
-	 * @param $expectedCode
-	 * @param $exception
 	 */
 	public function test($expectedCode, $exception) {
 		/** @var BrowserErrorPagePlugin | PHPUnit\Framework\MockObject\MockObject $plugin */

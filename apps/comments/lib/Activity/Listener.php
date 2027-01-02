@@ -44,12 +44,6 @@ class Listener {
 
 	/**
 	 * Listener constructor.
-	 *
-	 * @param IManager $activityManager
-	 * @param IUserSession $session
-	 * @param IAppManager $appManager
-	 * @param IMountProviderCollection $mountCollection
-	 * @param IRootFolder $rootFolder
 	 */
 	public function __construct(
 		IManager $activityManager,
@@ -65,9 +59,6 @@ class Listener {
 		$this->rootFolder = $rootFolder;
 	}
 
-	/**
-	 * @param CommentsEvent $event
-	 */
 	public function commentEvent(CommentsEvent $event) {
 		if ($event->getComment()->getObjectType() !== 'files'
 			|| !\in_array($event->getEvent(), [CommentsEvent::EVENT_ADD])

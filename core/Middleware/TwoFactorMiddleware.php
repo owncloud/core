@@ -53,13 +53,6 @@ class TwoFactorMiddleware extends Middleware {
 	/** @var IRequest */
 	private $request;
 
-	/**
-	 * @param Manager $twoFactorManager
-	 * @param IUserSession $session
-	 * @param IURLGenerator $urlGenerator
-	 * @param IControllerMethodReflector $reflector
-	 * @param IRequest $request
-	 */
 	public function __construct(
 		Manager $twoFactorManager,
 		IUserSession $session,
@@ -112,7 +105,6 @@ class TwoFactorMiddleware extends Middleware {
 	}
 
 	/**
-	 * @param $controller
 	 * @throws TwoFactorAuthRequiredException
 	 * @throws UserAlreadyLoggedInException
 	 */
@@ -137,7 +129,6 @@ class TwoFactorMiddleware extends Middleware {
 	/**
 	 * @param Controller $controller
 	 * @param string $methodName
-	 * @param Exception $exception
 	 * @return RedirectResponse
 	 * @throws Exception
 	 */

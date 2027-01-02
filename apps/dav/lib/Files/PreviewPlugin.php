@@ -49,9 +49,6 @@ class PreviewPlugin extends ServerPlugin {
 
 	/**
 	 * PreviewPlugin constructor.
-	 *
-	 * @param ITimeFactory $timeFactory
-	 * @param IPreview $previewManager
 	 */
 	public function __construct(ITimeFactory $timeFactory, IPreview $previewManager) {
 		$this->timeFactory = $timeFactory;
@@ -61,7 +58,6 @@ class PreviewPlugin extends ServerPlugin {
 	/**
 	 * Initializes the plugin and registers event handlers
 	 *
-	 * @param Server $server
 	 * @return void
 	 */
 	public function initialize(Server $server) {
@@ -73,8 +69,6 @@ class PreviewPlugin extends ServerPlugin {
 	 * Intercepts GET requests on node urls ending with ?preview.
 	 * The node has to implement IPreviewNode
 	 *
-	 * @param RequestInterface $request
-	 * @param ResponseInterface $response
 	 * @return bool
 	 * @throws NotFound
 	 * @throws \Sabre\DAVACL\Exception\NeedPrivileges

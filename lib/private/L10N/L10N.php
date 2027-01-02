@@ -43,10 +43,8 @@ class L10N implements IL10N {
 	private $translations = [];
 
 	/**
-	 * @param IFactory $factory
 	 * @param string $app
 	 * @param string $lang
-	 * @param array $files
 	 */
 	public function __construct(IFactory $factory, $app, $lang, array $files) {
 		$this->factory = $factory;
@@ -182,7 +180,6 @@ class L10N implements IL10N {
 	}
 
 	/**
-	 * @param $translationFile
 	 * @return bool
 	 */
 	protected function load($translationFile) {

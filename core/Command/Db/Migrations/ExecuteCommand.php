@@ -35,8 +35,6 @@ class ExecuteCommand extends Command {
 
 	/**
 	 * ExecuteCommand constructor.
-	 *
-	 * @param IDBConnection $connection
 	 */
 	public function __construct(IDBConnection $connection) {
 		$this->connection = $connection;

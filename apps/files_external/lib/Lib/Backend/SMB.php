@@ -53,7 +53,6 @@ class SMB extends ExternalBackend {
 
 	/**
 	 * @param StorageConfig $storage
-	 * @param IUser $user
 	 */
 	public function manipulateStorageConfig(IStorageConfig &$storage, IUser $user = null) {
 		$userFromBackendOption = $storage->getBackendOption('user');

@@ -31,9 +31,6 @@ class ShareRequest implements XmlDeserializable {
 
 	/**
 	 * Constructor
-	 *
-	 * @param array $set
-	 * @param array $remove
 	 */
 	public function __construct(array $set, array $remove) {
 		$this->set = $set;

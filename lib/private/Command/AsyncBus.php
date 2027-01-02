@@ -46,9 +46,6 @@ class AsyncBus implements IBus {
 	 */
 	private $syncTraits = [];
 
-	/**
-	 * @param IJobList $jobList
-	 */
 	public function __construct(IJobList $jobList) {
 		$this->jobList = $jobList;
 	}

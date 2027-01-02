@@ -268,7 +268,6 @@ class Cache implements ICache {
 	 * insert or update meta data for a file or folder
 	 *
 	 * @param string $file
-	 * @param array $data
 	 *
 	 * @return int file id
 	 * @throws \RuntimeException
@@ -286,7 +285,6 @@ class Cache implements ICache {
 	 * insert meta data for a new file or folder
 	 *
 	 * @param string $file
-	 * @param array $data
 	 *
 	 * @return int file id
 	 * @throws \RuntimeException
@@ -409,7 +407,6 @@ class Cache implements ICache {
 	/**
 	 * extract query parts and params array from data array
 	 *
-	 * @param array $data
 	 * @return array [$queryParts, $params]
 	 *        $queryParts: string[], the (escaped) column names to be set in the query
 	 *        $params: mixed[], the new values for the columns, to be passed as params to the query
@@ -591,7 +588,6 @@ class Cache implements ICache {
 	/**
 	 * Move a file or folder in the cache
 	 *
-	 * @param \OCP\Files\Cache\ICache $sourceCache
 	 * @param string $sourcePath
 	 * @param string $targetPath
 	 * @throws \OC\DatabaseException

@@ -61,8 +61,6 @@ class DataFingerprintTest extends TestCase {
 
 	/**
 	 * @dataProvider providesAnswers
-	 * @param $expectToLog
-	 * @param $answer
 	 */
 	public function testSetFingerPrint($expectToLog, $answer) {
 		$expects = $expectToLog ? $this->any() : $this->never();

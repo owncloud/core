@@ -62,7 +62,6 @@ interface IShareProvider {
 	/**
 	 * Create a share
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @return \OCP\Share\IShare The share object
 	 * @since 9.0.0
 	 */
@@ -71,7 +70,6 @@ interface IShareProvider {
 	/**
 	 * Update a share
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @return \OCP\Share\IShare The share object
 	 * @since 9.0.0
 	 */
@@ -80,7 +78,6 @@ interface IShareProvider {
 	/**
 	 * Delete a share
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @since 9.0.0
 	 */
 	public function delete(\OCP\Share\IShare $share);
@@ -90,7 +87,6 @@ interface IShareProvider {
 	 * This may require special handling. If a user unshares a group
 	 * share from their self then the original group share should still exist.
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @param string $recipient UserId of the recipient
 	 * @since 9.0.0
 	 */
@@ -102,7 +98,6 @@ interface IShareProvider {
 	 * This may require special handling. If a user moves a group share
 	 * the target should only be changed for them.
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @param string $recipient userId of recipient
 	 * @return \OCP\Share\IShare
 	 * @since 9.0.0
@@ -151,7 +146,6 @@ interface IShareProvider {
 	/**
 	 * Get shares for a given path
 	 *
-	 * @param Node $path
 	 * @return \OCP\Share\IShare[]
 	 * @since 9.0.0
 	 */
@@ -240,7 +234,6 @@ interface IShareProvider {
 	 * For group shares, only the state for the given recipient is changed,
 	 * not for the whole group share.
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @param string $recipient userId of recipient
 	 * @param int $state state to set
 	 * @return \OCP\Share\IShare

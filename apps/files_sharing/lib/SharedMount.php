@@ -78,7 +78,6 @@ class SharedMount extends MountPoint implements MoveableMount {
 	/**
 	 * check if the parent folder exists otherwise move the mount point up
 	 *
-	 * @param \OCP\Share\IShare $share
 	 * @param SharedMount[] $mountpoints
 	 * @return string
 	 */

@@ -14,8 +14,6 @@ use OC;
 class PlatformRepositoryTest extends \Test\TestCase {
 	/**
 	 * @dataProvider providesVersions
-	 * @param $expected
-	 * @param $input
 	 */
 	public function testVersion($input, $expected) {
 		$pr = new OC\App\PlatformRepository();

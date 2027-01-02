@@ -68,12 +68,6 @@ class CryptoWrapper {
 	/** @var ITimeFactory */
 	private $timeFactory;
 
-	/**
-	 * @param ICrypto $crypto
-	 * @param ISecureRandom $random
-	 * @param IRequest $request
-	 * @param ITimeFactory $timeFactory
-	 */
 	public function __construct(
 		ICrypto $crypto,
 		ISecureRandom $random,

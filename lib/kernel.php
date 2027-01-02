@@ -288,7 +288,6 @@ class OC {
 
 	/**
 	 * Limit maintenance mode access
-	 * @param IRequest $request
 	 */
 	public static function checkMaintenanceMode(IRequest $request) {
 		// Check if requested URL matches 'index.php/occ'
@@ -956,7 +955,6 @@ class OC {
 	/**
 	 * Check login: apache auth, auth token, basic auth
 	 *
-	 * @param OCP\IRequest $request
 	 * @return boolean
 	 */
 	public static function handleLogin(OCP\IRequest $request) {
@@ -1013,8 +1011,6 @@ class OC {
 	 *
 	 * Note: This is mainly for internal purposes. You're encouraged to use the ownCloud's logger
 	 * for anything you need to log.
-	 *
-	 * @param Throwable $ex
 	 */
 	public static function crashLog(\Throwable $ex): void {
 		$crashDir = self::$SERVERROOT . '/data';

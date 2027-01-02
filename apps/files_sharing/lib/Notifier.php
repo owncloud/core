@@ -50,9 +50,6 @@ class Notifier implements INotifier {
 	/** @var IConfig */
 	protected $config;
 
-	/**
-	 * @param \OCP\L10N\IFactory $factory
-	 */
 	public function __construct(
 		\OCP\L10N\IFactory $factory,
 		INotificationManager $notificationManager,
@@ -70,7 +67,6 @@ class Notifier implements INotifier {
 	}
 
 	/**
-	 * @param INotification $notification
 	 * @param string $languageCode The code of the language that should be used to prepare the notification
 	 * @return INotification
 	 */

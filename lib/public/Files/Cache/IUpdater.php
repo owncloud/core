@@ -66,7 +66,6 @@ interface IUpdater {
 	/**
 	 * Rename a file or folder in the cache and update the size, etag and mtime of the parent folders
 	 *
-	 * @param IStorage $sourceStorage
 	 * @param string $source
 	 * @param string $target
 	 * @since 9.0.0

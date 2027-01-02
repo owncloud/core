@@ -35,8 +35,6 @@ class UserMountCacheListener {
 
 	/**
 	 * UserMountCacheListener constructor.
-	 *
-	 * @param IUserMountCache $userMountCache
 	 */
 	public function __construct(IUserMountCache $userMountCache) {
 		$this->userMountCache = $userMountCache;

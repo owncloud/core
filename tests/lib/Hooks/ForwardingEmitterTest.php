@@ -14,9 +14,6 @@ class DummyForwardingEmitter extends \OC\Hooks\ForwardingEmitter {
 		$this->emit($scope, $method, $arguments);
 	}
 
-	/**
-	 * @param \OC\Hooks\Emitter $emitter
-	 */
 	public function forward(\OC\Hooks\Emitter $emitter) {
 		parent::forward($emitter);
 	}

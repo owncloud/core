@@ -33,9 +33,6 @@ class StatusCommand extends Command {
 	/** @var IDBConnection */
 	private $connection;
 
-	/**
-	 * @param IDBConnection $connection
-	 */
 	public function __construct(IDBConnection $connection) {
 		$this->connection = $connection;
 		parent::__construct();
@@ -60,7 +57,6 @@ class StatusCommand extends Command {
 	}
 
 	/**
-	 * @param MigrationService $ms
 	 * @return array associative array of human readable info name as key and the actual information as value
 	 */
 	public function getMigrationsInfos(MigrationService $ms) {
@@ -90,7 +86,6 @@ class StatusCommand extends Command {
 	}
 
 	/**
-	 * @param MigrationService $migrationService
 	 * @param string $alias
 	 * @return mixed|null|string
 	 */

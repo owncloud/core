@@ -55,10 +55,6 @@ class Manager implements IManager {
 
 	/**
 	 * constructor of the controller
-	 *
-	 * @param IRequest $request
-	 * @param IUserSession $session
-	 * @param IConfig $config
 	 */
 	public function __construct(
 		IRequest $request,
@@ -162,7 +158,6 @@ class Manager implements IManager {
 	 *  - setAffectedUser()
 	 *  - setSubject()
 	 *
-	 * @param IEvent $event
 	 * @return void
 	 * @throws \BadMethodCallException if required values have not been set
 	 */
@@ -226,8 +221,6 @@ class Manager implements IManager {
 	 * activity consumers are actually requested
 	 *
 	 * $callable has to return an instance of OCA\Activity\IConsumer
-	 *
-	 * @param \Closure $callable
 	 */
 	public function registerConsumer(\Closure $callable) {
 		\array_push($this->consumersClosures, $callable);
@@ -240,7 +233,6 @@ class Manager implements IManager {
 	 *
 	 * $callable has to return an instance of OCA\Activity\IConsumer
 	 *
-	 * @param \Closure $callable
 	 * @return void
 	 */
 	public function registerExtension(\Closure $callable) {

@@ -31,9 +31,6 @@ class ListGroupMembers extends Base {
 	/** @var \OCP\IGroupManager */
 	protected $groupManager;
 
-	/**
-	 * @param IGroupManager $groupManager
-	 */
 	public function __construct(IGroupManager $groupManager) {
 		parent::__construct();
 		$this->groupManager = $groupManager;

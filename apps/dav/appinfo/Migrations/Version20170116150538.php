@@ -33,7 +33,6 @@ class Version20170116150538 implements ISchemaMigration {
 	private $prefix;
 
 	/**
-	 * @param Schema $schema
 	 * @param [] $options
 	 */
 	public function changeSchema(Schema $schema, array $options) {
@@ -50,9 +49,6 @@ class Version20170116150538 implements ISchemaMigration {
 		$this->createDavSharesTable($schema);
 	}
 
-	/**
-	 * @param Schema $schema
-	 */
 	private function createAddressbooksTable(Schema $schema) {
 		if (!$schema->hasTable("{$this->prefix}addressbooks")) {
 			$table = $schema->createTable("{$this->prefix}addressbooks");
@@ -88,9 +84,6 @@ class Version20170116150538 implements ISchemaMigration {
 		}
 	}
 
-	/**
-	 * @param Schema $schema
-	 */
 	private function createCardsTable(Schema $schema) {
 		if (!$schema->hasTable("{$this->prefix}cards")) {
 			$table = $schema->createTable("{$this->prefix}cards");
@@ -129,9 +122,6 @@ class Version20170116150538 implements ISchemaMigration {
 		}
 	}
 
-	/**
-	 * @param Schema $schema
-	 */
 	private function createAddressbookChangesTable(Schema $schema) {
 		if (!$schema->hasTable("{$this->prefix}addressbookchanges")) {
 			$table = $schema->createTable("{$this->prefix}addressbookchanges");
@@ -165,9 +155,6 @@ class Version20170116150538 implements ISchemaMigration {
 		}
 	}
 
-	/**
-	 * @param Schema $schema
-	 */
 	private function createCalendarObjectsTable(Schema $schema) {
 		if (!$schema->hasTable("{$this->prefix}calendarobjects")) {
 			$table = $schema->createTable("{$this->prefix}calendarobjects");
@@ -233,9 +220,6 @@ class Version20170116150538 implements ISchemaMigration {
 		}
 	}
 
-	/**
-	 * @param Schema $schema
-	 */
 	private function createCalendarsTable(Schema $schema) {
 		if (!$schema->hasTable("{$this->prefix}calendars")) {
 			$table = $schema->createTable("{$this->prefix}calendars");
@@ -294,9 +278,6 @@ class Version20170116150538 implements ISchemaMigration {
 		}
 	}
 
-	/**
-	 * @param Schema $schema
-	 */
 	private function createCalendarChangesTable(Schema $schema) {
 		if (!$schema->hasTable("{$this->prefix}calendarchanges")) {
 			$table = $schema->createTable("{$this->prefix}calendarchanges");
@@ -330,9 +311,6 @@ class Version20170116150538 implements ISchemaMigration {
 		}
 	}
 
-	/**
-	 * @param Schema $schema
-	 */
 	private function createCalendarSubscriptionsTable(Schema $schema) {
 		if (!$schema->hasTable("{$this->prefix}calendarsubscriptions")) {
 			$table = $schema->createTable("{$this->prefix}calendarsubscriptions");
@@ -393,9 +371,6 @@ class Version20170116150538 implements ISchemaMigration {
 		}
 	}
 
-	/**
-	 * @param Schema $schema
-	 */
 	private function createSchedulingObjectsTable(Schema $schema) {
 		if (!$schema->hasTable("{$this->prefix}schedulingobjects")) {
 			$table = $schema->createTable("{$this->prefix}schedulingobjects");

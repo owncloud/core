@@ -91,7 +91,6 @@ interface ICache {
 	 * This will automatically call either insert or update depending on if the file exists
 	 *
 	 * @param string $file
-	 * @param array $data
 	 *
 	 * @return int file id
 	 * @throws \RuntimeException
@@ -103,7 +102,6 @@ interface ICache {
 	 * insert meta data for a new file or folder
 	 *
 	 * @param string $file
-	 * @param array $data
 	 *
 	 * @return int file id
 	 * @throws \RuntimeException
@@ -175,7 +173,6 @@ interface ICache {
 	 *
 	 * Note that this should make sure the entries are removed from the source cache
 	 *
-	 * @param \OCP\Files\Cache\ICache $sourceCache
 	 * @param string $sourcePath
 	 * @param string $targetPath
 	 * @throws \OC\DatabaseException

@@ -90,10 +90,6 @@ class Manager extends PublicEmitter implements IGroupManager {
 	/** @var EventDispatcherInterface */
 	private $eventDispatcher;
 
-	/**
-	 * @param \OC\User\Manager $userManager
-	 * @param UserSearch $userSearch
-	 */
 	public function __construct(UserManager $userManager, UserSearch $userSearch, EventDispatcherInterface $eventDispatcher) {
 		$this->userManager = $userManager;
 		$this->userSearch = $userSearch;

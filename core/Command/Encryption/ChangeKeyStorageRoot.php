@@ -51,13 +51,6 @@ class ChangeKeyStorageRoot extends Command {
 	/** @var QuestionHelper */
 	protected $questionHelper;
 
-	/**
-	 * @param View $view
-	 * @param IUserManager $userManager
-	 * @param IConfig $config
-	 * @param Util $util
-	 * @param QuestionHelper $questionHelper
-	 */
 	public function __construct(View $view, IUserManager $userManager, IConfig $config, Util $util, QuestionHelper $questionHelper) {
 		parent::__construct();
 		$this->rootView = $view;
@@ -109,7 +102,6 @@ class ChangeKeyStorageRoot extends Command {
 	 *
 	 * @param string $oldRoot
 	 * @param string $newRoot
-	 * @param OutputInterface $output
 	 * @return bool
 	 * @throws \Exception
 	 */
@@ -180,7 +172,6 @@ class ChangeKeyStorageRoot extends Command {
 	 *
 	 * @param string $oldRoot
 	 * @param string $newRoot
-	 * @param OutputInterface $output
 	 */
 	protected function moveUserKeys($oldRoot, $newRoot, OutputInterface $output) {
 		$progress = new ProgressBar($output);
@@ -247,7 +238,6 @@ class ChangeKeyStorageRoot extends Command {
 	/**
 	 * check if target already exists
 	 *
-	 * @param $path
 	 * @return bool
 	 * @throws \Exception
 	 */

@@ -51,9 +51,6 @@ abstract class Archive {
 		}
 	}
 
-	/**
-	 * @param $source
-	 */
 	abstract public function __construct($source);
 
 	/**

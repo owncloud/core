@@ -46,9 +46,6 @@ class MetaVersionCollection extends AbstractFolder implements IProvidesVersionAu
 
 	/**
 	 * MetaVersionCollection constructor.
-	 *
-	 * @param IRootFolder $root
-	 * @param \OCP\Files\Node $node
 	 */
 	public function __construct(IRootFolder $root, \OCP\Files\Node $node) {
 		$this->root = $root;

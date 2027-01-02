@@ -51,8 +51,6 @@ class ContentSecurityPolicyManager implements IContentSecurityPolicyManager {
 	/**
 	 * Merges the first given policy with the second one
 	 *
-	 * @param ContentSecurityPolicy $defaultPolicy
-	 * @param EmptyContentSecurityPolicy $originalPolicy
 	 * @return ContentSecurityPolicy
 	 */
 	public function mergePolicies(

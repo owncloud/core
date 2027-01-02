@@ -31,9 +31,6 @@ class DropOldJobs implements IRepairStep {
 	/** @var IJobList */
 	protected $jobList;
 
-	/**
-	 * @param IJobList $jobList
-	 */
 	public function __construct(IJobList $jobList) {
 		$this->jobList = $jobList;
 	}

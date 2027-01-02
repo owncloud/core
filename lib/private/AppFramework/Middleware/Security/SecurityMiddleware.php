@@ -80,15 +80,8 @@ class SecurityMiddleware extends Middleware {
 	private $session;
 
 	/**
-	 * @param IRequest $request
-	 * @param ControllerMethodReflector $reflector
-	 * @param INavigationManager $navigationManager
-	 * @param IURLGenerator $urlGenerator
-	 * @param ILogger $logger
-	 * @param IUserSession $session
 	 * @param string $appName
 	 * @param bool $isAdminUser
-	 * @param ContentSecurityPolicyManager $contentSecurityPolicyManager
 	 */
 	public function __construct(
 		IRequest $request,
@@ -165,7 +158,6 @@ class SecurityMiddleware extends Middleware {
 	 *
 	 * @param Controller $controller
 	 * @param string $methodName
-	 * @param Response $response
 	 * @return Response
 	 */
 	public function afterController($controller, $methodName, Response $response) {

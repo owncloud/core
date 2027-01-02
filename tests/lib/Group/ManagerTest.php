@@ -254,8 +254,6 @@ class ManagerTest extends \Test\TestCase {
 
 	/**
 	 * @dataProvider dataCreateGroupWithInvalidName
-	 *
-	 * @param string $groupName
 	 */
 	public function testCreateInvalidGroupName(string $groupName) {
 		$group = $this->manager->createGroup($groupName);

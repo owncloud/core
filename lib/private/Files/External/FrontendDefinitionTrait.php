@@ -74,7 +74,6 @@ trait FrontendDefinitionTrait {
 	}
 
 	/**
-	 * @param DefinitionParameter $parameter
 	 * @return self
 	 */
 	public function addParameter(DefinitionParameter $parameter) {
@@ -130,7 +129,6 @@ trait FrontendDefinitionTrait {
 	/**
 	 * Check if parameters are satisfied in a IStorageConfig
 	 *
-	 * @param IStorageConfig $storage
 	 * @return bool
 	 */
 	public function validateStorageDefinition(IStorageConfig $storage) {

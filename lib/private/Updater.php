@@ -68,11 +68,6 @@ class Updater extends BasicEmitter {
 		4 => 'Fatal',
 	];
 
-	/**
-	 * @param IConfig $config
-	 * @param Checker $checker
-	 * @param ILogger $log
-	 */
 	public function __construct(
 		IConfig $config,
 		Checker $checker,
@@ -192,9 +187,6 @@ class Updater extends BasicEmitter {
 		return false;
 	}
 
-	/**
-	 * @param $forceMajorUpgrade
-	 */
 	public function setForceMajorUpgrade($forceMajorUpgrade) {
 		$this->forceMajorUpgrade = $forceMajorUpgrade;
 	}

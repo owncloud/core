@@ -39,7 +39,6 @@ class PersonalMount extends MountPoint implements MoveableMount {
 	protected $numericStorageId;
 
 	/**
-	 * @param IUserStoragesService $storagesService
 	 * @param int $storageId
 	 * @param \OCP\Files\Storage $storage
 	 * @param string $mountpoint

@@ -61,9 +61,6 @@ class VerifyChecksums extends Command {
 
 	/**
 	 * VerifyChecksums constructor.
-	 *
-	 * @param IRootFolder $rootFolder
-	 * @param IUserManager $userManager
 	 */
 	public function __construct(IRootFolder $rootFolder, IUserManager $userManager) {
 		parent::__construct(null);
@@ -81,8 +78,6 @@ class VerifyChecksums extends Command {
 	}
 
 	/**
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @return int
 	 * @throws NotFoundException
 	 * @throws \OCP\Files\InvalidPathException
@@ -139,8 +134,6 @@ class VerifyChecksums extends Command {
 	 * Verifies checksum of a file
 	 *
 	 * @param Node $file
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @throws NotFoundException
 	 * @throws \OCP\Files\InvalidPathException
 	 * @throws \OCP\Files\StorageNotAvailableException
@@ -199,8 +192,6 @@ class VerifyChecksums extends Command {
 	 * Verifies checksums of a folder and its children
 	 *
 	 * @param Node $folder
-	 * @param InputInterface $input
-	 * @param OutputInterface $output
 	 * @throws NotFoundException
 	 * @throws \OCP\Files\InvalidPathException
 	 * @throws \OCP\Files\StorageNotAvailableException
@@ -235,8 +226,6 @@ class VerifyChecksums extends Command {
 	}
 
 	/**
-	 * @param Node $node
-	 * @param $correctChecksum
 	 * @throws NotFoundException
 	 * @throws \OCP\Files\InvalidPathException
 	 * @throws \OCP\Files\StorageNotAvailableException
@@ -252,7 +241,6 @@ class VerifyChecksums extends Command {
 
 	/**
 	 *
-	 * @param Node $node
 	 * @return bool
 	 */
 	private static function fileExistsOnDisk(Node $node) {
@@ -261,8 +249,6 @@ class VerifyChecksums extends Command {
 	}
 
 	/**
-	 * @param $path
-	 * @param IStorage $storage
 	 * @return string
 	 * @throws \OCP\Files\StorageNotAvailableException
 	 */

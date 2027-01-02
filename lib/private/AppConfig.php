@@ -46,9 +46,6 @@ class AppConfig implements IAppConfig {
 
 	private $configLoaded;
 
-	/**
-	 * @param IDBConnection $conn
-	 */
 	public function __construct(IDBConnection $conn) {
 		$this->conn = $conn;
 		$this->configLoaded = false;

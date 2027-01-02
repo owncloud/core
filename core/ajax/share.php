@@ -51,9 +51,6 @@ function getGroups($search = '', $limit = null, $offset = null) {
 }
 
 /**
- * @param $gids
- * @param $limit
- * @param $offset
  * @return mixed
  */
 function displayNamesInGroups($gids, $search = '', $limit = -1, $offset = 0) {

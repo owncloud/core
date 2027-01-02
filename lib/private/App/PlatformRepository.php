@@ -130,7 +130,6 @@ class PlatformRepository {
 	}
 
 	/**
-	 * @param $name
 	 * @return string
 	 */
 	public function findLibrary($name) {

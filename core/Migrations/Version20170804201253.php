@@ -20,7 +20,6 @@ class Version20170804201253 implements ISchemaMigration {
 	}
 
 	/**
-	 * @param Schema $schema
 	 * @param string $tableName
 	 * @param string $columnName
 	 */

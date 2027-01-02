@@ -40,8 +40,6 @@ class PublicDavLocksPlugin extends \Sabre\DAV\Locks\Plugin {
 	 *   }
 	 *   return false;
 	 * }
-	 * @param BackendInterface $locksBackend
-	 * @param callable $publicRequestMatcher
 	 */
 	public function __construct(BackendInterface $locksBackend, callable $publicRequestMatcher) {
 		parent::__construct($locksBackend);

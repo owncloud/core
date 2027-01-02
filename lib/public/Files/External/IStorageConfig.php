@@ -80,7 +80,6 @@ interface IStorageConfig extends \JsonSerializable {
 	public function getBackend();
 
 	/**
-	 * @param Backend $backend
 	 * @since 10.0
 	 */
 	public function setBackend(Backend $backend);
@@ -92,7 +91,6 @@ interface IStorageConfig extends \JsonSerializable {
 	public function getAuthMechanism();
 
 	/**
-	 * @param AuthMechanism $authMechanism
 	 * @since 10.0
 	 */
 	public function setAuthMechanism(AuthMechanism $authMechanism);
