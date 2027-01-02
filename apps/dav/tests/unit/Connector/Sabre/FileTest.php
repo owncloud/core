@@ -300,7 +300,7 @@ class FileTest extends TestCase {
 	 */
 	public function testPutWithModifyRun() {
 		$calledUploadAllowed = [];
-		\OC::$server->getEventDispatcher()->addListener('file.beforeCreate', function (GenericEvent $event) use (&$calledUploadAllowed) {
+		\OC::$server->getEventDispatcher()->addListener('file.beforeCreate', function (GenericEvent $event) use (&$calledUploadAllowed): void {
 			$calledUploadAllowed[] = 'file.beforeCreate';
 			//Now modify run
 			$event->setArgument('run', false);
@@ -390,11 +390,11 @@ class FileTest extends TestCase {
 		try {
 			$calledCreateAllowed = [];
 			$calledWriteAllowed = [];
-			\OC::$server->getEventDispatcher()->addListener('file.beforeCreate', function (GenericEvent $event) use (&$calledCreateAllowed) {
+			\OC::$server->getEventDispatcher()->addListener('file.beforeCreate', function (GenericEvent $event) use (&$calledCreateAllowed): void {
 				$calledCreateAllowed[] = 'file.beforeCreate';
 				$calledCreateAllowed[] = $event;
 			});
-			\OC::$server->getEventDispatcher()->addListener('file.beforeWrite', function (GenericEvent $event) use (&$calledWriteAllowed) {
+			\OC::$server->getEventDispatcher()->addListener('file.beforeWrite', function (GenericEvent $event) use (&$calledWriteAllowed): void {
 				$calledWriteAllowed[] = 'file.beforeWrite';
 				$calledWriteAllowed[] = $event;
 			});
@@ -476,7 +476,7 @@ class FileTest extends TestCase {
 		\OC::$server->getConfig()->setSystemValue('part_file_in_storage', $partFileInStorage);
 
 		$calledAfterEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('file.aftercreate', function ($event) use (&$calledAfterEvent) {
+		\OC::$server->getEventDispatcher()->addListener('file.aftercreate', function ($event) use (&$calledAfterEvent): void {
 			$calledAfterEvent[] = 'file.aftercreate';
 			$calledAfterEvent[] = $event;
 		});
@@ -629,7 +629,7 @@ class FileTest extends TestCase {
 		$calledBeforeCreateFile = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'file.beforecreate',
-			function (GenericEvent $event) use (&$calledBeforeCreateFile) {
+			function (GenericEvent $event) use (&$calledBeforeCreateFile): void {
 				$calledBeforeCreateFile[] = 'file.beforecreate';
 				$calledBeforeCreateFile[] = $event;
 			}
@@ -637,7 +637,7 @@ class FileTest extends TestCase {
 		$calledAfterCreateFile = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'file.aftercreate',
-			function (GenericEvent $event) use (&$calledAfterCreateFile) {
+			function (GenericEvent $event) use (&$calledAfterCreateFile): void {
 				$calledAfterCreateFile[] = 'file.aftercreate';
 				$calledAfterCreateFile[] = $event;
 			}
@@ -645,7 +645,7 @@ class FileTest extends TestCase {
 		$calledAfterUpdateFile = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'file.afterupdate',
-			function (GenericEvent $event) use (&$calledAfterUpdateFile) {
+			function (GenericEvent $event) use (&$calledAfterUpdateFile): void {
 				$calledAfterUpdateFile[] = 'file.afterupdate';
 				$calledAfterUpdateFile[] = $event;
 			}
@@ -761,14 +761,14 @@ class FileTest extends TestCase {
 
 		$calledUploadAllowed = [];
 		$calledWriteAllowed = [];
-		\OC::$server->getEventDispatcher()->addListener('file.beforeUpdate', function (GenericEvent $event) use (&$calledUploadAllowed) {
+		\OC::$server->getEventDispatcher()->addListener('file.beforeUpdate', function (GenericEvent $event) use (&$calledUploadAllowed): void {
 			$calledUploadAllowed[] = 'file.beforeUpdate';
 			if ($event->getArgument('run') === false) {
 				$event->setArgument('run', true);
 			}
 			$calledUploadAllowed[] = $event;
 		});
-		\OC::$server->getEventDispatcher()->addListener('file.beforeWrite', function (GenericEvent $event) use (&$calledWriteAllowed) {
+		\OC::$server->getEventDispatcher()->addListener('file.beforeWrite', function (GenericEvent $event) use (&$calledWriteAllowed): void {
 			$calledWriteAllowed[] = 'file.beforeWrite';
 			if ($event->getArgument('run') === false) {
 				$event->setArgument('run', true);
@@ -1291,7 +1291,7 @@ class FileTest extends TestCase {
 		$calledBeforeCreate = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'file.beforecreate',
-			function (GenericEvent $event) use (&$calledBeforeCreate) {
+			function (GenericEvent $event) use (&$calledBeforeCreate): void {
 				$calledBeforeCreate[] = 'file.beforecreate';
 				$calledBeforeCreate[] = $event;
 			}
@@ -1299,7 +1299,7 @@ class FileTest extends TestCase {
 		$calledAfterCreate = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'file.aftercreate',
-			function (GenericEvent $event) use (&$calledAfterCreate) {
+			function (GenericEvent $event) use (&$calledAfterCreate): void {
 				$calledAfterCreate[] = 'file.aftercreate';
 				$calledAfterCreate[] = $event;
 			}
@@ -1320,7 +1320,7 @@ class FileTest extends TestCase {
 		$calledBeforeUpdate = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'file.beforeupdate',
-			function (GenericEvent $event) use (&$calledBeforeUpdate) {
+			function (GenericEvent $event) use (&$calledBeforeUpdate): void {
 				$calledBeforeUpdate[] = 'file.beforeupdate';
 				$calledBeforeUpdate[] = $event;
 			}
@@ -1328,7 +1328,7 @@ class FileTest extends TestCase {
 		$calledAfterUpdte = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'file.afterupdate',
-			function (GenericEvent $event) use (&$calledAfterUpdte) {
+			function (GenericEvent $event) use (&$calledAfterUpdte): void {
 				$calledAfterUpdte[] = 'file.afterupdate';
 				$calledAfterUpdte[] = $event;
 			}
@@ -1383,7 +1383,7 @@ class FileTest extends TestCase {
 		$eventHandler->expects($this->once())
 			->method('writeCallback')
 			->will($this->returnCallback(
-				function () use ($view, $path, &$wasLockedPre) {
+				function () use ($view, $path, &$wasLockedPre): void {
 					$wasLockedPre = $this->isFileLocked($view, $path, ILockingProvider::LOCK_SHARED);
 					$wasLockedPre = $wasLockedPre && !$this->isFileLocked($view, $path, ILockingProvider::LOCK_EXCLUSIVE);
 				}
@@ -1391,7 +1391,7 @@ class FileTest extends TestCase {
 		$eventHandler->expects($this->once())
 			->method('postWriteCallback')
 			->will($this->returnCallback(
-				function () use ($view, $path, &$wasLockedPost) {
+				function () use ($view, $path, &$wasLockedPost): void {
 					$wasLockedPost = $this->isFileLocked($view, $path, ILockingProvider::LOCK_SHARED);
 					$wasLockedPost = $wasLockedPost && !$this->isFileLocked($view, $path, ILockingProvider::LOCK_EXCLUSIVE);
 				}

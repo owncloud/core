@@ -225,7 +225,7 @@ class CheckSetupControllerTest extends TestCase {
 		$client
 			->expects($this->once())
 			->method('get')
-			->willReturnCallback(function () use ($internet_available) {
+			->willReturnCallback(function () use ($internet_available): void {
 				if ($internet_available) {
 					return;
 				}

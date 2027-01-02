@@ -111,7 +111,7 @@ abstract class TestCase extends BaseTestCase {
 			if (self::$realDatabase === null) {
 				self::$realDatabase = \OC::$server->getDatabaseConnection();
 			}
-			\OC::$server->registerService('DatabaseConnection', function () {
+			\OC::$server->registerService('DatabaseConnection', function (): void {
 				$this->fail('Your test case is not allowed to access the database.');
 			});
 		}

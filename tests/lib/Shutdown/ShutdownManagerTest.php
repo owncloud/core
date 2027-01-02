@@ -32,13 +32,13 @@ class ShutdownManagerTest extends TestCase {
 			->setMethods(['__construct'])
 			->getMock();
 		$callOrder = '';
-		$manager->register(function () use (&$callOrder) {
+		$manager->register(function () use (&$callOrder): void {
 			$callOrder .= 'b';
 		}, 20);
-		$manager->register(function () use (&$callOrder) {
+		$manager->register(function () use (&$callOrder): void {
 			$callOrder .= 'c';
 		}, 30);
-		$manager->register(function () use (&$callOrder) {
+		$manager->register(function () use (&$callOrder): void {
 			$callOrder .= 'a';
 		}, 10);
 

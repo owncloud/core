@@ -24,7 +24,7 @@ class Version20170221114437 implements ISimpleMigration {
 		// insert/update known users
 		$out->info("Insert new users ...");
 		$out->startProgress($backend->countUsers());
-		$syncService->run($backend, new BackendUsersIterator($backend), function () use ($out) {
+		$syncService->run($backend, new BackendUsersIterator($backend), function () use ($out): void {
 			$out->advance();
 		});
 		$out->finishProgress();

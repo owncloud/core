@@ -1295,7 +1295,7 @@ class ShareTest extends \Test\TestCase {
 		$event = null;
 		\OC::$server->getEventDispatcher()->addListener(
 			'OCP\Share::validatePassword',
-			function (GenericEvent $receivedEvent) use (&$event) {
+			function (GenericEvent $receivedEvent) use (&$event): void {
 				$event = $receivedEvent;
 			}
 		);

@@ -140,7 +140,7 @@ class AppsTest extends TestCase {
 
 		$this->eventDispatcher->expects($this->once())->method('dispatch')
 			->willReturnCallback(
-				function ($event, $eventName) use ($appName) {
+				function ($event, $eventName) use ($appName): void {
 					$this->assertEquals($appName, $event->getSubject());
 					$this->assertEquals(true, $event->getArgument('isMajorUpdate'));
 				}

@@ -43,15 +43,15 @@ class RepairTest extends TestCase {
 		$dispatcher = new EventDispatcher();
 		$this->repair = new \OC\Repair([], $dispatcher);
 
-		$dispatcher->addListener('\OC\Repair::warning', function ($event) {
+		$dispatcher->addListener('\OC\Repair::warning', function ($event): void {
 			/** @var \Symfony\Component\EventDispatcher\GenericEvent $event */
 			$this->outputArray[] = 'warning: ' . $event->getArgument(0);
 		});
-		$dispatcher->addListener('\OC\Repair::info', function ($event) {
+		$dispatcher->addListener('\OC\Repair::info', function ($event): void {
 			/** @var \Symfony\Component\EventDispatcher\GenericEvent $event */
 			$this->outputArray[] = 'info: ' . $event->getArgument(0);
 		});
-		$dispatcher->addListener('\OC\Repair::step', function ($event) {
+		$dispatcher->addListener('\OC\Repair::step', function ($event): void {
 			/** @var \Symfony\Component\EventDispatcher\GenericEvent $event */
 			$this->outputArray[] = 'step: ' . $event->getArgument(0);
 		});

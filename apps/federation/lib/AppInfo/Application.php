@@ -108,7 +108,7 @@ class Application extends \OCP\AppFramework\App {
 		);
 
 		$dispatcher = $this->getContainer()->getServer()->getEventDispatcher();
-		$dispatcher->addListener('OCA\DAV\Connector\Sabre::authInit', function ($event) use ($container) {
+		$dispatcher->addListener('OCA\DAV\Connector\Sabre::authInit', function ($event) use ($container): void {
 			if ($event instanceof SabrePluginEvent) {
 				$authPlugin = $event->getServer()->getPlugin('auth');
 				if ($authPlugin instanceof Plugin) {
@@ -123,7 +123,7 @@ class Application extends \OCP\AppFramework\App {
 
 		$dispatcher->addListener(
 			'remoteshare.received',
-			function ($event) use ($container) {
+			function ($event) use ($container): void {
 				$remote = $event->getArgument('remote');
 				$trustedServers = $container->query('TrustedServers');
 				$event->setArgument('autoAddServers', $trustedServers->getAutoAddServers());

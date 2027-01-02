@@ -139,7 +139,7 @@ class Hooks {
 	public function registerListeners() {
 		$this->eventDispatcher->addListener(
 			'files.resolvePrivateLink',
-			function (GenericEvent $event) {
+			function (GenericEvent $event): void {
 				$uid = $event->getArgument('uid');
 				$fileId = $event->getArgument('fileid');
 
@@ -153,7 +153,7 @@ class Hooks {
 
 		$this->eventDispatcher->addListener(
 			'share.afterCreate',
-			function (GenericEvent $event) {
+			function (GenericEvent $event): void {
 				$shareObject = $event->getArgument('shareObject');
 				$this->notificationPublisher->sendNotification($shareObject);
 			}
@@ -161,7 +161,7 @@ class Hooks {
 
 		$this->eventDispatcher->addListener(
 			'share.afterDelete',
-			function (GenericEvent $event) {
+			function (GenericEvent $event): void {
 				$shareObject = $event->getArgument('shareObject');
 				$this->notificationPublisher->discardNotification($shareObject);
 			}
@@ -169,7 +169,7 @@ class Hooks {
 
 		$this->eventDispatcher->addListener(
 			'file.beforeGetDirect',
-			function (GenericEvent $event) {
+			function (GenericEvent $event): void {
 				$pathsToCheck[] = $event->getArgument('path');
 
 				// Check only for user/group shares. Don't restrict e.g. share links
@@ -186,7 +186,7 @@ class Hooks {
 
 		$this->eventDispatcher->addListener(
 			'file.beforeCreateZip',
-			function (GenericEvent $event) {
+			function (GenericEvent $event): void {
 				$dir = $event->getArgument('dir');
 				$files = $event->getArgument('files');
 
@@ -219,7 +219,7 @@ class Hooks {
 
 		$this->eventDispatcher->addListener(
 			'fromself.unshare',
-			function (GenericEvent $event) {
+			function (GenericEvent $event): void {
 				$activityEvent = $this->activityManager->generateEvent();
 				$activityEvent->setApp(Activity::FILES_SHARING_APP)
 					->setType(Activity::TYPE_SHARED)
@@ -232,7 +232,7 @@ class Hooks {
 			}
 		);
 
-		$this->eventDispatcher->addListener('group.postDelete', function ($event) {
+		$this->eventDispatcher->addListener('group.postDelete', function ($event): void {
 			$groupId = $event->getSubject()->getGID();
 			$groupsAllowlist =  $this->sharingAllowlist->getPublicShareSharersGroupsAllowlist();
 

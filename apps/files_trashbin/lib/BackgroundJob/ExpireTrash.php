@@ -103,7 +103,7 @@ class ExpireTrash extends TimedJob {
 		$offset = $this->config->getAppValue('files_trashbin', 'cronjob_trash_expiry_offset', 0);
 
 		$usersScanned = 0;
-		$this->userManager->callForUsers(function (IUser $user) use (&$usersScanned, &$offset) {
+		$this->userManager->callForUsers(function (IUser $user) use (&$usersScanned, &$offset): void {
 			// expire trash by retention for the user
 			$usersScanned++;
 			$uid = $user->getUID();

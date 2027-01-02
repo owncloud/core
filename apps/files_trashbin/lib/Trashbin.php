@@ -1076,7 +1076,7 @@ class Trashbin {
 	public function registerListeners() {
 		$this->eventDispatcher->addListener(
 			'files.resolvePrivateLink',
-			function (GenericEvent $event) {
+			function (GenericEvent $event): void {
 				$uid = $event->getArgument('uid');
 				$fileId = $event->getArgument('fileid');
 

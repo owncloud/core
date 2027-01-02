@@ -676,7 +676,7 @@ class View {
 	 */
 	protected function emit_file_hooks_post($exists, $path) {
 		// A post event so no before event args required
-		return $this->emittingCall(function () use (&$exists, &$path) {
+		return $this->emittingCall(function () use (&$exists, &$path): void {
 			if (!$exists) {
 				\OC_Hook::emit(Filesystem::CLASSNAME, Filesystem::signal_post_create, [
 					Filesystem::signal_param_path => $this->getHookPath($path),
@@ -1254,7 +1254,7 @@ class View {
 					$unlockLater = true;
 					// make sure our unlocking callback will still be called if connection is aborted
 					\ignore_user_abort(true);
-					$result = CallbackWrapper::wrap($result, null, null, function () use ($hooks, $path) {
+					$result = CallbackWrapper::wrap($result, null, null, function () use ($hooks, $path): void {
 						if (\in_array('write', $hooks)) {
 							$this->unlockFile($path, ILockingProvider::LOCK_EXCLUSIVE);
 						} elseif (\in_array('read', $hooks)) {

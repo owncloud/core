@@ -113,7 +113,7 @@ class SubAdminTest extends TestCase {
 		$calledBeforeCreate = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'user.beforefeaturechange',
-			function (GenericEvent $event) use (&$calledBeforeCreate) {
+			function (GenericEvent $event) use (&$calledBeforeCreate): void {
 				$calledBeforeCreate[] = 'user.beforefeaturechange';
 				$calledBeforeCreate[] = $event;
 			}
@@ -121,7 +121,7 @@ class SubAdminTest extends TestCase {
 		$calledAfterCreate = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'user.afterfeaturechange',
-			function (GenericEvent $event) use (&$calledAfterCreate) {
+			function (GenericEvent $event) use (&$calledAfterCreate): void {
 				$calledAfterCreate[] = 'user.afterfeaturechange';
 				$calledAfterCreate[] = $event;
 			}
@@ -178,7 +178,7 @@ class SubAdminTest extends TestCase {
 		$calledBeforeCreate = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'user.beforefeaturechange',
-			function (GenericEvent $event) use (&$calledBeforeCreate) {
+			function (GenericEvent $event) use (&$calledBeforeCreate): void {
 				$calledBeforeCreate[] = 'user.beforefeaturechange';
 				$calledBeforeCreate[] = $event;
 			}
@@ -186,7 +186,7 @@ class SubAdminTest extends TestCase {
 		$calledAfterCreate = [];
 		\OC::$server->getEventDispatcher()->addListener(
 			'user.afterfeaturechange',
-			function (GenericEvent $event) use (&$calledAfterCreate) {
+			function (GenericEvent $event) use (&$calledAfterCreate): void {
 				$calledAfterCreate[] = 'user.afterfeaturechange';
 				$calledAfterCreate[] = $event;
 			}
@@ -361,13 +361,13 @@ class SubAdminTest extends TestCase {
 		$g = $this->groups[0];
 		$count = 0;
 
-		$subAdmin->listen('\OC\SubAdmin', 'postCreateSubAdmin', function ($user, $group) use ($test, $u, $g, &$count) {
+		$subAdmin->listen('\OC\SubAdmin', 'postCreateSubAdmin', function ($user, $group) use ($test, $u, $g, &$count): void {
 			$test->assertEquals($u->getUID(), $user->getUID());
 			$test->assertEquals($g->getGID(), $group->getGID());
 			$count++;
 		});
 
-		$subAdmin->listen('\OC\SubAdmin', 'postDeleteSubAdmin', function ($user, $group) use ($test, $u, $g, &$count) {
+		$subAdmin->listen('\OC\SubAdmin', 'postDeleteSubAdmin', function ($user, $group) use ($test, $u, $g, &$count): void {
 			$test->assertEquals($u->getUID(), $user->getUID());
 			$test->assertEquals($g->getGID(), $group->getGID());
 			$count++;

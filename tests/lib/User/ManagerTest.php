@@ -296,7 +296,7 @@ class ManagerTest extends TestCase {
 
 		// count other users in the db before adding our own
 		$users = [];
-		$function = function (IUser $user) use (&$users) {
+		$function = function (IUser $user) use (&$users): void {
 			$users[] = $user->getUID();
 		};
 		$this->manager->callForUsers($function, '', true, null, null);
@@ -442,7 +442,7 @@ class ManagerTest extends TestCase {
 		$event = null;
 		\OC::$server->getEventDispatcher()->addListener(
 			'OCP\User::validatePassword',
-			function (GenericEvent $receivedEvent) use (&$event) {
+			function (GenericEvent $receivedEvent) use (&$event): void {
 				$event = $receivedEvent;
 			}
 		);

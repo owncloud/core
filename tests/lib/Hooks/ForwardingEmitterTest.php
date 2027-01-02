@@ -35,7 +35,7 @@ class ForwardingEmitterTest extends BasicEmitterTest {
 		$forwardingEmitter = new DummyForwardingEmitter();
 		$forwardingEmitter->forward($baseEmitter);
 		$hookCalled = false;
-		$forwardingEmitter->listen('Test', 'test', function () use (&$hookCalled) {
+		$forwardingEmitter->listen('Test', 'test', function () use (&$hookCalled): void {
 			$hookCalled = true;
 		});
 		$baseEmitter->emit('Test', 'test');
@@ -49,10 +49,10 @@ class ForwardingEmitterTest extends BasicEmitterTest {
 		$forwardingEmitter->forward($baseEmitter1);
 		$forwardingEmitter->forward($baseEmitter2);
 		$hookCalled = 0;
-		$forwardingEmitter->listen('Test', 'test1', function () use (&$hookCalled) {
+		$forwardingEmitter->listen('Test', 'test1', function () use (&$hookCalled): void {
 			$hookCalled++;
 		});
-		$forwardingEmitter->listen('Test', 'test2', function () use (&$hookCalled) {
+		$forwardingEmitter->listen('Test', 'test2', function () use (&$hookCalled): void {
 			$hookCalled++;
 		});
 		$baseEmitter1->emit('Test', 'test1');
@@ -64,7 +64,7 @@ class ForwardingEmitterTest extends BasicEmitterTest {
 		$baseEmitter = new PublicEmitter();
 		$forwardingEmitter = new DummyForwardingEmitter();
 		$hookCalled = false;
-		$forwardingEmitter->listen('Test', 'test', function () use (&$hookCalled) {
+		$forwardingEmitter->listen('Test', 'test', function () use (&$hookCalled): void {
 			$hookCalled = true;
 		});
 		$forwardingEmitter->forward($baseEmitter);

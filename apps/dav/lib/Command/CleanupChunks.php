@@ -71,7 +71,7 @@ class CleanupChunks extends Command {
 		$d = \max(2, \min($d, 100));
 		$cutOffTime = new \DateTime("$d days ago");
 		$output->writeln("Cleaning chunks older than $d days({$cutOffTime->format('c')})");
-		$this->userManager->callForSeenUsers(function (IUser $user) use ($output, $cutOffTime, $checkUploadExistsLocal) {
+		$this->userManager->callForSeenUsers(function (IUser $user) use ($output, $cutOffTime, $checkUploadExistsLocal): void {
 			\OC_Util::tearDownFS();
 			\OC_Util::setupFS($user->getUID());
 

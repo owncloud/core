@@ -52,7 +52,7 @@ class ThisClosureTest {
 	}
 
 	public function test(IBus $bus) {
-		$bus->push(function () {
+		$bus->push(function (): void {
 			$this->privateMethod();
 		});
 	}
@@ -120,7 +120,7 @@ class AsyncBusTest extends TestCase {
 	}
 
 	public function testClosure() {
-		$this->bus->push(function () {
+		$this->bus->push(function (): void {
 			AsyncBusTest::$lastCommand = 'closure';
 		});
 		$this->runJobs();
@@ -137,7 +137,7 @@ class AsyncBusTest extends TestCase {
 
 	public function testClosureBind() {
 		$state = 'bar';
-		$this->bus->push(function () use ($state) {
+		$this->bus->push(function () use ($state): void {
 			AsyncBusTest::$lastCommand = 'closure-' . $state;
 		});
 		$this->runJobs();

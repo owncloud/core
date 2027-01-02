@@ -108,14 +108,14 @@ class ReportTest extends TestCase {
 			'Custom\Class' => 4,
 		]);
 		$this->userManager->method('callForSeenUsers')
-			->will($this->returnCallback(function ($seenUserCallbck) {
+			->will($this->returnCallback(function ($seenUserCallbck): void {
 				$allUsers = $this->getAllUsers();
 				foreach ($allUsers as $user) {
 					$seenUserCallbck($user);
 				}
 			}));
 		$this->userManager->method('callForAllUsers')
-			->will($this->returnCallback(function ($allUserCallback) {
+			->will($this->returnCallback(function ($allUserCallback): void {
 				$allUsers = $this->getAllUsers();
 				foreach ($allUsers as $user) {
 					$allUserCallback($user);
@@ -160,14 +160,14 @@ EOS;
 			'Custom\Class' => 4,
 		]);
 		$this->userManager->method('callForSeenUsers')
-			->will($this->returnCallback(function ($seenUserCallbck) {
+			->will($this->returnCallback(function ($seenUserCallbck): void {
 				$allUsers = $this->getAllUsers();
 				foreach ($allUsers as $user) {
 					$seenUserCallbck($user);
 				}
 			}));
 		$this->userManager->method('callForAllUsers')
-			->will($this->returnCallback(function ($allUserCallback) {
+			->will($this->returnCallback(function ($allUserCallback): void {
 				$allUsers = $this->getAllUsers();
 				foreach ($allUsers as $user) {
 					$allUserCallback($user);

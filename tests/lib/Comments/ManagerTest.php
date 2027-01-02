@@ -436,11 +436,11 @@ class ManagerTest extends TestCase {
 	public function testSaveNew() {
 		$calledBeforeCreateEvent = [];
 		$calledAfterCreateEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('comment.beforecreate', function (GenericEvent $event) use (&$calledBeforeCreateEvent) {
+		\OC::$server->getEventDispatcher()->addListener('comment.beforecreate', function (GenericEvent $event) use (&$calledBeforeCreateEvent): void {
 			$calledBeforeCreateEvent[] = 'comment.beforesave';
 			$calledBeforeCreateEvent[] = $event;
 		});
-		\OC::$server->getEventDispatcher()->addListener('comment.aftercreate', function (GenericEvent $event) use (&$calledAfterCreateEvent) {
+		\OC::$server->getEventDispatcher()->addListener('comment.aftercreate', function (GenericEvent $event) use (&$calledAfterCreateEvent): void {
 			$calledAfterCreateEvent[] = 'comment.aftersave';
 			$calledAfterCreateEvent[] = $event;
 		});
@@ -476,11 +476,11 @@ class ManagerTest extends TestCase {
 	public function testSaveUpdate() {
 		$calledBeforeUpdateEvent = [];
 		$calledAfterUpdateEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('comment.beforeupdate', function (GenericEvent $event) use (&$calledBeforeUpdateEvent) {
+		\OC::$server->getEventDispatcher()->addListener('comment.beforeupdate', function (GenericEvent $event) use (&$calledBeforeUpdateEvent): void {
 			$calledBeforeUpdateEvent[] = 'comment.beforeupdate';
 			$calledBeforeUpdateEvent[] = $event;
 		});
-		\OC::$server->getEventDispatcher()->addListener('comment.afterupdate', function (GenericEvent $event) use (&$calledAfterUpdateEvent) {
+		\OC::$server->getEventDispatcher()->addListener('comment.afterupdate', function (GenericEvent $event) use (&$calledAfterUpdateEvent): void {
 			$calledAfterUpdateEvent[] = 'comment.afterupdate';
 			$calledAfterUpdateEvent[] = $event;
 		});
@@ -519,11 +519,11 @@ class ManagerTest extends TestCase {
 
 		$calledBeforeDeleteEvent = [];
 		$calledAfterDeleteEvent = [];
-		\OC::$server->getEventDispatcher()->addListener('comment.beforedelete', function (GenericEvent $event) use (&$calledBeforeDeleteEvent) {
+		\OC::$server->getEventDispatcher()->addListener('comment.beforedelete', function (GenericEvent $event) use (&$calledBeforeDeleteEvent): void {
 			$calledBeforeDeleteEvent[] = 'comment.beforedelete';
 			$calledBeforeDeleteEvent[] = $event;
 		});
-		\OC::$server->getEventDispatcher()->addListener('comment.afterdelete', function (GenericEvent $event) use (&$calledAfterDeleteEvent) {
+		\OC::$server->getEventDispatcher()->addListener('comment.afterdelete', function (GenericEvent $event) use (&$calledAfterDeleteEvent): void {
 			$calledAfterDeleteEvent[] = 'comment.afterdelete';
 			$calledAfterDeleteEvent[] = $event;
 		});

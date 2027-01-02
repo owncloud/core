@@ -75,7 +75,7 @@ class Report extends Command {
 				$rows[] = [$classname, $users];
 			}
 
-			$this->userManager->callForAllUsers(function (IUser $user) use (&$guests) {
+			$this->userManager->callForAllUsers(function (IUser $user) use (&$guests): void {
 				if ($this->userTypeHelper->isGuestUser($user->getUID()) === true) {
 					$guests++;
 				}
@@ -104,7 +104,7 @@ class Report extends Command {
 	private function countUserDirectories() {
 		$userDirCount = 0;
 
-		$this->userManager->callForSeenUsers(function (IUser $user) use (&$userDirCount) {
+		$this->userManager->callForSeenUsers(function (IUser $user) use (&$userDirCount): void {
 			$homePath = $user->getHome();
 
 			if (\is_dir($homePath)) {

@@ -47,7 +47,7 @@ class MountProviderTest extends TestCase {
 	public function setUp(): void {
 		parent::setUp();
 		$this->dbConnection = $this->createMock(IDBConnection::class);
-		$this->mountProvider = new MountProvider($this->dbConnection, function () {
+		$this->mountProvider = new MountProvider($this->dbConnection, function (): void {
 		});
 	}
 

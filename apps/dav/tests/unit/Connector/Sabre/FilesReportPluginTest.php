@@ -257,7 +257,7 @@ class FilesReportPluginTest extends TestCase {
 		$this->server->expects($this->once())
 			->method('generateMultiStatus')
 			->willReturnCallback(
-				function ($responsesArg) use (&$responses) {
+				function ($responsesArg) use (&$responses): void {
 					$responses = $responsesArg;
 				}
 			);
@@ -349,7 +349,7 @@ class FilesReportPluginTest extends TestCase {
 		$this->server->expects($this->once())
 			->method('generateMultiStatus')
 			->willReturnCallback(
-				function ($responsesArg) use (&$responses) {
+				function ($responsesArg) use (&$responses): void {
 					$responses = $responsesArg;
 				}
 			);

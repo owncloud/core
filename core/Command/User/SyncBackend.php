@@ -204,7 +204,7 @@ class SyncBackend extends Command {
 	): bool {
 		$output->writeln('Analysing known accounts ...');
 		$p = new ProgressBar($output);
-		[$removedUsers, $reappearedUsers] = $syncService->analyzeExistingUsers($backend, function () use ($p) {
+		[$removedUsers, $reappearedUsers] = $syncService->analyzeExistingUsers($backend, function () use ($p): void {
 			$p->advance();
 		});
 		$p->finish();
@@ -238,7 +238,7 @@ class SyncBackend extends Command {
 		$progress->start($max);
 
 		$syncErrors = [];
-		$syncService->run($backend, $iterator, function ($uid, $syncError) use ($progress, &$syncErrors) {
+		$syncService->run($backend, $iterator, function ($uid, $syncError) use ($progress, &$syncErrors): void {
 			if ($syncError !== null) {
 				// NOTE: we cannot output here exception as this would break the progress bar
 				$syncErrors[] = "Sync error for $uid: {$syncError->getMessage()}";
@@ -302,7 +302,7 @@ class SyncBackend extends Command {
 			$syncSuccess = true;
 			// Run the sync using the internal username if mapped
 			$output->writeln("Syncing $uid ...");
-			$syncService->run($backend, new \ArrayIterator([$userToSync]), function ($uid, $syncError) use ($output, &$syncSuccess) {
+			$syncService->run($backend, new \ArrayIterator([$userToSync]), function ($uid, $syncError) use ($output, &$syncSuccess): void {
 				if ($syncError !== null) {
 					$syncSuccess = false;
 					$output->writeln("<error>Sync error for $uid : {$syncError->getMessage()}</error>");
@@ -384,7 +384,7 @@ class SyncBackend extends Command {
 			$output->writeln('No removed users have been detected.');
 		} else {
 			// define some actions to be used
-			$disableAction = function ($uid, IUser $user) use ($output) {
+			$disableAction = function ($uid, IUser $user) use ($output): void {
 				if ($user->isEnabled()) {
 					$user->setEnabled(false);
 					$output->writeln("$uid, {$user->getDisplayName()}, {$user->getEMailAddress()} disabled");
@@ -392,11 +392,11 @@ class SyncBackend extends Command {
 					$output->writeln("$uid, {$user->getDisplayName()}, {$user->getEMailAddress()} skipped, already disabled");
 				}
 			};
-			$deleteAction = function ($uid, IUser $user) use ($output) {
+			$deleteAction = function ($uid, IUser $user) use ($output): void {
 				$user->delete();
 				$output->writeln("$uid, {$user->getDisplayName()}, {$user->getEMailAddress()} deleted");
 			};
-			$writeNotExisting = function ($uid, Account $account) use ($output) {
+			$writeNotExisting = function ($uid, Account $account) use ($output): void {
 				$output->writeln("$uid, {$account->getDisplayName()}, {$account->getEmail()} (no longer exists in the backend)");
 			};
 
@@ -421,7 +421,7 @@ class SyncBackend extends Command {
 					$output->writeln('These accounts that are no longer available in the backend:');
 					$this->doActionForAccountUids(
 						$removedUsers,
-						function ($uid) use ($output) {
+						function ($uid) use ($output): void {
 							$output->writeln($uid);
 						},
 						$writeNotExisting
@@ -474,7 +474,7 @@ class SyncBackend extends Command {
 
 			$this->doActionForAccountUids(
 				$reappearedUsers,
-				function ($uid, IUser $user) use ($output) {
+				function ($uid, IUser $user) use ($output): void {
 					if ($user->isEnabled()) {
 						$output->writeln("$uid, {$user->getDisplayName()}, {$user->getEMailAddress()} skipped, already enabled");
 					} else {
@@ -482,7 +482,7 @@ class SyncBackend extends Command {
 						$output->writeln("$uid, {$user->getDisplayName()}, {$user->getEMailAddress()} enabled");
 					}
 				},
-				function ($uid) use ($output) {
+				function ($uid) use ($output): void {
 					$output->writeln("$uid not enabled (no existing account found)");
 				}
 			);

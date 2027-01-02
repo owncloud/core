@@ -50,7 +50,7 @@ class StatusTest extends TestCase {
 
 	public function testCommandInput() {
 		$this->jobList->method('listJobs')
-			->willReturnCallback(function (\Closure $callBack) {
+			->willReturnCallback(function (\Closure $callBack): void {
 				$job = new DefaultTokenCleanupJob();
 				$job->setId(666);
 				$job->setLastChecked(10);
@@ -74,7 +74,7 @@ EOS;
 
 	public function testJobWithArray() {
 		$this->jobList->expects($this->any())->method('listJobs')
-			->willReturnCallback(function (\Closure $callBack) {
+			->willReturnCallback(function (\Closure $callBack): void {
 				$job = new DefaultTokenCleanupJob();
 				$job->setId(666);
 				$job->setArgument(['k'=> 'v','test2']);
@@ -98,7 +98,7 @@ EOS;
 
 	public function testJobWithSchedulingInfo(): void {
 		$this->jobList->method('listJobs')
-			->willReturnCallback(function (\Closure $callBack) {
+			->willReturnCallback(function (\Closure $callBack): void {
 				$job = new DefaultTokenCleanupJob();
 				$job->setId(666);
 				$job->setArgument(['k'=> 'v','test2']);
@@ -124,7 +124,7 @@ EOS;
 	public function testListingInvalidJob(): void {
 		$this->jobList->method('listJobsIncludingInvalid')
 			->willReturnCallback(
-				function (\Closure $validJobCallback, \Closure $invalidJobCallback) {
+				function (\Closure $validJobCallback, \Closure $invalidJobCallback): void {
 					$job = new DefaultTokenCleanupJob();
 					$job->setId(42);
 					$job->setArgument(['k'=> 'v']);

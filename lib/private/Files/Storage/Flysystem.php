@@ -209,7 +209,7 @@ abstract class Flysystem extends Common {
 					$tmpFile = \OCP\Files::tmpFile();
 				}
 				$source = \fopen($tmpFile, $mode);
-				return CallbackWrapper::wrap($source, null, null, function () use ($tmpFile, $fullPath) {
+				return CallbackWrapper::wrap($source, null, null, function () use ($tmpFile, $fullPath): void {
 					$this->flysystem->putStream($fullPath, \fopen($tmpFile, 'r'));
 					\unlink($tmpFile);
 				});

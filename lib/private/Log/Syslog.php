@@ -41,7 +41,7 @@ class Syslog {
 	public static function init() {
 		\openlog(\OC::$server->getSystemConfig()->getValue("syslog_tag", "ownCloud"), LOG_PID | LOG_CONS, LOG_USER);
 		// Close at shutdown
-		\OC::$server->getShutdownHandler()->register(function () {
+		\OC::$server->getShutdownHandler()->register(function (): void {
 			\closelog();
 		});
 	}

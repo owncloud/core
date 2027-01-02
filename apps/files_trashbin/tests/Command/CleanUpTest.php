@@ -152,7 +152,7 @@ class CleanUpTest extends TestCase {
 			->getMock();
 		$instance->expects($this->exactly(\count($userIds)))
 			->method('removeDeletedFiles')
-			->willReturnCallback(function ($user) use ($userIds) {
+			->willReturnCallback(function ($user) use ($userIds): void {
 				$this->assertContains($user, $userIds);
 			});
 		$this->userManager->expects($this->exactly(\count($userIds)))
@@ -184,7 +184,7 @@ class CleanUpTest extends TestCase {
 			->willReturn($backendUsers);
 		$instance->expects($this->exactly(\count($backendUsers)))
 			->method('removeDeletedFiles')
-			->willReturnCallback(function ($user) use ($backendUsers) {
+			->willReturnCallback(function ($user) use ($backendUsers): void {
 				$this->assertContains($user, $backendUsers);
 			});
 		$inputInterface = $this->getMockBuilder('\Symfony\Component\Console\Input\InputInterface')

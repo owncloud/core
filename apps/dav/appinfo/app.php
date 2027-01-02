@@ -37,7 +37,7 @@ $eventDispatcher = \OC::$server->getEventDispatcher();
 
 $eventDispatcher->addListener(
 	'OCP\Federation\TrustedServerEvent::remove',
-	function (GenericEvent $event) use ($app) {
+	function (GenericEvent $event) use ($app): void {
 		/** @var CardDavBackend $cardDavBackend */
 		$cardDavBackend = $app->getContainer()->query(CardDavBackend::class);
 		$addressBookUri = $event->getSubject();
@@ -49,7 +49,7 @@ $eventDispatcher->addListener(
 );
 
 $cm = \OC::$server->getContactsManager();
-$cm->register(function () use ($cm, $app) {
+$cm->register(function () use ($cm, $app): void {
 	$user = \OC::$server->getUserSession()->getUser();
 	if ($user !== null) {
 		$app->setupContactsProvider($cm, $user->getUID());

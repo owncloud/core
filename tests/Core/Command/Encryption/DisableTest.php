@@ -143,7 +143,7 @@ class DisableTest extends TestCase {
 			$writtenLines = [];
 			$this->consoleOutput->expects($this->atLeastOnce())
 				->method('writeln')
-				->willReturnCallback(function ($line) use (&$writtenLines) {
+				->willReturnCallback(function ($line) use (&$writtenLines): void {
 					$writtenLines[] = $line;
 				});
 			$expectedExitCode = 1;

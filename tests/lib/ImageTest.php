@@ -353,7 +353,7 @@ class ImageTest extends \Test\TestCase {
 	public function testExifDataBigStream($targetFile) {
 		$img = new \OC_Image();
 
-		Close::registerCallback($targetFile, function () {
+		Close::registerCallback($targetFile, function (): void {
 		});
 		$stream = \fopen("close://{$targetFile}", 'rb');
 

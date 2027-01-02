@@ -40,7 +40,7 @@ class FileTest extends NodeTest {
 		$view = $this->createMock(View::class);
 		$root = new Root($manager, $view, $this->user);
 
-		$hook = function ($file) {
+		$hook = function ($file): void {
 			throw new \Exception('Hooks are not supposed to be called');
 		};
 
@@ -157,7 +157,7 @@ class FileTest extends NodeTest {
 		$view = $this->createMock(View::class);
 		$root = new Root($manager, $view, $this->user);
 
-		$hook = function ($file) {
+		$hook = function ($file): void {
 			throw new \Exception('Hooks are not supposed to be called');
 		};
 
@@ -194,7 +194,7 @@ class FileTest extends NodeTest {
 		$root = new Root($manager, new $view, $this->user);
 
 		$hooksCalled = 0;
-		$hook = function ($file) use (&$hooksCalled) {
+		$hook = function ($file) use (&$hooksCalled): void {
 			$hooksCalled++;
 		};
 
@@ -235,7 +235,7 @@ class FileTest extends NodeTest {
 		$view = $this->createMock(View::class);
 		$root = new Root($manager, $view, $this->user);
 
-		$hook = function ($file) {
+		$hook = function ($file): void {
 			throw new \Exception('Hooks are not supposed to be called');
 		};
 
@@ -263,7 +263,7 @@ class FileTest extends NodeTest {
 		$view = $this->createMock(View::class);
 		$root = new Root($manager, $view, $this->user);
 
-		$hook = function () {
+		$hook = function (): void {
 			throw new \Exception('Hooks are not supposed to be called');
 		};
 
@@ -291,7 +291,7 @@ class FileTest extends NodeTest {
 		$view = $this->createMock(View::class);
 		$root = new Root($manager, new $view, $this->user);
 
-		$hook = function () {
+		$hook = function (): void {
 			throw new \Exception('Hooks are not supposed to be called');
 		};
 
@@ -313,7 +313,7 @@ class FileTest extends NodeTest {
 		$view = $this->createMock(View::class);
 		$root = new Root($manager, $view, $this->user);
 
-		$hook = function ($file) {
+		$hook = function ($file): void {
 			throw new \Exception('Hooks are not supposed to be called');
 		};
 

@@ -92,7 +92,7 @@ class VerifyChecksums extends Command {
 		$pathOption = $input->getOption('path');
 		$userName = $input->getOption('user');
 
-		$scanUserFunction = function (IUser $user) use ($input, $output) {
+		$scanUserFunction = function (IUser $user) use ($input, $output): void {
 			$output->writeln('<info>Starting to verify checksums for '.$user->getUID().'</info>');
 			$userFolder = $this->rootFolder->getUserFolder($user->getUID())->getParent();
 			$this->verifyChecksumsForFolder($userFolder, $input, $output);

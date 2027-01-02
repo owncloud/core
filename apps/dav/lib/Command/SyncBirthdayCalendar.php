@@ -77,7 +77,7 @@ class SyncBirthdayCalendar extends Command {
 		$output->writeln("Start birthday calendar sync for all users ...");
 		$p = new ProgressBar($output);
 		$p->start();
-		$this->userManager->callForAllUsers(function ($user) use ($p) {
+		$this->userManager->callForAllUsers(function ($user) use ($p): void {
 			$p->advance();
 			/** @var IUser $user */
 			$this->birthdayService->syncUser($user->getUID());

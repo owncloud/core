@@ -124,7 +124,7 @@ class ManagerTest extends \Test\TestCase {
 			->disableOriginalConstructor()
 			->getMock();
 		$eventDispatcher->method('addListener')
-			->will($this->returnCallback(function ($eventName, $callable, $priority) use (&$eventMap) {
+			->will($this->returnCallback(function ($eventName, $callable, $priority) use (&$eventMap): void {
 				if (!isset($eventMap[$eventName])) {
 					$eventMap[$eventName] = [];
 				}
@@ -231,7 +231,7 @@ class ManagerTest extends \Test\TestCase {
 			}));
 		$backend->expects($this->once())
 			->method('createGroup')
-			->will($this->returnCallback(function () use (&$backendGroupCreated) {
+			->will($this->returnCallback(function () use (&$backendGroupCreated): void {
 				$backendGroupCreated = true;
 			}));
 		;
@@ -276,17 +276,17 @@ class ManagerTest extends \Test\TestCase {
 			}));
 		$backend->expects($this->once())
 			->method('createGroup')
-			->will($this->returnCallback(function () use (&$backendGroupCreated) {
+			->will($this->returnCallback(function () use (&$backendGroupCreated): void {
 				$backendGroupCreated = true;
 			}));
 		;
 
 		$eventsCalled = ['group.preCreate' => [], 'group.postCreate' => []];
-		$this->eventDispatcher->addListener('group.preCreate', function (GenericEvent $event) use (&$eventsCalled) {
+		$this->eventDispatcher->addListener('group.preCreate', function (GenericEvent $event) use (&$eventsCalled): void {
 			$eventsCalled['group.preCreate']['subject'] = $event->getSubject();
 			$eventsCalled['group.preCreate']['arguments'] = $event->getArguments();
 		});
-		$this->eventDispatcher->addListener('group.postCreate', function (GenericEvent $event) use (&$eventsCalled) {
+		$this->eventDispatcher->addListener('group.postCreate', function (GenericEvent $event) use (&$eventsCalled): void {
 			$eventsCalled['group.postCreate']['subject'] = $event->getSubject();
 			$eventsCalled['group.postCreate']['arguments'] = $event->getArguments();
 		});
@@ -333,11 +333,11 @@ class ManagerTest extends \Test\TestCase {
 			->method('createGroup');
 
 		$eventsCalled = ['group.preCreate' => [], 'group.postCreate' => []];
-		$this->eventDispatcher->addListener('group.preCreate', function (GenericEvent $event) use (&$eventsCalled) {
+		$this->eventDispatcher->addListener('group.preCreate', function (GenericEvent $event) use (&$eventsCalled): void {
 			$eventsCalled['group.preCreate']['subject'] = $event->getSubject();
 			$eventsCalled['group.preCreate']['arguments'] = $event->getArguments();
 		});
-		$this->eventDispatcher->addListener('group.postCreate', function (GenericEvent $event) use (&$eventsCalled) {
+		$this->eventDispatcher->addListener('group.postCreate', function (GenericEvent $event) use (&$eventsCalled): void {
 			$eventsCalled['group.postCreate']['subject'] = $event->getSubject();
 			$eventsCalled['group.postCreate']['arguments'] = $event->getArguments();
 		});

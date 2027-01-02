@@ -74,7 +74,7 @@ class RouterTest extends \Test\TestCase {
 
 		$router->useCollection('root');
 		$route = $router->create('test', $routeUrl)
-			->action(function () use (&$called) {
+			->action(function () use (&$called): void {
 				$called = true;
 			});
 		if ($slashesAllowed) {

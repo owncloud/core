@@ -871,7 +871,7 @@ class SessionTest extends TestCase {
 		$calledLoginFailedEvent = [];
 		$this->eventDispatcher->addListener(
 			'user.loginfailed',
-			function (GenericEvent $event) use (&$calledLoginFailedEvent) {
+			function (GenericEvent $event) use (&$calledLoginFailedEvent): void {
 				$calledLoginFailedEvent[] = 'user.loginfailed';
 				$calledLoginFailedEvent[] = $event;
 			}
@@ -935,7 +935,7 @@ class SessionTest extends TestCase {
 		$calledLoginFailedEvent = [];
 		$this->eventDispatcher->addListener(
 			'user.loginfailed',
-			function (GenericEvent $event) use (&$calledLoginFailedEvent) {
+			function (GenericEvent $event) use (&$calledLoginFailedEvent): void {
 				$calledLoginFailedEvent[] = 'user.loginfailed';
 				$calledLoginFailedEvent[] = $event;
 			}
@@ -1605,7 +1605,7 @@ class SessionTest extends TestCase {
 
 		$called['cancel'] = false;
 
-		$this->eventDispatcher->addListener('\OC\User\Session::pre_logout', function ($event) use (&$called) {
+		$this->eventDispatcher->addListener('\OC\User\Session::pre_logout', function ($event) use (&$called): void {
 			$called['cancel'] = true;
 			$event['cancel'] = $called['cancel'];
 		});
@@ -1613,7 +1613,7 @@ class SessionTest extends TestCase {
 		$this->assertTrue($userSession->logout());
 
 		$calledBeforeLogout = [];
-		\OC::$server->getEventDispatcher()->addListener('user.beforelogout', function (GenericEvent $event) use (&$calledBeforeLogout) {
+		\OC::$server->getEventDispatcher()->addListener('user.beforelogout', function (GenericEvent $event) use (&$calledBeforeLogout): void {
 			$calledBeforeLogout[] = 'user.beforelogout';
 			$calledBeforeLogout[] = $event;
 		});
@@ -1650,12 +1650,12 @@ class SessionTest extends TestCase {
 		$this->assertTrue($userSession->logout());
 
 		$calledBeforeLogout = [];
-		\OC::$server->getEventDispatcher()->addListener('user.beforelogout', function (GenericEvent $event) use (&$calledBeforeLogout) {
+		\OC::$server->getEventDispatcher()->addListener('user.beforelogout', function (GenericEvent $event) use (&$calledBeforeLogout): void {
 			$calledBeforeLogout[] = 'user.beforelogout';
 			$calledBeforeLogout[] = $event;
 		});
 		$calledAfterLogout = [];
-		\OC::$server->getEventDispatcher()->addListener('user.afterlogout', function (GenericEvent $event) use (&$calledAfterLogout) {
+		\OC::$server->getEventDispatcher()->addListener('user.afterlogout', function (GenericEvent $event) use (&$calledAfterLogout): void {
 			$calledAfterLogout[] = 'user.afterlogout';
 			$calledAfterLogout[] = $event;
 		});

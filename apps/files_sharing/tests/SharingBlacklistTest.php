@@ -54,7 +54,7 @@ class SharingBlacklistTest extends \Test\TestCase {
 	public function testSetGetBlacklistedReceiverGroups($ids) {
 		$keyValues = [];
 		$this->config->method('setAppValue')
-			->will($this->returnCallback(function ($app, $key, $value) use (&$keyValues) {
+			->will($this->returnCallback(function ($app, $key, $value) use (&$keyValues): void {
 				$keyValues[$key] = $value;
 			}));
 

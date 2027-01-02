@@ -438,7 +438,7 @@ class SyncServiceTest extends TestCase {
 				return \is_callable($param);
 			}));
 		$backend = $this->createMock(UserInterface::class);
-		$result = $s->analyzeExistingUsers($backend, function () {
+		$result = $s->analyzeExistingUsers($backend, function (): void {
 		});
 		$this->assertIsArray($result);
 		$this->assertCount(2, $result);

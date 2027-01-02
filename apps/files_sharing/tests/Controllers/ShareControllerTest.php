@@ -225,14 +225,14 @@ class ShareControllerTest extends \Test\TestCase {
 		$beforeLinkAuthCalled = false;
 		$this->eventDispatcher->addListener(
 			'share.beforelinkauth',
-			function () use (&$beforeLinkAuthCalled) {
+			function () use (&$beforeLinkAuthCalled): void {
 				$beforeLinkAuthCalled = true;
 			}
 		);
 		$afterLinkAuthCalled = false;
 		$this->eventDispatcher->addListener(
 			'share.afterlinkauth',
-			function () use (&$afterLinkAuthCalled) {
+			function () use (&$afterLinkAuthCalled): void {
 				$afterLinkAuthCalled = true;
 			}
 		);
@@ -274,7 +274,7 @@ class ShareControllerTest extends \Test\TestCase {
 		$calledShareLinkAccess = [];
 		$this->eventDispatcher->addListener(
 			'share.linkaccess',
-			function (GenericEvent $event) use (&$calledShareLinkAccess) {
+			function (GenericEvent $event) use (&$calledShareLinkAccess): void {
 				$calledShareLinkAccess[] = 'share.linkaccess';
 				$calledShareLinkAccess[] = $event;
 			}
@@ -283,14 +283,14 @@ class ShareControllerTest extends \Test\TestCase {
 		$beforeLinkAuthCalled = false;
 		$this->eventDispatcher->addListener(
 			'share.beforelinkauth',
-			function () use (&$beforeLinkAuthCalled) {
+			function () use (&$beforeLinkAuthCalled): void {
 				$beforeLinkAuthCalled = true;
 			}
 		);
 		$afterLinkAuthCalled = false;
 		$this->eventDispatcher->addListener(
 			'share.afterlinkauth',
-			function () use (&$afterLinkAuthCalled) {
+			function () use (&$afterLinkAuthCalled): void {
 				$afterLinkAuthCalled = true;
 			}
 		);
@@ -403,7 +403,7 @@ class ShareControllerTest extends \Test\TestCase {
 		$this->userManager->method('get')->with('ownerUID')->willReturn($owner);
 
 		$loadAdditionalScriptsCalled = false;
-		$this->eventDispatcher->addListener('OCA\Files_Sharing::loadAdditionalScripts', function () use (&$loadAdditionalScriptsCalled) {
+		$this->eventDispatcher->addListener('OCA\Files_Sharing::loadAdditionalScripts', function () use (&$loadAdditionalScriptsCalled): void {
 			$loadAdditionalScriptsCalled = true;
 		});
 

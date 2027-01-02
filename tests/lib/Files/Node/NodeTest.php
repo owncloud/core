@@ -78,7 +78,7 @@ abstract class NodeTest extends TestCase {
 		/**
 		 * @param \OC\Files\Node\File $node
 		 */
-		$preListener = function ($node) use (&$test, &$hooksRun) {
+		$preListener = function ($node) use (&$test, &$hooksRun): void {
 			$test->assertInstanceOf($this->nodeClass, $node);
 			$test->assertEquals('foo', $node->getInternalPath());
 			$test->assertEquals('/bar/foo', $node->getPath());
@@ -89,7 +89,7 @@ abstract class NodeTest extends TestCase {
 		/**
 		 * @param \OC\Files\Node\File $node
 		 */
-		$postListener = function ($node) use (&$test, &$hooksRun) {
+		$postListener = function ($node) use (&$test, &$hooksRun): void {
 			$test->assertInstanceOf($this->nonExistingNodeClass, $node);
 			$test->assertEquals('foo', $node->getInternalPath());
 			$test->assertEquals('/bar/foo', $node->getPath());
@@ -390,7 +390,7 @@ abstract class NodeTest extends TestCase {
 		/**
 		 * @param \OC\Files\Node\File $node
 		 */
-		$preListener = function ($node) use (&$test, &$hooksRun) {
+		$preListener = function ($node) use (&$test, &$hooksRun): void {
 			$test->assertEquals('foo', $node->getInternalPath());
 			$test->assertEquals('/bar/foo', $node->getPath());
 			$hooksRun++;
@@ -399,7 +399,7 @@ abstract class NodeTest extends TestCase {
 		/**
 		 * @param \OC\Files\Node\File $node
 		 */
-		$postListener = function ($node) use (&$test, &$hooksRun) {
+		$postListener = function ($node) use (&$test, &$hooksRun): void {
 			$test->assertEquals('foo', $node->getInternalPath());
 			$test->assertEquals('/bar/foo', $node->getPath());
 			$hooksRun++;
@@ -670,7 +670,7 @@ abstract class NodeTest extends TestCase {
 		/**
 		 * @param \OC\Files\Node\File $node
 		 */
-		$preListener = function ($sourceNode, $targetNode) use (&$hooksRun, $node) {
+		$preListener = function ($sourceNode, $targetNode) use (&$hooksRun, $node): void {
 			$this->assertSame($node, $sourceNode);
 			$this->assertInstanceOf($this->nodeClass, $sourceNode);
 			$this->assertInstanceOf($this->nonExistingNodeClass, $targetNode);
@@ -681,7 +681,7 @@ abstract class NodeTest extends TestCase {
 		/**
 		 * @param \OC\Files\Node\File $node
 		 */
-		$postListener = function ($sourceNode, $targetNode) use (&$hooksRun, $node, $targetTestNode) {
+		$postListener = function ($sourceNode, $targetNode) use (&$hooksRun, $node, $targetTestNode): void {
 			$this->assertSame($node, $sourceNode);
 			$this->assertNotSame($node, $targetNode);
 			$this->assertSame($targetTestNode, $targetNode);
@@ -693,7 +693,7 @@ abstract class NodeTest extends TestCase {
 		/**
 		 * @param \OC\Files\Node\File $node
 		 */
-		$preWriteListener = function ($targetNode) use (&$hooksRun) {
+		$preWriteListener = function ($targetNode) use (&$hooksRun): void {
 			$this->assertInstanceOf($this->nonExistingNodeClass, $targetNode);
 			$this->assertEquals('/bar/asd', $targetNode->getPath());
 			$hooksRun++;
@@ -702,7 +702,7 @@ abstract class NodeTest extends TestCase {
 		/**
 		 * @param \OC\Files\Node\File $node
 		 */
-		$postWriteListener = function ($targetNode) use (&$hooksRun, $targetTestNode) {
+		$postWriteListener = function ($targetNode) use (&$hooksRun, $targetTestNode): void {
 			$this->assertSame($targetTestNode, $targetNode);
 			$hooksRun++;
 		};

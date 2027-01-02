@@ -181,7 +181,7 @@ class MoveAvatarIntoSubFolder implements IRepairStep {
 	public function run(IOutput $output) {
 		$ocVersionFromBeforeUpdate = $this->config->getSystemValue('version', '0.0.0');
 		if (\version_compare($ocVersionFromBeforeUpdate, '10.2.0.5', '=')) {
-			$function = function (IUser $user) use ($output) {
+			$function = function (IUser $user) use ($output): void {
 				$this->moveAvatars($output, $user);
 				$output->advance();
 			};

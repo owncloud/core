@@ -116,7 +116,7 @@ class InactiveTest extends TestCase {
 
 		$this->userManager->expects($this->once())
 			->method('callForSeenUsers')
-			->willReturnCallback(function ($callback) use ($users, $expectedCount) {
+			->willReturnCallback(function ($callback) use ($users, $expectedCount): void {
 				foreach ($users as $user) {
 					$callback($user);
 				}

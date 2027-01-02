@@ -33,7 +33,7 @@ class SyncJob extends TimedJob {
 	protected function run($argument) {
 		$app = new Application();
 		$ss = $app->getSyncService();
-		$ss->syncThemAll(function ($url, $ex) {
+		$ss->syncThemAll(function ($url, $ex): void {
 			if ($ex instanceof \Exception) {
 				\OC::$server->getLogger()->error("Error while syncing $url : " . $ex->getMessage(), ['app' => 'fed-sync']);
 			}

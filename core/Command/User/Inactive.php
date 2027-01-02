@@ -62,7 +62,7 @@ class Inactive extends Base {
 		$now = \time();
 
 		$inactive = [];
-		$this->userManager->callForSeenUsers(function (IUser $user) use (&$inactive, $days, $now) {
+		$this->userManager->callForSeenUsers(function (IUser $user) use (&$inactive, $days, $now): void {
 			$lastLogin = $user->getLastLogin();
 			// Difference between now and last login, into days, and rounded down
 			$daysSinceLastLogin = \floor(($now - $lastLogin) / (60*60*24));

@@ -37,7 +37,7 @@ class RepairSharePropagationTest extends \Test\TestCase {
 
 		$config->expects($this->any())
 			->method('deleteAppValue')
-			->will($this->returnCallback(function ($app, $key) use (&$removedKeys) {
+			->will($this->returnCallback(function ($app, $key) use (&$removedKeys): void {
 				$removedKeys[] = $key;
 			}));
 

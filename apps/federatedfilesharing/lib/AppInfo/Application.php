@@ -235,7 +235,7 @@ class Application extends App {
 		// react to accept and decline share events
 		$eventDispatcher->addListener(
 			AcceptShare::class,
-			function (AcceptShare $event) use ($container) {
+			function (AcceptShare $event) use ($container): void {
 				/** @var Notifications $notifications */
 				$notifications = $container->query('Notifications');
 				$notifications->sendAcceptShare(
@@ -248,7 +248,7 @@ class Application extends App {
 
 		$eventDispatcher->addListener(
 			DeclineShare::class,
-			function (DeclineShare $event) use ($container) {
+			function (DeclineShare $event) use ($container): void {
 				/** @var Notifications $notifications */
 				$notifications = $container->query('Notifications');
 				try {
@@ -271,7 +271,7 @@ class Application extends App {
 			// add 'Add to your ownCloud' button to public pages
 			$eventDispatcher->addListener(
 				'OCA\Files_Sharing::loadAdditionalScripts',
-				static function () {
+				static function (): void {
 					Util::addScript('federatedfilesharing', 'public');
 				}
 			);
