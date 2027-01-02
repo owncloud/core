@@ -65,8 +65,6 @@ trait Provisioning {
 
 	/**
 	 * Path to the skeleton directory before a test changed it.
-	 *
-	 * @var string
 	 */
 	private ?string $originalSkeletonPath = null;
 

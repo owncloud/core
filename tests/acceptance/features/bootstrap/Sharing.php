@@ -38,9 +38,6 @@ use TestHelpers\TranslationHelper;
 trait Sharing {
 	private int $sharingApiVersion = 1;
 
-	/**
-	 * @var array
-	 */
 	private array $createdUserGroupShares = [];
 
 	private ?float $localLastShareTime = null;
@@ -68,9 +65,6 @@ trait Sharing {
 		'attributes', 'permissions', 'share_with', 'share_with_displayname', 'share_with_additional_info'
 	];
 
-	/**
-	 * @var array
-	 */
 	private array $createdPublicShares = [];
 
 	/**

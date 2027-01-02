@@ -6,7 +6,6 @@ use OCP\IConfig;
 use OCP\Files\External\Backend\Backend;
 
 class StoragesBackendChecker {
-	/** @var IConfig */
 	private IConfig $config;
 	/** @var bool|null */
 	private $canCreateNewLocalStorage = null;
