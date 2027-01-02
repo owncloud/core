@@ -37,6 +37,7 @@ jobs:
           php-version: ${{ matrix.php-version }}
           extensions: curl, gd, json, xml, zip
           ini-values: "memory_limit=1024M"
+          coverage: none
         env:
           # A failed extension or tool is only a warning to setup-php, which means
           # the step passes and the problem resurfaces later as something unrelated.
