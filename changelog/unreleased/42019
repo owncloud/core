@@ -1,0 +1,13 @@
+Enhancement: Add previews for camera raw files
+
+Camera raw files (ARW, CR2, CR3, DNG, NEF, ORF, PEF, RAF, RW2 and others) now
+get thumbnails and previews, if the imagick extension is installed and
+ImageMagick supports the DNG format. The JPEG embedded in the file is used where
+possible, because developing the raw data takes several seconds.
+
+The extensions cr3, crw, mos, mrw, nrw, rwl and srw are now recognized as raw
+files. For files that are already stored, run
+`occ maintenance:mimetype:update-db --repair-filecache`.
+
+https://github.com/owncloud/core/issues/42018
+https://github.com/owncloud/core/pull/42019

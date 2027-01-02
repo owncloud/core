@@ -1099,6 +1099,7 @@ $CONFIG = [
  *  - OC\Preview\WEBP
  *  - OC\Preview\GIF
  *  - OC\Preview\BMP
+ *  - OC\Preview\Raw
  *  - OC\Preview\XBitmap
  *  - OC\Preview\MarkDown
  *  - OC\Preview\MP3
@@ -1110,6 +1111,7 @@ $CONFIG = [
 	'OC\Preview\PDF',
 	'OC\Preview\SGI',
 	'OC\Preview\Heic',
+	'OC\Preview\Raw',
 	'OC\Preview\PNG',
 	'OC\Preview\JPEG',
 	'OC\Preview\WEBP',

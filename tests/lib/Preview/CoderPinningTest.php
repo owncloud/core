@@ -30,6 +30,7 @@ use OC\Preview\Illustrator;
 use OC\Preview\PDF;
 use OC\Preview\Photoshop;
 use OC\Preview\Postscript;
+use OC\Preview\Raw;
 use OC\Preview\SGI;
 use OC\Preview\TIFF;
 use OCP\Files\File;
@@ -58,11 +59,14 @@ class CoderPinningTest extends TestCase {
 	private const FOREIGN_POSTSCRIPT = "%!PS-Adobe-3.0\n%%BoundingBox: 0 0 600 800\nshowpage\n";
 
 	private function makeFile(string $content, string $mimeType): File {
-		$stream = \fopen('php://memory', 'rb+');
-		\fwrite($stream, $content);
-		\rewind($stream);
 		$file = $this->createMock(File::class);
-		$file->method('fopen')->willReturn($stream);
+		# A fresh stream each time: Raw opens the file twice, and closes what it opened
+		$file->method('fopen')->willReturnCallback(function () use ($content) {
+			$stream = \fopen('php://memory', 'rb+');
+			\fwrite($stream, $content);
+			\rewind($stream);
+			return $stream;
+		});
 		$file->method('getMimeType')->willReturn($mimeType);
 		return $file;
 	}
@@ -249,6 +253,7 @@ class CoderPinningTest extends TestCase {
 		yield 'Photoshop' => [new Photoshop(), 'application/x-photoshop', 'PSD'];
 		yield 'TIFF' => [new TIFF(), 'image/tiff', 'TIFF'];
 		yield 'Heic' => [new Heic(), 'image/heic', 'HEIC'];
+		yield 'Raw' => [new Raw(), 'image/x-dcraw', 'DNG'];
 	}
 
 	public function testFontNeverInvokesADangerousCoderForForeignContent(): void {
