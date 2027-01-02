@@ -51,10 +51,10 @@ class ServerTest extends \Test\TestCase {
 
 	public function providesUris() {
 		return [
-			'principals' => ['principals/users/admin', ['caldav', 'oc-resource-sharing', 'carddav']],
-			'calendars' => ['calendars/admin', ['caldav', 'oc-resource-sharing']],
-			'addressbooks' => ['addressbooks/admin', ['carddav', 'oc-resource-sharing']],
-			'files' => ['files/admin', ['OCA\DAV\DAV\ViewOnlyPlugin']]
+			'principals' => ['/principals/users/admin', ['caldav', 'oc-resource-sharing', 'carddav']],
+			'calendars' => ['/calendars/admin', ['caldav', 'oc-resource-sharing']],
+			'addressbooks' => ['/addressbooks/admin', ['carddav', 'oc-resource-sharing']],
+			'files' => ['/files/admin', ['OCA\DAV\DAV\ViewOnlyPlugin']]
 		];
 	}
 }
