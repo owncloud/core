@@ -111,7 +111,6 @@ class Http extends BaseHttp {
 	 * @param Http::CONSTANT $status the constant from the Http class
 	 * @param \DateTime|null $lastModified formatted last modified date
 	 * @param null $ETag the etag
-	 * @return string
 	 */
 	public function getStatusHeader(
 		$status,

@@ -37,8 +37,6 @@ class Permissions {
 	 * Maps numeric permissions to an array of string permissions
 	 *
 	 * @param int $ocPermissions
-	 *
-	 * @return array
 	 */
 	public static function toOcmPermissions(int $ocPermissions): array {
 		$ocPermissions = (int) $ocPermissions;
@@ -59,8 +57,6 @@ class Permissions {
 
 	/**
 	 * @param string[] $ocmPermissions
-	 *
-	 * @return int
 	 */
 	public static function toOcPermissions(array $ocmPermissions): int {
 		$permissionMap = [

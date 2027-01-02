@@ -82,7 +82,6 @@ class MetaStorage {
 	 * @param string $currentFileName Path relative to the current user's home
 	 * @param string $uid
 	 * @param bool $minor if true increases minor version, otherwise major
-	 * @return bool
 	 * @throws \Exception
 	 */
 	public function createForCurrent(string $currentFileName, string $uid, bool $minor) : bool {
@@ -273,9 +272,6 @@ class MetaStorage {
 		}
 	}
 
-	/**
-	 * @return bool
-	 */
 	public function isObjectStoreEnabled(): bool {
 		if ($this->objectStoreEnabled === null) {
 			$this->objectStoreEnabled = (new View(""))
@@ -292,7 +288,6 @@ class MetaStorage {
 	 *
 	 * @param string $oldVersionTag
 	 * @param bool $minor if true increases minor version, otherwise major
-	 * @return string
 	 */
 	private function incrementVersionTag(string $oldVersionTag, bool $minor) : string {
 		if ($oldVersionTag === '') {

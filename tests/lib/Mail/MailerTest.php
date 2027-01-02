@@ -92,9 +92,6 @@ class MailerTest extends TestCase {
 		$this->mailer->send($message);
 	}
 
-	/**
-	 * @return array
-	 */
 	public function mailAddressProvider(): array {
 		return [
 			['lukas@owncloud.com', true],

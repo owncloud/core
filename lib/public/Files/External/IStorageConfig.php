@@ -245,7 +245,6 @@ interface IStorageConfig extends \JsonSerializable {
 	/**
 	 * Serialize config to JSON
 	 *
-	 * @return array
 	 * @since 10.0
 	 */
 	public function jsonSerialize(): array;

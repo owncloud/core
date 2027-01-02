@@ -117,8 +117,6 @@ class Checker implements OnDiskHasher {
 	 *
 	 * Lazy building is a fallback for tests and early initialization; in normal
 	 * operation the Verifier is injected directly via the constructor.
-	 *
-	 * @return Verifier
 	 */
 	private function getVerifier(): Verifier {
 		if ($this->verifier !== null) {

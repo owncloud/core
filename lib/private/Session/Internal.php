@@ -68,7 +68,6 @@ class Internal extends Session {
 
 	/**
 	 * @param string $key
-	 * @return mixed
 	 */
 	public function get(string $key): mixed {
 		if (!$this->exists($key)) {

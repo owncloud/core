@@ -76,8 +76,6 @@ class Message {
 
 	/**
 	 * Get the from address of this message.
-	 *
-	 * @return array
 	 */
 	public function getFrom(): array {
 		return $this->from;
@@ -114,8 +112,6 @@ class Message {
 
 	/**
 	 * Get the to address of this message.
-	 *
-	 * @return array
 	 */
 	public function getTo(): array {
 		return $this->to;
@@ -184,8 +180,6 @@ class Message {
 
 	/**
 	 * Get the plain body of this message.
-	 *
-	 * @return string
 	 */
 	public function getPlainBody(): string {
 		return $this->message->getTextBody() ?? '';

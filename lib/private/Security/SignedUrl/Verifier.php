@@ -132,7 +132,6 @@ class Verifier {
 	 * @param $urlCredential
 	 * @param $algo
 	 * @param $urlSignature
-	 * @return bool
 	 * @throws \Sabre\Uri\InvalidUriException
 	 */
 	private function verifySignature(array $params, $urlCredential, $algo, $urlSignature): bool {

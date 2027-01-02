@@ -12,7 +12,6 @@ class ImagickFactory {
 	 * @param string|null $file path of an image to read, optionally prefixed with an
 	 *   explicit "FORMAT:" to pin the input coder. Left null, nothing is read and the
 	 *   caller decodes itself.
-	 * @return Imagick
 	 * @throws ImagickException
 	 */
 	public static function create(?string $file = null): Imagick {

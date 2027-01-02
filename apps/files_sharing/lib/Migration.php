@@ -127,8 +127,6 @@ class Migration {
 
 	/**
 	 * Get $n re-shares from the database
-	 *
-	 * @return Result
 	 */
 	private function getReShares(): Result {
 		$query = $this->connection->getQueryBuilder();

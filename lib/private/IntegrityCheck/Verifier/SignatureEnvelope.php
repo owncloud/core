@@ -48,7 +48,6 @@ class SignatureEnvelope {
 	 * Detects v2 vs legacy format and validates structure.
 	 *
 	 * @param string $json The raw JSON content
-	 * @return self
 	 * @throws MissingSignatureException on invalid structure or format
 	 */
 	public static function parse(string $json): self {

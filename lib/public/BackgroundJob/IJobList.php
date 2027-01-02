@@ -175,7 +175,6 @@ interface IJobList {
 	 *
 	 * @param \Closure $validJobCallback callback(IJob $job):boolean
 	 * @param \Closure $invalidJobCallback callback(array $row):boolean
-	 * @return void
 	 * @since 10.13.0
 	 */
 	public function listJobsIncludingInvalid(\Closure $validJobCallback, \Closure $invalidJobCallback): void;

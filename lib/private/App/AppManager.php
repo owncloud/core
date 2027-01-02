@@ -800,7 +800,6 @@ class AppManager implements IAppManager {
 
 	/**
 	 * @param string $appId
-	 * @return void
 	 * @throws \Exception
 	 */
 	private function canEnable(string $appId): void {

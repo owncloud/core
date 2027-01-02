@@ -42,8 +42,6 @@ class ChainResult {
 
 	/**
 	 * Get the loaded and validated leaf certificate.
-	 *
-	 * @return X509
 	 */
 	public function getLeaf(): X509 {
 		return $this->leaf;
@@ -60,8 +58,6 @@ class ChainResult {
 
 	/**
 	 * Convenience: returns true iff anchor generation is 'g1'.
-	 *
-	 * @return bool
 	 */
 	public function isG1(): bool {
 		return $this->anchorGeneration === 'g1';
@@ -69,8 +65,6 @@ class ChainResult {
 
 	/**
 	 * Get the leaf certificate's Common Name.
-	 *
-	 * @return string
 	 */
 	public function getLeafCn(): string {
 		return $this->leafCn;

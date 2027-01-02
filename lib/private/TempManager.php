@@ -62,7 +62,6 @@ class TempManager implements ITempManager {
 	 *
 	 * @param string $absolutePath Absolute path to the file / folder
 	 * @param string $postFix Postfix appended to the temporary file name, may be user controlled
-	 * @return string
 	 */
 	private function buildFileNameWithSuffix(string $absolutePath, string $postFix = ''): string {
 		if ($postFix !== '') {
@@ -251,7 +250,6 @@ class TempManager implements ITempManager {
 	 * Check if a temporary directory is ready for use
 	 *
 	 * @param mixed $directory
-	 * @return bool
 	 */
 	private function checkTemporaryDirectory($directory): bool {
 		// suppress any possible errors caused by is_writable

@@ -93,8 +93,6 @@ class Upgrade extends Command {
 	 *
 	 * @param InputInterface $input input interface
 	 * @param OutputInterface $output output interface
-	 *
-	 * @return int
 	 */
 	protected function execute(InputInterface $input, OutputInterface $output): int {
 		if ($output->getVerbosity() === OutputInterface::VERBOSITY_NORMAL

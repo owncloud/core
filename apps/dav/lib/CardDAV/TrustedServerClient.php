@@ -53,7 +53,6 @@ class TrustedServerClient extends Client {
 
 	/**
 	 * @param RequestInterface $request
-	 * @return array
 	 * @throws \RuntimeException if the request would leave the trusted server
 	 */
 	protected function createCurlSettingsArray(RequestInterface $request): array {

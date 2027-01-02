@@ -166,7 +166,6 @@ class Request implements ArrayAccess, Countable, IRequest {
 
 	/**
 	 * Countable method
-	 * @return int
 	 */
 	public function count(): int {
 		return \count(\array_keys($this->items['parameters']));
@@ -190,7 +189,6 @@ class Request implements ArrayAccess, Countable, IRequest {
 	* $request['myvar'] = 'something'; // This throws an exception.
 	*
 	* @param string $offset The key to lookup
-	* @return boolean
 	*/
 	public function offsetExists($offset): bool {
 		return isset($this->items['parameters'][$offset]);
@@ -292,7 +290,6 @@ class Request implements ArrayAccess, Countable, IRequest {
 	 * This method returns null if the header did not exist.
 	 *
 	 * @param string $name
-	 * @return string|null
 	 */
 	public function getHeader(string $name): ?string {
 		$name = \strtoupper(\str_replace(['-'], ['_'], $name));

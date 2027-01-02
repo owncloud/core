@@ -63,8 +63,6 @@ class FileCustomPropertiesBackend extends AbstractCustomPropertiesBackend {
 	 * Store fileId before deletion
 	 *
 	 * @param string $path
-	 *
-	 * @return void
 	 */
 	public function beforeDelete($path): void {
 		try {
@@ -286,7 +284,6 @@ class FileCustomPropertiesBackend extends AbstractCustomPropertiesBackend {
 	 *
 	 * @param int[] $toSlice
 	 * @param int $otherPlaceholdersCount
-	 * @return array
 	 */
 	private function getChunks($toSlice, $otherPlaceholdersCount = 0): array {
 		$slicer = 999 - $otherPlaceholdersCount;

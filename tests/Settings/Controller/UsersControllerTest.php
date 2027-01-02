@@ -2164,9 +2164,6 @@ class UsersControllerTest extends TestCase {
 		$this->assertEquals($expectedResponse, $response);
 	}
 
-	/**
-	 * @return array
-	 */
 	public function setEmailAddressData(): array {
 		return [
 			/* mailAddress,    isValid, expectsUpdate, canChangeDisplayName, responseCode */

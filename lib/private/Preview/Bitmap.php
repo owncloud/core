@@ -101,8 +101,6 @@ abstract class Bitmap implements IProvider2 {
 	 * @param int $maxY
 	 * @param string $mimeType the file's own detected mime type, used to pin the
 	 *   Imagick coder so it cannot be redirected by the file's actual content
-	 *
-	 * @return Imagick
 	 */
 	private function getResizedPreview($stream, int $maxX, int $maxY, string $mimeType): Imagick {
 		$content = \stream_get_contents($stream);

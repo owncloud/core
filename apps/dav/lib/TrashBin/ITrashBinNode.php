@@ -30,22 +30,12 @@ use Sabre\DAV\INode;
  * @package OCA\DAV\TrashBin
  */
 interface ITrashBinNode extends INode {
-	/**
-	 * @return string
-	 */
 	public function getOriginalFileName() : string;
-	/**
-	 * @return string
-	 */
 	public function getOriginalLocation() : string;
-	/**
-	 * @return int
-	 */
 	public function getDeleteTimestamp() : int;
 
 	/**
 	 * @param \string $targetLocation
-	 * @return bool
 	 */
 	public function restore(string $targetLocation) : bool;
 }

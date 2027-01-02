@@ -62,7 +62,6 @@ class Client implements IClient {
 	 * Build options for a request
 	 *
 	 * @param array $options
-	 * @return array
 	 */
 	private function buildRequestOptions(array $options): array {
 		if (!$this->defaultOptions) {

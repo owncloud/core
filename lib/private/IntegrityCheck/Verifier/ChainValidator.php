@@ -212,7 +212,6 @@ class ChainValidator {
 	 *
 	 * @param array $arr
 	 * @param string $value
-	 * @return bool
 	 */
 	private function arrayContains(array $arr, string $value): bool {
 		return \in_array($value, $arr, true);

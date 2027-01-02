@@ -29,7 +29,6 @@ class ManifestVerifier {
 	 * @param string $signatureBinary Raw signature bytes (already base64-decoded)
 	 * @param string $leafPem The leaf certificate PEM
 	 * @throws BadSignatureException If verification fails or algorithm is unknown
-	 * @return void
 	 */
 	public function verify(
 		string $signedBytes,

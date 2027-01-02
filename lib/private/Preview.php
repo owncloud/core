@@ -1084,7 +1084,6 @@ class Preview {
 
 	/**
 	 * @param File $file
-	 * @return bool
 	 * @throws \OCP\Files\InvalidPathException
 	 * @throws \OCP\Files\NotFoundException
 	 */

@@ -2790,9 +2790,6 @@ class Share20OcsControllerTest extends TestCase {
 		}
 	}
 
-	/**
-	 * @return Share20OcsController
-	 */
 	public function getOcsDisabledAPI(): Share20OcsController {
 		$shareManager = $this->getMockBuilder(IManager::class)
 			->disableOriginalConstructor()

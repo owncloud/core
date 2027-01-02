@@ -65,8 +65,6 @@ class CompositeExpression implements ICompositeExpression, \Countable {
 
 	/**
 	 * Retrieves the amount of expressions on composite expression.
-	 *
-	 * @return integer
 	 */
 	public function count(): int {
 		return $this->compositeExpression->count();

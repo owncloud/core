@@ -229,8 +229,6 @@ class NavigationManager implements INavigationManager {
 	 * we can't just decide based on whether or not the app is enabled. If it's
 	 * not installed at all we skip the `enabled` check and just rely on the
 	 * webBaseUrl being configured or not.
-	 *
-	 * @return bool
 	 */
 	private function suppressWebNavItem(): bool {
 		if (!$this->appManager->isInstalled('web')) {

@@ -48,8 +48,6 @@ class RouteShadowingTest extends \Test\TestCase {
 	/**
 	 * Every routes file shipped with core, as
 	 * [<description> => [<path to routes file>, <app id or null for core>]].
-	 *
-	 * @return array
 	 */
 	public function providesRoutingFiles(): array {
 		$files = [
@@ -206,7 +204,6 @@ class RouteShadowingTest extends \Test\TestCase {
 	 * OC::initPaths().
 	 *
 	 * @param string $target
-	 * @return string|null
 	 */
 	private function resolveOnIncludePath($target): ?string {
 		$roots = [\OC::$SERVERROOT];

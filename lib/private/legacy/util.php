@@ -1040,7 +1040,6 @@ class OC_Util {
 	}
 
 	/**
-	 * @return bool
 	 * @throws LoginException
 	 */
 	private static function checkPreSignedUrl(): bool {
@@ -1074,7 +1073,6 @@ class OC_Util {
 	 * redirect URL parameter to the request URI.
 	 *
 	 * @param bool $allowPreSigned
-	 * @return void
 	 * @throws LoginException
 	 */
 	public static function checkLoggedIn($allowPreSigned = false): void {

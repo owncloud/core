@@ -128,7 +128,6 @@ class CheckSetupController extends Controller {
 	 *
 	 * @link https://github.com/owncloud/core/issues/17446#issuecomment-122877546
 	 * @link https://bugzilla.redhat.com/show_bug.cgi?id=1241172
-	 * @return string
 	 * @throws \Exception
 	 */
 	private function isUsedTlsLibOutdated(): string {
@@ -192,8 +191,6 @@ class CheckSetupController extends Controller {
 
 	/**
 	 * Check if the reverse proxy configuration is working as expected
-	 *
-	 * @return bool
 	 */
 	private function forwardedForHeadersWorking(): bool {
 		$trustedProxies = $this->config->getSystemValue('trusted_proxies', []);
@@ -222,9 +219,6 @@ class CheckSetupController extends Controller {
 		return !(!\extension_loaded('memcached') && \extension_loaded('memcache'));
 	}
 
-	/**
-	 * @return RedirectResponse
-	 */
 	public function rescanFailedIntegrityCheck(): RedirectResponse {
 		$this->checker->runInstanceVerification();
 		return new RedirectResponse(
